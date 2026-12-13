@@ -1,0 +1,121 @@
+[      -1ms] [LOG] portal cache service worker is registered. @ https://seller.shopee.tw/portal/product/909040352:35
+[      15ms] [LOG] [APMS] Fingerprint already exists: bd443ae6d6f04b8a97a97b45c2be25a0 @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[      34ms] [LOG] getLogin from prefetched {status: 200, data: Object, config: Object} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[     557ms] [LOG] MiniChat Build Time:  Fri Jul 03 2026 17:22:12 GMT+0800 (Singapore Standard Time) @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    1060ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://deo.shopeemobile.com/shopee/shopee-seller-live-tw/chateasy/sandbox-indirect-eval-secure.9da278d2.28a211b89b275651db21.js:3
+[    1062ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://deo.shopeemobile.com/shopee/shopee-seller-live-tw/chateasy/sandbox-indirect-eval-secure.9da278d2.28a211b89b275651db21.js:3
+[    1063ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://deo.shopeemobile.com/shopee/shopee-seller-live-tw/chateasy/sandbox-indirect-eval-secure.9da278d2.28a211b89b275651db21.js:3
+[    1297ms] [DIR] JSHandle@node @ https://deo.shopeemobile.com/shopee/shopee-seller-live-tw/chateasy/sandbox-indirect-eval-secure.9da278d2.28a211b89b275651db21.js:3
+[    1403ms] [LOG] CsChat Build Time:  Tue Jul 14 2026 10:34:24 GMT+0800 (Singapore Standard Time) @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    1975ms] [LOG] getModule module: {getToken: } @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    1975ms] [LOG] getModule module: {bankDFP: } @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    2446ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/modules/sc-external-package/js/1.16b0eeb91b215ccae8e3.js:0
+[    2447ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/modules/sc-external-package/js/1.16b0eeb91b215ccae8e3.js:0
+[    2448ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/modules/sc-external-package/js/1.16b0eeb91b215ccae8e3.js:0
+[    2484ms] [DIR] JSHandle@node @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/modules/sc-external-package/js/1.16b0eeb91b215ccae8e3.js:0
+[    2783ms] [LOG] |-- 新加上报点上报阶段:  LOAD_RESOURCE , 耗时为: 0, 数据： {} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    2834ms] [WARNING] Unsatisfied version 4.3.2 from DecorationCommonV3 of shared singleton module @shopee-mmc/endpoint-sdk (required ^2.3.19) @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3759ms] [LOG] [MY-Language-Choose] checkSellerChatSwitch source language {"isCsChatEnable":true,"userLanguage":"zh-Hant"} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3844ms] [LOG] [MY-Language-Choose] chatbot sdk init language {"userLanguage":"zh-Hant","clientLanguage":"zh-Hant","locale":"zh-Hant"} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3845ms] [LOG] [sdk-open] {root: cs-chat-main-layout, from: sellerCenter, withContainer: false} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3845ms] [LOG] ============ addAllUIListeners ============ @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3895ms] [LOG] Drm SDK Build Time:  Tue Jul 14 2026 10:43:49 GMT+0800 (Singapore Standard Time) @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3931ms] [WARNING] @babel/polyfill is loaded more than once on this page. This is probably not desirable/intended and may have consequences if different versions of the polyfills are applied sequentially. If you do need to load the polyfill more than once, use @babel/polyfill/noConflict instead to bypass the warning. @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3942ms] [WARNING] GAViewEventEmitter is unavailable, GlobalEventEmitter can only work in JS side @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3945ms] [LOG] [DRM i18n] sdk - language zh-Hant @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3945ms] [ERROR] RecoilNexus getRecoil error stack TypeError: ud.get is not a function
+    at fd (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:118723)
+    at ph (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:157342)
+    at eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:874797)
+    at Generator.next (<anonymous>)
+    at a (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1253)
+    at https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:29:26210 @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3945ms] [ERROR] RecoilNexus getRecoil error stack TypeError: ud.get is not a function
+    at fd (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:118723)
+    at ph (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:157361)
+    at eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:874797)
+    at Generator.next (<anonymous>)
+    at a (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1253)
+    at https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:29:26210 @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3945ms] [LOG] [DRM i18n] drm_sdk_init {previousLanguage: undefined, language: zh-Hant, inited: false} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3948ms] [LOG] [ServiceManager] Services preloaded: [IEventBus, ITracker, IShop, IFeatures, ITimeService, IAccount, IDateFormatter] @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3948ms] [LOG] [DRM i18n] drm_i18n_init {language: zh-Hant, environment: live, region: tw, isMainland: false} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3952ms] [LOG] [MY-Language-Choose] initSDK effective language {"userLanguage":"zh-Hant","effectiveUserLanguage":"zh-Hant","region":"tw"} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3959ms] [LOG] [DRM i18n] drm_i18n_fetch_success {language: zh-Hant} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3959ms] [LOG] [DRM i18n] drm_i18n_init_select_questions_title {phase: init, key: drm_you_may_want_to_ask, language: zh-Hant, value: 您可能也想了解} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3959ms] [LOG] [DRM i18n] drm_sdk_init_success {previousLanguage: undefined, language: zh-Hant, inited: true} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3959ms] [LOG] loading DRM SDK success e @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3959ms] [ERROR] RecoilNexus getRecoil error stack TypeError: ud.get is not a function
+    at fd (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:118723)
+    at ph (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:157342)
+    at eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:875745)
+    at Generator.next (<anonymous>)
+    at a (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1253)
+    at https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:29:26210 @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    3959ms] [ERROR] RecoilNexus getRecoil error stack TypeError: ud.get is not a function
+    at fd (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:118723)
+    at ph (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:157361)
+    at eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:875745)
+    at Generator.next (<anonymous>)
+    at a (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1253)
+    at https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:29:26210 @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    4468ms] [ERROR] trackingSDK should be a singleton. @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    4468ms] [WARNING] trackingSDK is already initialized. @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    4470ms] [LOG] [MY-Language-Choose] create effective language {"userLanguage":"zh-Hant"} @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    4472ms] [LOG] CSChat Enabled: true @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    4480ms] [WARNING] react-i18next:: It seems you are still using the old wait option, you may migrate to the new useSuspense behaviour. @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    4483ms] [ERROR] RecoilNexus getRecoil error stack TypeError: ud.get is not a function
+    at fd (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:118723)
+    at ph (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:157342)
+    at kV.eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1144057)
+    at Generator.next (<anonymous>)
+    at eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1455)
+    at new Promise (<anonymous>)
+    at ue (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1196)
+    at kV._F [as showNoticeIfNeed] (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1143911)
+    at eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/main.9a92d86e.js:4:598896)
+    at v (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1309313)
+    at eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1306820)
+    at Object.updateLoginUserType (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/main.9a92d86e.js:4:806995)
+    at new pP (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/main.9a92d86e.js:4:805196)
+    at as (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1077133)
+    at Ts (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1081971)
+    at Al (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1128116)
+    at Ec (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1116257)
+    at gc (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1116185)
+    at vc (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1116048)
+    at oc (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1111152)
+    at A (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/363.b1f0a9ad.js:5:2610715)
+    at z (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/363.b1f0a9ad.js:5:2611249)
+    at E.S.<computed> (https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/vue3-vendor.290d412e8cbd5f220bd2.js:19:38697)
+    at O (https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/vue3-vendor.290d412e8cbd5f220bd2.js:19:38466)
+    at MessagePort.j (https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/vue3-vendor.290d412e8cbd5f220bd2.js:19:38525) @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[    4483ms] [ERROR] RecoilNexus getRecoil error stack TypeError: ud.get is not a function
+    at fd (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:118723)
+    at ph (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:157361)
+    at kV.eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1144057)
+    at Generator.next (<anonymous>)
+    at eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1455)
+    at new Promise (<anonymous>)
+    at ue (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1196)
+    at kV._F [as showNoticeIfNeed] (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:1143911)
+    at eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/main.9a92d86e.js:4:598896)
+    at v (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1309313)
+    at eval (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1306820)
+    at Object.updateLoginUserType (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/main.9a92d86e.js:4:806995)
+    at new pP (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/main.9a92d86e.js:4:805196)
+    at as (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1077133)
+    at Ts (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1081971)
+    at Al (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1128116)
+    at Ec (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1116257)
+    at gc (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1116185)
+    at vc (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1116048)
+    at oc (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/framework.6cb3d039.js:5:1111152)
+    at A (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/363.b1f0a9ad.js:5:2610715)
+    at z (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/363.b1f0a9ad.js:5:2611249)
+    at E.S.<computed> (https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/vue3-vendor.290d412e8cbd5f220bd2.js:19:38697)
+    at O (https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/vue3-vendor.290d412e8cbd5f220bd2.js:19:38466)
+    at MessagePort.j (https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/vue3-vendor.290d412e8cbd5f220bd2.js:19:38525) @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24
+[   14699ms] [ERROR] newReportAPI::log Error: timeout of 10000ms exceeded
+    at Vc (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:132795)
+    at l.ontimeout (https://cs.deo.shopeemobile.com/shopee/shopee-cschat-live-tw/static/js/chatbotsdk.02877880.js:5:136346) @ https://deo.shopeemobile.com/shopee/shopee-seller-live-sg/mmf_portal_seller_root_dir/static/portal/local-seller-center/js/framework.a0c7d764f468848692b4.js:24

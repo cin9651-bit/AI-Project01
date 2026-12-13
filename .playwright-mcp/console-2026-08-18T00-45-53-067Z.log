@@ -1,0 +1,12 @@
+[   90249ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[   91806ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[   93364ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[   94918ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[   96475ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[   98033ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[   99589ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[  101147ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[  102697ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[  104258ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[  105812ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
+[  107373ms] [ERROR] WebSocket connection to 'ws://localhost:8787/api/room/DTPWW/ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:8787/app.js:1275
