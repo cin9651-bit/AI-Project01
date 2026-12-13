@@ -1,0 +1,34 @@
+- generic [ref=e2]:
+  - generic [ref=e60]:
+    - heading "1,2,3遊戲" [level=1] [ref=e61]
+    - generic [ref=e62]: 09:22
+  - generic [ref=e63]:
+    - heading "我的手牌（8張，0勝）" [level=2] [ref=e64]
+    - generic [ref=e65]:
+      - generic [ref=e66]:
+        - generic [ref=e67]: "1"
+        - generic [ref=e68]: x2
+      - generic [ref=e69]:
+        - generic [ref=e70]: "2"
+        - generic [ref=e71]: x3
+      - generic [ref=e72]:
+        - generic [ref=e73]: "3"
+        - generic [ref=e74]: x3
+  - generic [ref=e75]:
+    - heading "挑戰對手" [level=2] [ref=e76]
+    - generic [ref=e77]:
+      - generic [ref=e78]:
+        - text: Alice
+        - generic [ref=e79]: 剩8張
+      - generic [ref=e80]:
+        - generic [ref=e81]: 勝1
+        - button "挑戰" [ref=e82] [cursor=pointer]
+  - generic [ref=e84]:
+    - heading "你輸了" [level=2] [ref=e85]
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - generic [ref=e88]: 你
+        - generic [ref=e89]: "1"
+      - generic [ref=e90]:
+        - generic [ref=e91]: 對手
+        - generic [ref=e92]: "3"

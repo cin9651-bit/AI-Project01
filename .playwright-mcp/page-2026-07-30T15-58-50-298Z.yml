@@ -1,0 +1,32 @@
+- generic [ref=f2e2]:
+  - button "🏠 回首頁" [ref=f2e27] [cursor=pointer]
+  - heading "單機測試：大選遊戲" [level=1] [ref=f2e28]
+  - paragraph [ref=f2e29]: 跟電腦候選人對戰，用來測試畫面操作，不會連線給任何人。
+  - generic [ref=f2e30]:
+    - heading "玩家（3）" [level=2] [ref=f2e31]
+    - generic [ref=f2e33]:
+      - text: 你
+      - generic [ref=f2e34]: 房主
+    - generic [ref=f2e36]:
+      - text: 電腦A
+      - generic [ref=f2e37]: 電腦
+    - generic [ref=f2e39]:
+      - text: 電腦B
+      - generic [ref=f2e40]: 電腦
+  - generic [ref=f2e41]:
+    - heading "開始遊戲" [level=2] [ref=f2e42]
+    - generic [ref=f2e43]:
+      - text: 登記參選時間（分鐘）
+      - combobox "登記參選時間（分鐘）" [ref=f2e44]:
+        - option "1" [selected]
+        - option "2"
+        - option "3"
+        - option "5"
+    - generic [ref=f2e45]:
+      - text: 拉票時間（分鐘）
+      - combobox "拉票時間（分鐘）" [ref=f2e46]:
+        - option "3"
+        - option "5" [selected]
+        - option "10"
+        - option "15"
+    - button "開始遊戲" [ref=f2e47] [cursor=pointer]

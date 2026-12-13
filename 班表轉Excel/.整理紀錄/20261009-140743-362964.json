@@ -1,0 +1,34 @@
+{
+ "root": "/Users/victor/Downloads/AI Project01/班表轉Excel",
+ "mode": "all",
+ "time": "20261009-140743-362964",
+ "moves": [
+  [
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/output/Sunny班表_20260815_205727.xlsx",
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/04_試算表/2026/Sunny班表_20260815_205727.xlsx"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/output/Sunny班表_20260815_211639.xlsx",
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/04_試算表/2026/Sunny班表_20260815_211639.xlsx"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/output/Sunny班表_20260815_V01.xlsx",
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/04_試算表/2026/Sunny班表_20260815_V01.xlsx"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/output/Sunny班表_20260815_V02.xlsx",
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/04_試算表/2026/Sunny班表_20260815_V02.xlsx"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/output/Sunny班表_20260901_V01.xlsx",
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/04_試算表/2026/Sunny班表_20260901_V01.xlsx"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/output/sunny班表_20260927_V01.xlsx",
+   "/Users/victor/Downloads/AI Project01/班表轉Excel/04_試算表/2026/sunny班表_20260927_V01.xlsx"
+  ]
+ ],
+ "removed_dirs": [
+  "/Users/victor/Downloads/AI Project01/班表轉Excel/output"
+ ]
+}

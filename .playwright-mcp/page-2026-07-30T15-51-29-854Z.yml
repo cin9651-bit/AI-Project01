@@ -1,0 +1,26 @@
+- generic [ref=e2]:
+  - heading "綜藝遊戲擂台" [level=1] [ref=e3]
+  - paragraph [ref=e4]: 改編自韓國生存綜藝的心理戰小遊戲，找朋友一起連線玩
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - text: 暱稱
+      - textbox "暱稱" [ref=e7]:
+        - /placeholder: 輸入你的名字
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - heading "🃏 1,2,3遊戲" [level=3] [ref=e10]
+        - paragraph [ref=e11]: 找對手比大小，時限內出完手牌拚勝場
+        - button "建立房間" [ref=e12] [cursor=pointer]
+      - generic [ref=e13]:
+        - heading "🗳️ 大選遊戲" [level=3] [ref=e14]
+        - paragraph [ref=e15]: 登記參選、發籌碼拉票，當選者的籌碼才能換寶石
+        - button "建立房間" [ref=e16] [cursor=pointer]
+    - generic [ref=e17]:
+      - textbox "輸入房號加入任一款遊戲" [ref=e18]
+      - button "加入" [ref=e19] [cursor=pointer]
+  - generic [ref=e20]:
+    - heading "🤖 單機測試" [level=2] [ref=e21]
+    - paragraph [ref=e22]: 沒有其他玩家時，先自己測試畫面怎麼操作。
+    - generic [ref=e23]:
+      - button "1,2,3遊戲" [ref=e24] [cursor=pointer]
+      - button "大選遊戲" [ref=e25] [cursor=pointer]

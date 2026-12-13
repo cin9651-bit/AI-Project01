@@ -1,0 +1,321 @@
+- generic [ref=f305e3]:
+  - generic [ref=f305e5]:
+    - link [ref=f305e7] [cursor=pointer]:
+      - /url: /
+    - generic [ref=f305e11]:
+      - link "首頁" [ref=f305e17] [cursor=pointer]:
+        - /url: /
+      - link "我的商品" [ref=f305e27] [cursor=pointer]:
+        - /url: /portal/product
+      - link "商品詳情" [ref=f305e37] [cursor=pointer]:
+        - /url: /portal/product/49157545383
+    - button [ref=f305e60] [cursor=pointer]
+    - generic [ref=f305e65]: leo91408
+  - generic [ref=f305e82]:
+    - generic [ref=f305e83]:
+      - generic [ref=f305e91]:
+        - generic [ref=f305e92] [cursor=pointer]: 基本資訊
+        - generic [ref=f305e93] [cursor=pointer]: 屬性
+        - generic [ref=f305e94] [cursor=pointer]: 商品描述
+        - generic [ref=f305e95] [cursor=pointer]: 銷售資訊
+        - generic [ref=f305e96] [cursor=pointer]: 運費
+        - generic [ref=f305e97] [cursor=pointer]: 其他
+      - generic [ref=f305e100]:
+        - generic [ref=f305e101]: 基本資訊
+        - generic [ref=f305e106]:
+          - generic [ref=f305e107]:
+            - generic [ref=f305e108]:
+              - generic [ref=f305e109]:
+                - generic [ref=f305e110]: "*"
+                - generic [ref=f305e111]: 商品圖片
+              - generic [ref=f305e113]:
+                - generic [ref=f305e117]:
+                  - generic [ref=f305e118] [cursor=pointer]: 1:1比例圖片
+                  - generic [ref=f305e121] [cursor=pointer]: 3:4比例圖片
+                - button "查看範例" [ref=f305e124] [cursor=pointer]
+            - generic [ref=f305e165]:
+              - generic [ref=f305e166]:
+                - generic [ref=f305e167]: "*"
+                - generic [ref=f305e168]: 行銷活動圖片
+              - list [ref=f305e180]:
+                - listitem [ref=f305e181]: 新增 1:1 商品圖片
+                - listitem [ref=f305e182]: 行銷活動圖片將會被使用於行銷活動頁面，包含搜尋結果頁、每日新發現頁
+          - generic [ref=f305e183]:
+            - generic [ref=f305e184]: 商品影片
+            - generic [ref=f305e187]:
+              - generic [ref=f305e188]: 新增影片
+              - list [ref=f305e203]:
+                - listitem [ref=f305e204]: 檔案大小：不得超過 30MB, 解析度不得低於 1x1 px
+                - listitem [ref=f305e205]: "影片長度 : 10秒-60秒"
+                - listitem [ref=f305e206]: 格式：MP4（不支援 vp9 影像編碼格式）
+                - listitem [ref=f305e207]: 請注意：商品影片狀態為處理中時仍可上架商品，商品影片將在處理完成後顯示於商品頁
+          - generic [ref=f305e208]:
+            - generic [ref=f305e209]:
+              - generic [ref=f305e210]: "*"
+              - generic [ref=f305e211]: 商品名稱
+            - generic [ref=f305e218]:
+              - textbox "品牌名稱 + 商品類型 + 重要功能 (材質 / 顏色 / 尺寸 / 規格)" [active] [ref=f305e219]:
+                - /placeholder: "品牌名稱 + 商品類型 + 重要功能\n(材質 / 顏色 / 尺寸 / 規格)"
+                - text: Werks Traveler 7.0 旅行箱 618限時下殺
+              - generic [ref=f305e220]: 30/60
+          - generic [ref=f305e222]:
+            - generic [ref=f305e223]:
+              - generic [ref=f305e224]: "*"
+              - generic [ref=f305e225]: 類別
+            - generic [ref=f305e226]: 戶外與運動用品 > 其他運動及戶外用品
+          - generic [ref=f305e238]:
+            - generic [ref=f305e239]: 國際條碼 (GTIN)
+            - generic [ref=f305e247]:
+              - textbox "Input" [ref=f305e254]
+              - generic [ref=f305e255]: 商品無有效的國際條碼 (GTIN)
+      - generic [ref=f305e261]:
+        - generic [ref=f305e262]:
+          - generic [ref=f305e263]: 屬性
+          - generic [ref=f305e264]: 完成度： 1 / 6填寫更多的屬性資料來加強您商品的曝光機會
+        - generic [ref=f305e274]:
+          - generic [ref=f305e275]:
+            - generic [ref=f305e277]:
+              - generic [ref=f305e280]:
+                - generic [ref=f305e281]: "*"
+                - text: 品牌
+              - generic [ref=f305e282]: VICTORINOX 維氏
+            - generic [ref=f305e296]:
+              - generic [ref=f305e297]: BSMI
+              - textbox "請輸入" [ref=f305e308]
+            - generic [ref=f305e310]:
+              - generic [ref=f305e311]: 有機認證字號
+              - textbox "請輸入" [ref=f305e322]
+          - generic [ref=f305e323]:
+            - generic [ref=f305e325]:
+              - generic [ref=f305e326]: NCC
+              - textbox "請輸入" [ref=f305e337]
+            - generic [ref=f305e339]:
+              - generic [ref=f305e340]: 每組數量
+              - textbox "請輸入" [ref=f305e351]
+            - generic [ref=f305e353]:
+              - generic [ref=f305e354]: 包裝尺寸
+              - generic [ref=f305e363]:
+                - textbox "請輸入" [ref=f305e367]
+                - generic [ref=f305e368]: ML
+      - generic [ref=f305e377]:
+        - generic [ref=f305e378]: 商品描述
+        - generic [ref=f305e384]:
+          - generic [ref=f305e385]:
+            - generic [ref=f305e386]: "*"
+            - generic [ref=f305e387]: 商品描述
+          - generic [ref=f305e396]:
+            - generic [ref=f305e397]:
+              - generic [ref=f305e398]: 新增圖片 (0/12)
+              - generic [ref=f305e410]: 121/3000
+            - generic [ref=f305e416]:
+              - paragraph [ref=f305e417]: 全新 有保固
+              - paragraph [ref=f305e418]: 尺寸
+              - paragraph [ref=f305e419]: "高度: 69 cm"
+              - paragraph [ref=f305e420]: "長度: 29 cm"
+              - paragraph [ref=f305e421]: "寬度: 46 cm"
+              - paragraph [ref=f305e422]: "重量: 5.2 kg"
+              - paragraph [ref=f305e423]
+              - paragraph [ref=f305e424]: 詳情
+              - paragraph [ref=f305e425]: "產品编號: 653663"
+              - paragraph [ref=f305e426]: "原產國: 印尼"
+              - paragraph [ref=f305e427]: "物料: 循環再造聚酯纖維"
+              - paragraph [ref=f305e428]: "滑輪: 8 wheels"
+              - paragraph [ref=f305e429]: "可展開容量: 105 l"
+              - paragraph [ref=f305e430]: "顏色: 黑色"
+      - generic [ref=f305e432]:
+        - generic [ref=f305e433]: 銷售資訊
+        - generic [ref=f305e437]:
+          - generic [ref=f305e438]:
+            - generic [ref=f305e440]:
+              - generic [ref=f305e441]:
+                - superscript [ref=f305e446]
+                - generic [ref=f305e447]: 規格
+              - button "開啟商品規格" [ref=f305e451] [cursor=pointer]
+            - generic [ref=f305e456]:
+              - generic [ref=f305e457]:
+                - generic [ref=f305e458]: "*"
+                - generic [ref=f305e459]: 價格
+              - generic [ref=f305e466]:
+                - generic [ref=f305e467]: NT$
+                - textbox "Input" [ref=f305e470]: "16000"
+            - generic [ref=f305e471]:
+              - generic [ref=f305e472]:
+                - generic [ref=f305e473]: "*"
+                - generic [ref=f305e474]: 商品數量
+              - textbox "Input" [ref=f305e488]: "1"
+          - generic [ref=f305e489]:
+            - generic [ref=f305e491]:
+              - generic [ref=f305e492]: "*"
+              - text: 最低購買數量
+            - generic [ref=f305e494]:
+              - textbox "Input" [ref=f305e502]: "1"
+              - generic [ref=f305e503]: 最低購買數量是指買家一次至少購買的商品數量。請注意，若庫存少於最低購買數量，買家將無法下單購買。
+          - generic [ref=f305e505]:
+            - generic [ref=f305e506]: 多件優惠
+            - generic [ref=f305e509]:
+              - button "新增優惠區間" [ref=f305e510] [cursor=pointer]
+              - generic [ref=f305e515]: 若商品設有加價購或促銷組合時 ，多件優惠將被隱藏
+      - generic [ref=f305e517]:
+        - generic [ref=f305e518]: 運費
+        - generic [ref=f305e522]:
+          - generic [ref=f305e523]:
+            - generic [ref=f305e524]:
+              - generic [ref=f305e525]: 重量
+              - generic [ref=f305e532]:
+                - textbox "Input" [ref=f305e533]: "0"
+                - generic [ref=f305e534]: kg
+            - generic [ref=f305e536]:
+              - generic [ref=f305e537]: 包裹尺寸大小
+              - generic [ref=f305e539]:
+                - generic [ref=f305e544]:
+                  - textbox "寬" [ref=f305e545]
+                  - generic [ref=f305e546]: cm
+                - generic [ref=f305e555]:
+                  - textbox "長" [ref=f305e556]
+                  - generic [ref=f305e557]: cm
+                - generic [ref=f305e566]:
+                  - textbox "高" [ref=f305e567]
+                  - generic [ref=f305e568]: cm
+          - generic [ref=f305e571]:
+            - generic [ref=f305e572]:
+              - generic [ref=f305e573]: "*"
+              - generic [ref=f305e574]: 禁運品
+            - generic [ref=f305e583]:
+              - generic [ref=f305e584] [cursor=pointer]: 否
+              - generic [ref=f305e586] [cursor=pointer]: 是
+          - generic [ref=f305e589]:
+            - generic [ref=f305e590]: 買家支付運費
+            - generic [ref=f305e597]:
+              - generic [ref=f305e599]:
+                - generic [ref=f305e602]:
+                  - generic [ref=f305e603]:
+                    - generic [ref=f305e604]: 萊爾富
+                    - generic "蝦皮支援物流" [ref=f305e605]
+                  - generic [ref=f305e607]: NT$50
+                - generic [ref=f305e613]:
+                  - generic [ref=f305e614]:
+                    - generic [ref=f305e615]: 新竹物流
+                    - generic "蝦皮支援物流" [ref=f305e616]
+                  - generic [ref=f305e618]: NT$65
+                - generic [ref=f305e624]:
+                  - generic [ref=f305e625]:
+                    - generic [ref=f305e626]: 蝦皮店到店
+                    - generic "蝦皮支援物流" [ref=f305e627]
+                  - generic [ref=f305e629]: NT$45
+                - generic [ref=f305e635]:
+                  - generic [ref=f305e636]:
+                    - generic [ref=f305e637]: 蝦皮店到店 - 隔日到貨
+                    - generic "蝦皮支援物流" [ref=f305e638]
+                  - generic [ref=f305e640]: NT$60
+                - generic [ref=f305e646]:
+                  - generic [ref=f305e647]:
+                    - generic [ref=f305e648]: 全家
+                    - generic "蝦皮支援物流" [ref=f305e649]
+                  - generic [ref=f305e651]: NT$60
+                - generic [ref=f305e657]:
+                  - generic [ref=f305e658]:
+                    - generic [ref=f305e659]: 黑貓宅急便
+                    - generic "蝦皮支援物流" [ref=f305e660]
+                  - generic [ref=f305e662]: NT$210
+                - generic [ref=f305e668]:
+                  - generic [ref=f305e669]:
+                    - generic [ref=f305e670]: 嘉里快遞
+                    - generic "蝦皮支援物流" [ref=f305e671]
+                  - generic [ref=f305e673]: NT$105
+                - generic [ref=f305e679]:
+                  - generic [ref=f305e680]:
+                    - generic [ref=f305e681]: 店到家宅配
+                    - generic "蝦皮支援物流" [ref=f305e682]
+                  - generic [ref=f305e684]: NT$65
+                - generic [ref=f305e690]:
+                  - generic [ref=f305e691]:
+                    - generic [ref=f305e692]: 7-ELEVEN
+                    - generic "蝦皮支援物流" [ref=f305e693]
+                  - generic [ref=f305e695]: NT$60
+              - generic [ref=f305e699]: 商品物流設定僅適用於此商品
+          - generic [ref=f305e700]:
+            - generic [ref=f305e701]: 較長備貨
+            - generic [ref=f305e705]:
+              - generic [ref=f305e707]:
+                - generic [ref=f305e708]: 否
+                - generic [ref=f305e713]: 是
+              - generic [ref=f305e718]: 我會在 1 個工作日之內出貨 (不包含週六、週日、行政院公告之國定假日與第三方物流休息日)
+      - generic [ref=f305e721]:
+        - generic [ref=f305e722]: 其他
+        - generic [ref=f305e726]:
+          - generic [ref=f305e727]:
+            - generic [ref=f305e728]: 商品保存狀況
+            - generic [ref=f305e730]: 全新
+          - generic [ref=f305e740]: 預約上架時間
+          - generic [ref=f305e760]:
+            - generic [ref=f305e761]: 主商品貨號
+            - textbox "-" [ref=f305e769]
+      - generic [ref=f305e776]:
+        - button "取消" [ref=f305e777] [cursor=pointer]
+        - button "下架" [ref=f305e780] [cursor=pointer]
+        - button "更新" [ref=f305e783] [cursor=pointer]
+    - generic [ref=f305e786]:
+      - generic [ref=f305e787]:
+        - generic [ref=f305e788]:
+          - paragraph [ref=f305e789]: 商品內容優化
+          - paragraph [ref=f305e790]: 有待優化
+          - generic [ref=f305e791]: 符合標準
+        - generic [ref=f305e805]:
+          - paragraph [ref=f305e806]: 查看商品內容優化建議
+          - generic [ref=f305e807]:
+            - paragraph [ref=f305e812] [cursor=pointer]: 新增至少 3 張圖片
+            - paragraph [ref=f305e817] [cursor=pointer]: 使用推薦的分類
+            - paragraph [ref=f305e822] [cursor=pointer]: 填寫至少 1 個屬性欄位
+      - generic [ref=f305e1017]:
+        - paragraph [ref=f305e1024]: 小撇步
+        - paragraph [ref=f305e1025]: 商品名稱
+        - generic [ref=f305e1028]:
+          - list [ref=f305e1029]:
+            - listitem [ref=f305e1030]: • 請填寫實際販售的商品名稱，若是商城賣家請遵守名稱上架規範。
+            - listitem [ref=f305e1031]: • 名稱請勿填寫重覆或不相關的文字，包含不同的品牌、其它商品、已售完商品、誤導搜尋結果的店名資訊等。
+            - listitem [ref=f305e1032]: • 提及現貨、快速到貨等相關字詞，備貨天數不可超過 1 個工作日，避免違反現貨規範。
+            - listitem [ref=f305e1033]: • 若您欲編輯的資訊與已售出的原始商品不同，此行為將違反累積不實評價規範，請另開新賣場販售。
+            - listitem [ref=f305e1034]: • 提醒您，當您新增、上架或修改商品後，商品可能會進入審核流程，在審核通過前商品可能暫時無法被購買及搜尋，審核最長需兩個工作天。
+          - paragraph [ref=f305e1035]
+          - paragraph [ref=f305e1036]: "了解更多 :"
+          - list [ref=f305e1037]:
+            - listitem [ref=f305e1038]:
+              - text: •
+              - link "商城賣家上架規範" [ref=f305e1039] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/171
+            - listitem [ref=f305e1040]:
+              - text: •
+              - link "濫用文字誤導搜尋" [ref=f305e1041] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/685
+            - listitem [ref=f305e1042]:
+              - text: •
+              - link "現貨規範" [ref=f305e1043] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/5468
+            - listitem [ref=f305e1044]:
+              - text: •
+              - link "累積不實評價規範" [ref=f305e1045] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/687
+    - generic [ref=f305e824]:
+      - generic [ref=f305e825]: 預覽
+      - generic [ref=f305e827]: 商品詳情
+      - generic [ref=f305e829]:
+        - generic [ref=f305e835]:
+          - generic [ref=f305e836]: 1/9
+          - generic [ref=f305e870]: 0 個規格可用
+          - generic [ref=f305e875]: "--.---"
+          - generic [ref=f305e876]: Werks Traveler 7.0 旅行箱 618限時下殺
+          - generic [ref=f305e878]:
+            - generic [ref=f305e881]: leo91408
+            - button "前往" [disabled] [ref=f305e884]
+          - generic [ref=f305e886]:
+            - generic [ref=f305e887]: 屬性
+            - generic [ref=f305e888] [cursor=pointer]: 品牌
+          - generic [ref=f305e893]:
+            - generic [ref=f305e894]: 商品描述
+            - generic [ref=f305e895]: "全新 有保固 尺寸 高度: 69 cm 長度: 29 cm 寬度: 46 cm 重量: 5.2 kg 詳情 產品编號: 653663 原產國: 印尼 物料: 循環再造聚酯纖維 滑輪: 8 wheels 可展開容量: 105 l 顏色: 黑色"
+            - generic [ref=f305e897] [cursor=pointer]: 查看更多
+        - generic [ref=f305e902]: 立即購買
+      - generic [ref=f305e920]: 預覽僅供參考使用，最終展示結果請前往商品詳情頁確認
+  - generic [ref=f305e921]:
+    - text:   
+    - superscript [ref=f305e940] [cursor=pointer]: "28"

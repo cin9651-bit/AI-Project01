@@ -1,0 +1,12 @@
+- generic [ref=f1e2]:
+  - button "🏠 回首頁" [ref=f1e78] [cursor=pointer]
+  - generic [ref=f1e79]:
+    - heading "登記參選" [level=1] [ref=f1e80]
+    - generic [ref=f1e81]: 00:48
+  - generic [ref=f1e82]:
+    - paragraph [ref=f1e83]: 時間內任何人都可以宣布參選，之後也還能中途退選。沒有參選的人自動是選民。
+    - button "退出參選" [ref=f1e84] [cursor=pointer]
+  - generic [ref=f1e85]:
+    - heading "目前參選人（1）" [level=2] [ref=f1e86]
+    - generic [ref=f1e87]: Alice
+  - button "提前結束登記" [ref=f1e89] [cursor=pointer]

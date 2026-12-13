@@ -1,0 +1,45 @@
+- generic [ref=f5e5]:
+  - navigation [ref=f5e6]:
+    - generic [ref=f5e7]:
+      - generic [ref=f5e8]:
+        - link [ref=f5e9] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f5e15]: 賣家中心
+      - link "需要幫助？" [ref=f5e17] [cursor=pointer]:
+        - /url: https://help.shopee.tw/tw/s
+  - generic [ref=f5e20]:
+    - generic [ref=f5e22]:
+      - generic [ref=f5e23]: 讓專業的來！
+      - generic [ref=f5e24]: 使用蝦皮賣家中心，讓你管理賣場超有效率！
+      - img "background" [ref=f5e25]
+    - generic [ref=f5e26]:
+      - generic [ref=f5e27]:
+        - generic [ref=f5e28]: 登入
+        - generic [ref=f5e32]:
+          - generic [ref=f5e33]:
+            - textbox "電話號碼/使用者名稱/Email" [active] [ref=f5e36]
+            - generic [ref=f5e39]:
+              - textbox "密碼" [ref=f5e40]
+              - button [ref=f5e41] [cursor=pointer]
+            - button "登入" [disabled] [ref=f5e45]
+          - link "忘記密碼" [ref=f5e47] [cursor=pointer]:
+            - /url: /buyer/reset?next=https%3A%2F%2Fseller.shopee.tw&scenario=7
+          - generic [ref=f5e48]:
+            - generic [ref=f5e49]: 或
+            - generic [ref=f5e53]:
+              - button "Facebook" [disabled] [ref=f5e54]
+              - button "Google" [disabled] [ref=f5e58]
+          - generic [ref=f5e63]:
+            - text: 登入即表示您同意 Shopee 的
+            - link "服務條款" [ref=f5e64] [cursor=pointer]:
+              - /url: https://help.shopee.tw/portal/article/77267
+            - text: 及
+            - link "隱私權政策" [ref=f5e65] [cursor=pointer]:
+              - /url: https://help.shopee.tw/portal/article/77271
+        - generic [ref=f5e67]:
+          - text: 蝦皮新朋友？
+          - link "註冊" [ref=f5e68] [cursor=pointer]:
+            - /url: /seller/signup?next=https%3A%2F%2Fseller.shopee.tw%2F
+      - button "使用企業帳號登入" [ref=f5e70] [cursor=pointer]
+  - contentinfo [ref=f5e74]:
+    - generic [ref=f5e75]: © 2026 Shopee. 版權所有。

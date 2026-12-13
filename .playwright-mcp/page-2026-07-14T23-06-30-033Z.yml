@@ -1,0 +1,482 @@
+- generic [active] [ref=f75e1]:
+  - generic [ref=f75e3]:
+    - generic [ref=f75e5]:
+      - link [ref=f75e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f75e11]:
+        - link "首頁" [ref=f75e17] [cursor=pointer]:
+          - /url: /
+        - link "我的商品" [ref=f75e27] [cursor=pointer]:
+          - /url: /portal/product
+      - button [ref=f75e45] [cursor=pointer]
+      - generic [ref=f75e50]: leo91408
+    - generic [ref=f75e1280]:
+      - list [ref=f75e1283]:
+        - listitem [ref=f75e1284]:
+          - generic [ref=f75e1285] [cursor=pointer]: 訂單管理
+          - list [ref=f75e1290]:
+            - listitem [ref=f75e1291]:
+              - link "我的銷售" [ref=f75e1293] [cursor=pointer]:
+                - /url: /portal/sale/order
+            - listitem [ref=f75e1296]:
+              - link "批次出貨" [ref=f75e1298] [cursor=pointer]:
+                - /url: /portal/sale/mass/ship
+            - listitem [ref=f75e1301]:
+              - link "退貨/退款/不成立" [ref=f75e1303] [cursor=pointer]:
+                - /url: /portal/sale/returnrefundcancel
+            - listitem [ref=f75e1306]:
+              - link "物流設定" [ref=f75e1308] [cursor=pointer]:
+                - /url: /portal/all-settings/shipping
+        - listitem [ref=f75e1311]:
+          - generic [ref=f75e1312] [cursor=pointer]: 商品管理
+          - list [ref=f75e1317]:
+            - listitem [ref=f75e1318]:
+              - link "我的商品" [ref=f75e1320] [cursor=pointer]:
+                - /url: /portal/product/list/live/all
+            - listitem [ref=f75e1323]:
+              - link "新增商品" [ref=f75e1325] [cursor=pointer]:
+                - /url: /portal/product/new?from=sidebar
+        - listitem [ref=f75e1328]:
+          - generic [ref=f75e1329] [cursor=pointer]: 行銷活動
+          - list [ref=f75e1334]:
+            - listitem [ref=f75e1335]:
+              - link "行銷活動" [ref=f75e1337] [cursor=pointer]:
+                - /url: /portal/marketing
+            - listitem [ref=f75e1340]:
+              - link "蝦皮廣告" [ref=f75e1342] [cursor=pointer]:
+                - /url: /portal/marketing/pas/index
+            - listitem [ref=f75e1345]:
+              - link "蝦皮聯盟行銷服務" [ref=f75e1347] [cursor=pointer]:
+                - /url: /portal/web-seller-affiliate/homepage
+            - listitem [ref=f75e1350]:
+              - link "直播短影音數據" [ref=f75e1352] [cursor=pointer]:
+                - /url: /creator-center
+            - listitem [ref=f75e1355]:
+              - link "我的行銷活動" [ref=f75e1357] [cursor=pointer]:
+                - /url: /portal/marketing/list/discount
+            - listitem [ref=f75e1360]:
+              - link "我的限時特賣" [ref=f75e1362] [cursor=pointer]:
+                - /url: /portal/marketing/shop-flash-sale/list
+            - listitem [ref=f75e1365]:
+              - link "優惠券" [ref=f75e1367] [cursor=pointer]:
+                - /url: /portal/marketing/vouchers/list
+            - listitem [ref=f75e1370]:
+              - link "蝦皮活動" [ref=f75e1372] [cursor=pointer]:
+                - /url: /portal/marketing/cmt/campaign
+        - listitem [ref=f75e1375]:
+          - generic [ref=f75e1376] [cursor=pointer]: 客服設置管理
+          - list [ref=f75e1381]:
+            - listitem [ref=f75e1382]:
+              - link "聊聊管理" [ref=f75e1384] [cursor=pointer]:
+                - /url: /portal/chat-management
+            - listitem [ref=f75e1387]:
+              - link "AI 賣場客服" [ref=f75e1389] [cursor=pointer]:
+                - /url: /shop-ai-assistant/home-page
+            - listitem [ref=f75e1392]:
+              - link "我的聊聊廣播" [ref=f75e1394] [cursor=pointer]:
+                - /url: /portal/crm/broadcast
+            - listitem [ref=f75e1397]:
+              - link "評價管理" [ref=f75e1399] [cursor=pointer]:
+                - /url: /portal/settings/shop/rating
+        - listitem [ref=f75e1402]:
+          - generic [ref=f75e1403] [cursor=pointer]: 財務管理
+          - list:
+            - listitem [ref=f75e1408]:
+              - link "我的進帳" [ref=f75e1410] [cursor=pointer]:
+                - /url: /portal/finance/income
+            - listitem [ref=f75e1413]:
+              - link "我的錢包" [ref=f75e1415] [cursor=pointer]:
+                - /url: /portal/finance/wallet/shopeepay
+            - listitem [ref=f75e1418]:
+              - link "銀行帳號" [ref=f75e1420] [cursor=pointer]:
+                - /url: /portal/finance/wallet/cards
+        - listitem [ref=f75e1423]:
+          - generic [ref=f75e1424] [cursor=pointer]: 數據中心
+          - list [ref=f75e1429]:
+            - listitem [ref=f75e1430]:
+              - link "賣家數據中心" [ref=f75e1432] [cursor=pointer]:
+                - /url: /datacenter/
+            - listitem [ref=f75e1435]:
+              - link "營運表現" [ref=f75e1437] [cursor=pointer]:
+                - /url: /portal/accounthealth
+        - listitem [ref=f75e1440]:
+          - generic [ref=f75e1441] [cursor=pointer]: 賣場管理
+          - list [ref=f75e1446]:
+            - listitem [ref=f75e1447]:
+              - link "賣場介紹" [ref=f75e1449] [cursor=pointer]:
+                - /url: /portal/settings/shop/profile
+            - listitem [ref=f75e1452]:
+              - link "賣場佈置" [ref=f75e1454] [cursor=pointer]:
+                - /url: /portal/decoration
+            - listitem [ref=f75e1457]:
+              - link "賣場設定" [ref=f75e1459] [cursor=pointer]:
+                - /url: /portal/all-settings/
+            - listitem [ref=f75e1462]:
+              - link "申訴中心" [ref=f75e1464] [cursor=pointer]:
+                - /url: /portal/appeal-center
+            - listitem [ref=f75e1467]:
+              - link "賣家任務" [ref=f75e1469] [cursor=pointer]:
+                - /url: /portal/seller-mission
+        - listitem [ref=f75e1472]:
+          - generic [ref=f75e1473] [cursor=pointer]: 付費服務中心
+          - list [ref=f75e1478]:
+            - listitem [ref=f75e1479]:
+              - link "付費服務中心" [ref=f75e1481] [cursor=pointer]:
+                - /url: /portal/value-add/home
+            - listitem [ref=f75e1484]:
+              - link "我的服務" [ref=f75e1486] [cursor=pointer]:
+                - /url: /portal/value-add/service
+      - generic [ref=f75e1493]:
+        - generic [ref=f75e1494]:
+          - generic [ref=f75e1495]: 我的商品
+          - generic [ref=f75e1496]:
+            - button [ref=f75e1498] [cursor=pointer]:
+              - generic [ref=f75e1499]:
+                - text: 商品內容設定工具
+                - superscript [ref=f75e1501]
+            - button "商品批次編輯工具" [ref=f75e1506] [cursor=pointer]
+            - button "新增商品" [ref=f75e1513] [cursor=pointer]
+        - generic [ref=f75e1525]:
+          - generic [ref=f75e1526] [cursor=pointer]: 全部
+          - generic [ref=f75e1529] [cursor=pointer]:
+            - text: 架上商品
+            - generic [ref=f75e1530]: (0)
+          - generic [ref=f75e1532] [cursor=pointer]:
+            - text: 違規/刪除
+            - generic [ref=f75e1533]: (0)
+          - generic [ref=f75e1535] [cursor=pointer]:
+            - text: 審核中
+            - generic [ref=f75e1536]: (0)
+          - generic [ref=f75e1538] [cursor=pointer]:
+            - text: 未上架 / 尚未刊登
+            - generic [ref=f75e1539]: (0)
+        - generic [ref=f75e1548]:
+          - text: 下架超過一年的商品將被封存並從「我的商品」中移除—請在2026/07/20之前查看與確認。
+          - button "檢查" [ref=f75e1549] [cursor=pointer]
+        - generic [ref=f75e1557]:
+          - generic [ref=f75e1560]:
+            - textbox "搜尋 商品名稱, 主商品貨號, 商品選項貨號, 商品ID" [ref=f75e1568]
+            - generic [ref=f75e1574]:
+              - generic [ref=f75e1575] [cursor=pointer]: 分類
+              - button [ref=f75e1578] [cursor=pointer]
+            - generic [ref=f75e1582]: 賣家行銷活動
+            - generic [ref=f75e1592]:
+              - button "搜尋" [ref=f75e1593] [cursor=pointer]
+              - button "重設" [ref=f75e1595] [cursor=pointer]
+              - button "展開" [ref=f75e1597] [cursor=pointer]
+          - generic [ref=f75e1603]:
+            - generic [ref=f75e1604]: 177 件商品
+            - button "以最近排序" [ref=f75e1609] [cursor=pointer]
+          - generic [ref=f75e1627]:
+            - generic [ref=f75e1629]:
+              - generic [ref=f75e1630]:
+                - table [ref=f75e1632]:
+                  - rowgroup [ref=f75e1636]:
+                    - row [ref=f75e1637]:
+                      - columnheader [ref=f75e1638]
+                      - columnheader "商品 價格 商品數量 成效 商品診斷" [ref=f75e1646]:
+                        - generic [ref=f75e1649]:
+                          - generic [ref=f75e1650]: 商品
+                          - generic [ref=f75e1653]: 價格
+                          - generic [ref=f75e1664]: 商品數量
+                          - generic [ref=f75e1681]: 成效
+                          - generic [ref=f75e1698]: 商品診斷
+                - table [ref=f75e1712]:
+                  - rowgroup [ref=f75e1715]:
+                    - row "操作" [ref=f75e1716]
+              - generic [ref=f75e1723]:
+                - table [ref=f75e1730]:
+                  - rowgroup [ref=f75e1734]:
+                    - row [ref=f75e1735]:
+                      - cell [ref=f75e1736]
+                      - 'cell "[小郭魔術]教學一套超值套裝 一片原價{1500}現在[1000]618限時下殺 [小郭魔術]教學一套超值套裝 一片原價{1500}現在[1000]618限時下殺 主商品貨號: - 商品 ID: 909040352 NT$7,999 1 已售出 0 過去 30 天銷量 - 過去 30 天瀏覽量 - 魔術教學影片*12 商品選項貨號: - 規格 ID: 775948716 1 已售出 0" [ref=f75e1743]':
+                        - generic [ref=f75e1745]:
+                          - generic [ref=f75e1746]:
+                            - generic [ref=f75e1748] [cursor=pointer]:
+                              - 'img "[小郭魔術]教學一套超值套裝 一片原價{1500}現在[1000]618限時下殺" [ref=f75e1750]'
+                              - generic [ref=f75e1751]:
+                                - paragraph [ref=f75e1755]:
+                                  - 'link "[小郭魔術]教學一套超值套裝 一片原價{1500}現在[1000]618限時下殺" [ref=f75e1756]':
+                                    - /url: /portal/product/909040352
+                                - generic [ref=f75e1758]: "主商品貨號: -"
+                                - generic [ref=f75e1760]: "商品 ID: 909040352"
+                            - generic [ref=f75e1762]: NT$7,999
+                            - generic [ref=f75e1771]: "1"
+                            - generic [ref=f75e1775]:
+                              - generic [ref=f75e1776]: 已售出 0
+                              - generic [ref=f75e1777]:
+                                - generic [ref=f75e1778]: 過去 30 天銷量 -
+                                - generic [ref=f75e1779]: 過去 30 天瀏覽量 -
+                          - generic [ref=f75e1786]:
+                            - generic [ref=f75e1791]:
+                              - generic [ref=f75e1792]: 魔術教學影片*12
+                              - generic [ref=f75e1793]: "商品選項貨號: -"
+                              - generic [ref=f75e1794]: "規格 ID: 775948716"
+                            - generic [ref=f75e1796]: "1"
+                            - generic [ref=f75e1799]: 已售出 0
+                    - row [ref=f75e1802]:
+                      - cell [ref=f75e1803]
+                      - 'cell "Dyson戴森 HP01涼暖空氣清淨機 二手良品 含遙控器 十段風速可調 Dyson戴森 HP01涼暖空氣清淨機 二手良品 含遙控器 十段風速可調 主商品貨號: - 商品 ID: 41379251800 規格 ID: 315641305238 1 已售出 0 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e1810]':
+                        - generic [ref=f75e1813]:
+                          - generic [ref=f75e1815] [cursor=pointer]:
+                            - img "Dyson戴森 HP01涼暖空氣清淨機 二手良品 含遙控器 十段風速可調" [ref=f75e1817]
+                            - generic [ref=f75e1818]:
+                              - paragraph [ref=f75e1822]:
+                                - link "Dyson戴森 HP01涼暖空氣清淨機 二手良品 含遙控器 十段風速可調" [ref=f75e1823]:
+                                  - /url: /portal/product/41379251800
+                              - generic [ref=f75e1825]: "主商品貨號: -"
+                              - generic [ref=f75e1827]:
+                                - generic [ref=f75e1828]: "商品 ID: 41379251800"
+                                - generic [ref=f75e1829]: "規格 ID: 315641305238"
+                          - generic [ref=f75e1831]: "1"
+                          - generic [ref=f75e1835]:
+                            - generic [ref=f75e1836]: 已售出 0
+                            - generic [ref=f75e1837]:
+                              - generic [ref=f75e1838]: 過去 30 天銷量 -
+                              - generic [ref=f75e1839]: 過去 30 天瀏覽量 -
+                    - row [ref=f75e1844]:
+                      - cell [ref=f75e1845]
+                      - 'cell "VICTORINOX 瑞士維氏 Werks Traveler 6.029吋尼龍軟殼行李箱黑(605411)618限時下殺 VICTORINOX 瑞士維氏 Werks Traveler 6.029吋尼龍軟殼行李箱黑(605411)618限時下殺 主商品貨號: - 商品 ID: 40468323927 規格 ID: 253878780458 1 已售出 0 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e1852]':
+                        - generic [ref=f75e1855]:
+                          - generic [ref=f75e1857] [cursor=pointer]:
+                            - img "VICTORINOX 瑞士維氏 Werks Traveler 6.029吋尼龍軟殼行李箱黑(605411)618限時下殺" [ref=f75e1859]
+                            - generic [ref=f75e1860]:
+                              - paragraph [ref=f75e1864]:
+                                - link "VICTORINOX 瑞士維氏 Werks Traveler 6.029吋尼龍軟殼行李箱黑(605411)618限時下殺" [ref=f75e1865]:
+                                  - /url: /portal/product/40468323927
+                              - generic [ref=f75e1867]: "主商品貨號: -"
+                              - generic [ref=f75e1869]:
+                                - generic [ref=f75e1870]: "商品 ID: 40468323927"
+                                - generic [ref=f75e1871]: "規格 ID: 253878780458"
+                          - generic [ref=f75e1873]: "1"
+                          - generic [ref=f75e1877]:
+                            - generic [ref=f75e1878]: 已售出 0
+                            - generic [ref=f75e1879]:
+                              - generic [ref=f75e1880]: 過去 30 天銷量 -
+                              - generic [ref=f75e1881]: 過去 30 天瀏覽量 -
+                    - row [ref=f75e1886]:
+                      - cell [ref=f75e1887]
+                      - 'cell "Werks Traveler 7.0 旅行箱 618限時下殺 Werks Traveler 7.0 旅行箱 618限時下殺 主商品貨號: - 商品 ID: 49157545383 規格 ID: 380669388077 1 已售出 0 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e1894]':
+                        - generic [ref=f75e1897]:
+                          - generic [ref=f75e1899] [cursor=pointer]:
+                            - img "Werks Traveler 7.0 旅行箱 618限時下殺" [ref=f75e1901]
+                            - generic [ref=f75e1902]:
+                              - paragraph [ref=f75e1906]:
+                                - link "Werks Traveler 7.0 旅行箱 618限時下殺" [ref=f75e1907]:
+                                  - /url: /portal/product/49157545383
+                              - generic [ref=f75e1909]: "主商品貨號: -"
+                              - generic [ref=f75e1911]:
+                                - generic [ref=f75e1912]: "商品 ID: 49157545383"
+                                - generic [ref=f75e1913]: "規格 ID: 380669388077"
+                          - generic [ref=f75e1915]: "1"
+                          - generic [ref=f75e1919]:
+                            - generic [ref=f75e1920]: 已售出 0
+                            - generic [ref=f75e1921]:
+                              - generic [ref=f75e1922]: 過去 30 天銷量 -
+                              - generic [ref=f75e1923]: 過去 30 天瀏覽量 -
+                    - row [ref=f75e1928]:
+                      - cell [ref=f75e1929]
+                      - 'cell "卡莉娜（CALINA）四輪拉桿旋轉拖把組，型號為 CLN-1500 卡莉娜（CALINA）四輪拉桿旋轉拖把組，型號為 CLN-1500 主商品貨號: - 商品 ID: 43480462032 規格 ID: 282578259615 已售完 已售出 1 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e1936]':
+                        - generic [ref=f75e1939]:
+                          - generic [ref=f75e1941] [cursor=pointer]:
+                            - img "卡莉娜（CALINA）四輪拉桿旋轉拖把組，型號為 CLN-1500" [ref=f75e1943]
+                            - generic [ref=f75e1944]:
+                              - paragraph [ref=f75e1948]:
+                                - link "卡莉娜（CALINA）四輪拉桿旋轉拖把組，型號為 CLN-1500" [ref=f75e1949]:
+                                  - /url: /portal/product/43480462032
+                              - generic [ref=f75e1951]: "主商品貨號: -"
+                              - generic [ref=f75e1953]:
+                                - generic [ref=f75e1954]: "商品 ID: 43480462032"
+                                - generic [ref=f75e1955]: "規格 ID: 282578259615"
+                          - generic [ref=f75e1957]: 已售完
+                          - generic [ref=f75e1962]:
+                            - generic [ref=f75e1963]: 已售出 1
+                            - generic [ref=f75e1964]:
+                              - generic [ref=f75e1965]: 過去 30 天銷量 -
+                              - generic [ref=f75e1966]: 過去 30 天瀏覽量 -
+                    - row [ref=f75e1971]:
+                      - cell [ref=f75e1972]
+                      - 'cell "《無敵破壞王2：網路大暴走》破壞王雷夫鑰匙圈 《無敵破壞王2：網路大暴走》破壞王雷夫鑰匙圈 主商品貨號: - 商品 ID: 43831378146 規格 ID: 426003116199 1 已售出 0 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e1979]':
+                        - generic [ref=f75e1982]:
+                          - generic [ref=f75e1984] [cursor=pointer]:
+                            - img "《無敵破壞王2：網路大暴走》破壞王雷夫鑰匙圈" [ref=f75e1986]
+                            - generic [ref=f75e1987]:
+                              - paragraph [ref=f75e1991]:
+                                - link "《無敵破壞王2：網路大暴走》破壞王雷夫鑰匙圈" [ref=f75e1992]:
+                                  - /url: /portal/product/43831378146
+                              - generic [ref=f75e1994]: "主商品貨號: -"
+                              - generic [ref=f75e1996]:
+                                - generic [ref=f75e1997]: "商品 ID: 43831378146"
+                                - generic [ref=f75e1998]: "規格 ID: 426003116199"
+                          - generic [ref=f75e2000]: "1"
+                          - generic [ref=f75e2004]:
+                            - generic [ref=f75e2005]: 已售出 0
+                            - generic [ref=f75e2006]:
+                              - generic [ref=f75e2007]: 過去 30 天銷量 -
+                              - generic [ref=f75e2008]: 過去 30 天瀏覽量 -
+                    - row [ref=f75e2013]:
+                      - cell [ref=f75e2014]
+                      - 'cell "大耳狗喜拿_文具收藏盒 大耳狗喜拿_文具收藏盒 主商品貨號: - 商品 ID: 45961559468 規格 ID: 411003103377 1 已售出 0 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e2021]':
+                        - generic [ref=f75e2024]:
+                          - generic [ref=f75e2026] [cursor=pointer]:
+                            - img "大耳狗喜拿_文具收藏盒" [ref=f75e2028]
+                            - generic [ref=f75e2029]:
+                              - paragraph [ref=f75e2033]:
+                                - link "大耳狗喜拿_文具收藏盒" [ref=f75e2034]:
+                                  - /url: /portal/product/45961559468
+                              - generic [ref=f75e2036]: "主商品貨號: -"
+                              - generic [ref=f75e2038]:
+                                - generic [ref=f75e2039]: "商品 ID: 45961559468"
+                                - generic [ref=f75e2040]: "規格 ID: 411003103377"
+                          - generic [ref=f75e2042]: "1"
+                          - generic [ref=f75e2046]:
+                            - generic [ref=f75e2047]: 已售出 0
+                            - generic [ref=f75e2048]:
+                              - generic [ref=f75e2049]: 過去 30 天銷量 -
+                              - generic [ref=f75e2050]: 過去 30 天瀏覽量 -
+                    - row [ref=f75e2055]:
+                      - cell [ref=f75e2056]
+                      - 'cell "Harrow Dynasty 系列的球拍袋 壁球 羽球 網球 運動用品 Harrow Dynasty 系列的球拍袋 壁球 羽球 網球 運動用品 主商品貨號: - 商品 ID: 40430470586 規格 ID: 355854116611 1 已售出 0 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e2063]':
+                        - generic [ref=f75e2066]:
+                          - generic [ref=f75e2068] [cursor=pointer]:
+                            - img "Harrow Dynasty 系列的球拍袋 壁球 羽球 網球 運動用品" [ref=f75e2070]
+                            - generic [ref=f75e2071]:
+                              - paragraph [ref=f75e2075]:
+                                - link "Harrow Dynasty 系列的球拍袋 壁球 羽球 網球 運動用品" [ref=f75e2076]:
+                                  - /url: /portal/product/40430470586
+                              - generic [ref=f75e2078]: "主商品貨號: -"
+                              - generic [ref=f75e2080]:
+                                - generic [ref=f75e2081]: "商品 ID: 40430470586"
+                                - generic [ref=f75e2082]: "規格 ID: 355854116611"
+                          - generic [ref=f75e2084]: "1"
+                          - generic [ref=f75e2088]:
+                            - generic [ref=f75e2089]: 已售出 0
+                            - generic [ref=f75e2090]:
+                              - generic [ref=f75e2091]: 過去 30 天銷量 -
+                              - generic [ref=f75e2092]: 過去 30 天瀏覽量 -
+                    - row [ref=f75e2097]:
+                      - cell [ref=f75e2098]
+                      - 'cell "[爵士鼓譜] 孤勇者電子版 版本:簡單 免運費 未上架 [爵士鼓譜] 孤勇者電子版 版本:簡單 免運費 主商品貨號: - 商品 ID: 20488946112 規格 ID: 118913940575 99 已售出 0 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e2105]':
+                        - generic [ref=f75e2108]:
+                          - generic [ref=f75e2110] [cursor=pointer]:
+                            - img "[爵士鼓譜] 孤勇者電子版 版本:簡單 免運費" [ref=f75e2112]
+                            - generic [ref=f75e2113]:
+                              - generic [ref=f75e2114]: 未上架
+                              - paragraph [ref=f75e2122]:
+                                - link "[爵士鼓譜] 孤勇者電子版 版本:簡單 免運費" [ref=f75e2123]:
+                                  - /url: /portal/product/20488946112
+                              - generic [ref=f75e2125]: "主商品貨號: -"
+                              - generic [ref=f75e2127]:
+                                - generic [ref=f75e2128]: "商品 ID: 20488946112"
+                                - generic [ref=f75e2129]: "規格 ID: 118913940575"
+                          - generic [ref=f75e2131]: "99"
+                          - generic [ref=f75e2135]:
+                            - generic [ref=f75e2136]: 已售出 0
+                            - generic [ref=f75e2137]:
+                              - generic [ref=f75e2138]: 過去 30 天銷量 -
+                              - generic [ref=f75e2139]: 過去 30 天瀏覽量 -
+                    - row [ref=f75e2144]:
+                      - cell [ref=f75e2145]
+                      - 'cell "【台灣現貨】【都會型男 大容量後背包】 背包女 帆布 尼龍 防水 小後背包 電腦包 背包 後背包 書包 旅行. 【台灣現貨】【都會型男 大容量後背包】 背包女 帆布 尼龍 防水 小後背包 電腦包 背包 後背包 書包 旅行. 主商品貨號: - 商品 ID: 47859686904 規格 ID: 287578231396 已售完 已售出 1 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e2152]':
+                        - generic [ref=f75e2155]:
+                          - generic [ref=f75e2157] [cursor=pointer]:
+                            - img "【台灣現貨】【都會型男 大容量後背包】 背包女 帆布 尼龍 防水 小後背包 電腦包 背包 後背包 書包 旅行." [ref=f75e2159]
+                            - generic [ref=f75e2160]:
+                              - paragraph [ref=f75e2164]:
+                                - link "【台灣現貨】【都會型男 大容量後背包】 背包女 帆布 尼龍 防水 小後背包 電腦包 背包 後背包 書包 旅行." [ref=f75e2165]:
+                                  - /url: /portal/product/47859686904
+                              - generic [ref=f75e2167]: "主商品貨號: -"
+                              - generic [ref=f75e2169]:
+                                - generic [ref=f75e2170]: "商品 ID: 47859686904"
+                                - generic [ref=f75e2171]: "規格 ID: 287578231396"
+                          - generic [ref=f75e2173]: 已售完
+                          - generic [ref=f75e2178]:
+                            - generic [ref=f75e2179]: 已售出 1
+                            - generic [ref=f75e2180]:
+                              - generic [ref=f75e2181]: 過去 30 天銷量 -
+                              - generic [ref=f75e2182]: 過去 30 天瀏覽量 -
+                    - row [ref=f75e2187]:
+                      - cell [ref=f75e2188]
+                      - 'cell "commodore 美麗華戰車 21吋 二手行李箱 藍色 commodore 美麗華戰車 21吋 二手行李箱 藍色 主商品貨號: - 商品 ID: 45459451709 規格 ID: 385833794917 已售完 已售出 1 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e2195]':
+                        - generic [ref=f75e2198]:
+                          - generic [ref=f75e2200] [cursor=pointer]:
+                            - img "commodore 美麗華戰車 21吋 二手行李箱 藍色" [ref=f75e2202]
+                            - generic [ref=f75e2203]:
+                              - paragraph [ref=f75e2207]:
+                                - link "commodore 美麗華戰車 21吋 二手行李箱 藍色" [ref=f75e2208]:
+                                  - /url: /portal/product/45459451709
+                              - generic [ref=f75e2210]: "主商品貨號: -"
+                              - generic [ref=f75e2212]:
+                                - generic [ref=f75e2213]: "商品 ID: 45459451709"
+                                - generic [ref=f75e2214]: "規格 ID: 385833794917"
+                          - generic [ref=f75e2216]: 已售完
+                          - generic [ref=f75e2221]:
+                            - generic [ref=f75e2222]: 已售出 1
+                            - generic [ref=f75e2223]:
+                              - generic [ref=f75e2224]: 過去 30 天銷量 -
+                              - generic [ref=f75e2225]: 過去 30 天瀏覽量 -
+                    - row [ref=f75e2230]:
+                      - cell [ref=f75e2231]
+                      - 'cell "正品全新 百威 NBA Budweiser斜背包 未上架 正品全新 百威 NBA Budweiser斜背包 主商品貨號: - 商品 ID: 15645669966 規格 ID: 96768749036 已售完 已售出 1 過去 30 天銷量 - 過去 30 天瀏覽量 -" [ref=f75e2238]':
+                        - generic [ref=f75e2241]:
+                          - generic [ref=f75e2243] [cursor=pointer]:
+                            - img "正品全新 百威 NBA Budweiser斜背包" [ref=f75e2245]
+                            - generic [ref=f75e2246]:
+                              - generic [ref=f75e2247]: 未上架
+                              - paragraph [ref=f75e2255]:
+                                - link "正品全新 百威 NBA Budweiser斜背包" [ref=f75e2256]:
+                                  - /url: /portal/product/15645669966
+                              - generic [ref=f75e2258]: "主商品貨號: -"
+                              - generic [ref=f75e2260]:
+                                - generic [ref=f75e2261]: "商品 ID: 15645669966"
+                                - generic [ref=f75e2262]: "規格 ID: 96768749036"
+                          - generic [ref=f75e2264]: 已售完
+                          - generic [ref=f75e2269]:
+                            - generic [ref=f75e2270]: 已售出 1
+                            - generic [ref=f75e2271]:
+                              - generic [ref=f75e2272]: 過去 30 天銷量 -
+                              - generic [ref=f75e2273]: 過去 30 天瀏覽量 -
+                - table [ref=f75e2279]:
+                  - rowgroup [ref=f75e2282]:
+                    - row [ref=f75e2283]:
+                      - cell [ref=f75e2284]
+                    - row [ref=f75e2286]:
+                      - cell [ref=f75e2287]
+                    - row [ref=f75e2289]:
+                      - cell [ref=f75e2290]
+                    - row [ref=f75e2292]:
+                      - cell [ref=f75e2293]
+                    - row [ref=f75e2295]:
+                      - cell [ref=f75e2296]
+                    - row [ref=f75e2298]:
+                      - cell [ref=f75e2299]
+                    - row [ref=f75e2301]:
+                      - cell [ref=f75e2302]
+                    - row [ref=f75e2304]:
+                      - cell [ref=f75e2305]
+                    - row [ref=f75e2307]:
+                      - cell [ref=f75e2308]
+                    - row [ref=f75e2310]:
+                      - cell [ref=f75e2311]
+                    - row [ref=f75e2313]:
+                      - cell [ref=f75e2314]
+                    - row [ref=f75e2316]:
+                      - cell [ref=f75e2317]
+            - generic [ref=f75e2320]:
+              - generic [ref=f75e2321]:
+                - button [disabled] [ref=f75e2322]
+                - list [ref=f75e2326]:
+                  - listitem [ref=f75e2327] [cursor=pointer]: "1"
+                  - listitem [ref=f75e2328] [cursor=pointer]: "2"
+                  - listitem [ref=f75e2329] [cursor=pointer]: "3"
+                  - listitem [ref=f75e2330] [cursor=pointer]: "4"
+                  - listitem [ref=f75e2331] [cursor=pointer]: "5"
+                  - listitem [ref=f75e2332] [cursor=pointer]: ...
+                  - listitem [ref=f75e2333] [cursor=pointer]: "15"
+                - button [ref=f75e2334] [cursor=pointer]
+              - generic [ref=f75e2338]: 12 / 每頁
+    - generic [ref=f75e275]:
+      - text:   
+      - superscript [ref=f75e1166] [cursor=pointer]: "28"
+  - generic [ref=f75e1167]: mmmmmmmmmmlli
+  - generic: 你已成功修改一個商品

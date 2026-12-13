@@ -1,0 +1,12 @@
+- generic [ref=e2]:
+  - heading "房間 ZS7CA" [level=1] [ref=e10]
+  - generic [ref=e11]:
+    - generic [ref=e12]: http://localhost:8787/?room=ZS7CA
+    - button "複製邀請連結" [ref=e13] [cursor=pointer]
+  - generic [ref=e14]:
+    - heading "玩家（2）" [level=2] [ref=e15]
+    - generic [ref=e17]:
+      - text: Alice
+      - generic [ref=e18]: 房主
+    - generic [ref=e19]: Bob
+  - paragraph [ref=e21]: 等待房主開始遊戲...

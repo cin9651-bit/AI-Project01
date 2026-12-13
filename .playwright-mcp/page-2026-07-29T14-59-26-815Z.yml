@@ -1,0 +1,39 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e66]:
+    - heading "1,2,3遊戲" [level=1] [ref=f1e67]
+    - generic [ref=f1e68]: 09:44
+  - generic [ref=f1e69]:
+    - heading "我的手牌（9張，0勝）" [level=2] [ref=f1e70]
+    - generic [ref=f1e71]:
+      - generic [ref=f1e72]:
+        - generic [ref=f1e73]: "1"
+        - generic [ref=f1e74]: x3
+      - generic [ref=f1e75]:
+        - generic [ref=f1e76]: "2"
+        - generic [ref=f1e77]: x3
+      - generic [ref=f1e78]:
+        - generic [ref=f1e79]: "3"
+        - generic [ref=f1e80]: x3
+  - generic [ref=f1e81]:
+    - heading "挑戰對手" [level=2] [ref=f1e82]
+    - generic [ref=f1e83]:
+      - generic [ref=f1e84]:
+        - text: Bob
+        - generic [ref=f1e85]: 剩9張
+        - generic [ref=f1e86]: 對戰中
+      - generic [ref=f1e87]:
+        - generic [ref=f1e88]: 勝0
+        - button "挑戰" [disabled] [ref=f1e89]
+  - generic [ref=f1e91]:
+    - heading "與 Bob 對決！" [level=2] [ref=f1e92]
+    - paragraph [ref=f1e93]: 選一張牌，同時亮牌
+    - generic [ref=f1e94]:
+      - button "1 x3" [ref=f1e95] [cursor=pointer]:
+        - generic [ref=f1e96]: "1"
+        - generic [ref=f1e97]: x3
+      - button "2 x3" [ref=f1e98] [cursor=pointer]:
+        - generic [ref=f1e99]: "2"
+        - generic [ref=f1e100]: x3
+      - button "3 x3" [ref=f1e101] [cursor=pointer]:
+        - generic [ref=f1e102]: "3"
+        - generic [ref=f1e103]: x3

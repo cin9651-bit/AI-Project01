@@ -1,0 +1,41 @@
+- generic [ref=e2]:
+  - button "🏠 回首頁" [ref=e94] [cursor=pointer]
+  - generic [ref=e95]:
+    - heading "1,2,3遊戲" [level=1] [ref=e96]
+    - generic [ref=e97]: 09:54
+  - generic [ref=e98]:
+    - heading "我的手牌（9張，0勝）" [level=2] [ref=e99]
+    - generic [ref=e100]:
+      - generic [ref=e101]:
+        - generic [ref=e102]: "1"
+        - generic [ref=e103]: x3
+      - generic [ref=e104]:
+        - generic [ref=e105]: "2"
+        - generic [ref=e106]: x3
+      - generic [ref=e107]:
+        - generic [ref=e108]: "3"
+        - generic [ref=e109]: x3
+  - generic [ref=e110]:
+    - heading "挑戰對手" [level=2] [ref=e111]
+    - generic [ref=e112]:
+      - generic [ref=e113]:
+        - text: 電腦
+        - generic [ref=e114]: 電腦
+        - generic [ref=e115]: 剩9張
+        - generic [ref=e116]: 對戰中
+      - generic [ref=e117]:
+        - generic [ref=e118]: 勝0
+        - button "挑戰" [disabled] [ref=e119]
+  - generic [ref=e121]:
+    - heading "與 電腦 對決！" [level=2] [ref=e122]
+    - paragraph [ref=e123]: 選一張牌，同時亮牌
+    - generic [ref=e124]:
+      - button "1 x3" [ref=e125] [cursor=pointer]:
+        - generic [ref=e126]: "1"
+        - generic [ref=e127]: x3
+      - button "2 x3" [ref=e128] [cursor=pointer]:
+        - generic [ref=e129]: "2"
+        - generic [ref=e130]: x3
+      - button "3 x3" [ref=e131] [cursor=pointer]:
+        - generic [ref=e132]: "3"
+        - generic [ref=e133]: x3

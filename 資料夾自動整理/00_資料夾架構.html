@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>資料夾架構</title>
+<style>
+:root{--bg:#f6f5fb;--card:#fff;--ink:#1d1b26;--mute:#6b6880;--line:#e6e3f0;--accent:#5b4bc4;--accent-soft:#ece9fb;--hover:#f3f1fb}
+@media (prefers-color-scheme:dark){:root{--bg:#15141b;--card:#1f1d28;--ink:#ecebf3;--mute:#9a97ad;--line:#2f2c3b;--accent:#a99cff;--accent-soft:#2c2745;--hover:#262333}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}
+.sub{color:var(--mute);font-size:13px;word-break:break-all}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:24px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums}
+.stat span{color:var(--mute);font-size:13px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+.panel h2{font-size:15px;margin:0 0 12px}
+.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--line)}
+.bar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:13px}
+.legend a{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:6px;cursor:pointer}
+.legend a:hover{color:var(--accent)}
+.dot{width:10px;height:10px;border-radius:3px;flex:none}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tools input{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+.tools button{padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
+.tools button:hover{border-color:var(--accent);color:var(--accent)}
+ul{list-style:none;margin:0;padding-left:18px}
+#tree>ul{padding-left:0}
+.row{display:flex;align-items:center;gap:8px;padding:5px 8px;border-radius:8px;min-width:0}
+.row:hover{background:var(--hover)}
+.dir>.row{cursor:pointer;font-weight:600}
+.caret{width:14px;color:var(--mute);flex:none;transition:transform .15s;font-size:11px}
+.dir.open>.row .caret{transform:rotate(90deg)}
+.dir>ul{display:none}.dir.open>ul{display:block}
+.ico{flex:none;width:20px;text-align:center}
+.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0}
+.name a{color:inherit;text-decoration:none}.name a:hover{color:var(--accent);text-decoration:underline}
+.meta{color:var(--mute);font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{font-size:11px;padding:1px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);white-space:nowrap;font-weight:500}
+.hit{background:#ffe58a;color:#1d1b26;border-radius:3px}
+.note{color:var(--mute);font-size:13px;margin-top:10px}
+@media (max-width:600px){.meta.t{display:none}}
+</style></head><body><div class="wrap">
+<h1 id="title"></h1><div class="sub" id="path"></div>
+<div class="stats" id="stats"></div>
+<div class="panel"><h2>各資料夾檔案占比</h2><div class="bar" id="bar"></div><div class="legend" id="legend"></div></div>
+<div class="panel"><div class="tools"><input id="q" placeholder="搜尋檔名或資料夾…"><button id="ex">全部展開</button><button id="co">全部收合</button></div>
+<div id="tree"></div><div class="note" id="note"></div></div>
+</div>
+<script>
+const D={"root": "資料夾自動整理", "path": "/Users/victor/Downloads/AI Project01/資料夾自動整理", "time": "2026-10-09 14:16", "tree": {"n": "資料夾自動整理", "d": 1, "c": [{"n": "11_程式與資料", "d": 1, "c": [{"n": "build_windows.py", "s": 1252, "t": "2026-10-09"}, {"n": "rules.json", "s": 3767, "t": "2026-10-09"}, {"n": "資料夾自動整理.py", "s": 29909, "t": "2026-10-09"}], "f": 3, "s": 34928}, {"n": "12_壓縮檔", "d": 1, "c": [{"n": "資料夾自動整理_Windows打包套件.zip", "s": 13908, "t": "2026-10-09"}], "f": 1, "s": 13908}, {"n": "15_其他", "d": 1, "c": [{"n": "build_windows.cpython-314.pyc", "s": 2068, "t": "2026-10-09"}, {"n": "資料夾自動整理.cpython-314.pyc", "s": 52743, "t": "2026-10-09"}, {"n": "雙擊打包Windows版.bat", "s": 846, "t": "2026-10-09"}], "f": 3, "s": 55657}, {"n": "zz_舊版", "d": 1, "c": [{"n": "資料夾自動整理_AppleScript版.app", "d": 1, "c": [], "f": 8, "s": 575909, "o": "App／套件"}], "f": 8, "s": 575909}, {"n": "整理目錄.xlsx", "s": 9823, "t": "2026-10-09"}], "f": 16, "s": 690225}, "truncated": false};
+const C=["#5b4bc4","#e0679b","#2f9e8f","#e8a33d","#4a90d9","#9b6bd6","#d9634a","#6aa84f","#c27c0e","#3d7ea6","#b5527a","#7a8b99","#8e7cc3","#45818e","#a64d79"];
+const fmt=n=>{const u=["B","KB","MB","GB","TB"];let i=0;while(n>=1024&&i<4){n/=1024;i++}return (i?n.toFixed(1):n)+" "+u[i]};
+const ext=n=>(n.split(".").length>1?n.split(".").pop().toLowerCase():"");
+const ICON={pdf:"📕",doc:"📄",docx:"📄",pages:"📄",txt:"📝",md:"📝",xls:"📊",xlsx:"📊",csv:"📊",numbers:"📊",ppt:"📽️",pptx:"📽️",key:"📽️",jpg:"🖼️",jpeg:"🖼️",png:"🖼️",gif:"🖼️",heic:"🖼️",webp:"🖼️",svg:"🖼️",mp4:"🎬",mov:"🎬",mkv:"🎬",avi:"🎬",mp3:"🎵",m4a:"🎵",wav:"🎵",flac:"🎵",zip:"🗜️",rar:"🗜️","7z":"🗜️",gz:"🗜️",dmg:"💿",pkg:"💿",exe:"💿",msi:"💿",py:"🧩",js:"🧩",html:"🧩",json:"🧩",psd:"🎨",ai:"🎨",fig:"🎨",ttf:"🔤",otf:"🔤"};
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const enc=p=>p.split("/").map(encodeURIComponent).join("/");
+document.title=D.root+"｜資料夾架構";
+title.textContent="🗂️ "+D.root;
+path.textContent=D.path+"　·　更新於 "+D.time;
+const T=D.tree,dirs=T.c.filter(x=>x.d);let nd=0;(function w(n){n.c.forEach(x=>{if(x.d){nd++;w(x)}})})(T);
+stats.innerHTML=[["檔案總數",T.f.toLocaleString()],["總大小",fmt(T.s)],["第一層資料夾",dirs.length],["所有子資料夾",nd]].map(([k,v])=>`<div class="stat"><b>${v}</b><span>${k}</span></div>`).join("");
+const loose=T.c.filter(x=>!x.d).length,parts=dirs.map((x,i)=>({n:x.n,f:x.f,c:C[i%C.length]}));if(loose)parts.push({n:"（最上層散檔）",f:loose,c:"#9a97ad"});
+bar.innerHTML=parts.filter(p=>p.f).map(p=>`<i style="width:${p.f/Math.max(T.f,1)*100}%;background:${p.c}" title="${esc(p.n)}：${p.f}"></i>`).join("");
+legend.innerHTML=parts.map((p,i)=>`<a data-i="${i}"><span class="dot" style="background:${p.c}"></span>${esc(p.n)} <span class="meta">${p.f}</span></a>`).join("");
+function render(n,rel,depth){let h="<ul>";for(const x of n.c){const r=rel?rel+"/"+x.n:x.n;
+ if(x.d){const o=x.o?`<span class="tag">${x.o}・未整理</span>`:"";
+  h+=`<li class="dir${depth===0&&!x.o?"":""}" data-n="${esc(x.n.toLowerCase())}"><div class="row"><span class="caret">▶</span><span class="ico">${x.o?"📦":"📁"}</span><span class="name">${esc(x.n)}</span>${o}<span class="meta">${x.f} 個・${fmt(x.s)}</span></div>${x.o?"<ul></ul>":render(x,r,depth+1)}</li>`;}
+ else h+=`<li class="file" data-n="${esc(x.n.toLowerCase())}"><div class="row"><span class="caret"></span><span class="ico">${ICON[ext(x.n)]||"📄"}</span><span class="name"><a href="${enc(r)}" target="_blank">${esc(x.n)}</a></span><span class="meta t">${x.t}</span><span class="meta">${fmt(x.s)}</span></div></li>`;}
+ return h+"</ul>";}
+tree.innerHTML=render(T,"",0);
+if(D.truncated)note.textContent="檔案太多，只列出前 6000 個；數量與大小統計仍是完整的。";
+tree.addEventListener("click",e=>{const r=e.target.closest(".dir>.row");if(r&&!e.target.closest("a"))r.parentElement.classList.toggle("open")});
+const all=()=>tree.querySelectorAll(".dir");
+ex.onclick=()=>all().forEach(d=>d.classList.add("open"));co.onclick=()=>all().forEach(d=>d.classList.remove("open"));
+legend.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;const li=tree.querySelectorAll(":scope>ul>li.dir")[+a.dataset.i];if(li){li.classList.add("open");li.scrollIntoView({behavior:"smooth",block:"start"})}});
+q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase();
+ tree.querySelectorAll("li").forEach(li=>{li.style.display="";const nm=li.querySelector(":scope>.row .name");const a=nm.querySelector("a")||nm;a.innerHTML=esc(a.textContent)});
+ if(!v){all().forEach(d=>d.classList.remove("open"));return}
+ const walk=li=>{const self=li.dataset.n.includes(v);let kid=false;li.querySelectorAll(":scope>ul>li").forEach(c=>{if(walk(c))kid=true});
+  const show=self||kid;li.style.display=show?"":"none";if(kid)li.classList.add("open");
+  if(self){const nm=li.querySelector(":scope>.row .name");const a=nm.querySelector("a")||nm;const t=a.textContent,i=t.toLowerCase().indexOf(v);a.innerHTML=esc(t.slice(0,i))+'<span class="hit">'+esc(t.slice(i,i+v.length))+"</span>"+esc(t.slice(i+v.length))}
+  return show};
+ tree.querySelectorAll(":scope>ul>li").forEach(walk)});
+</script></body></html>

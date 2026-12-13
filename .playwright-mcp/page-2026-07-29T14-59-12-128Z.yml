@@ -1,0 +1,25 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e43]:
+    - heading "1,2,3遊戲" [level=1] [ref=f1e44]
+    - generic [ref=f1e45]: 09:59
+  - generic [ref=f1e46]:
+    - heading "我的手牌（9張，0勝）" [level=2] [ref=f1e47]
+    - generic [ref=f1e48]:
+      - generic [ref=f1e49]:
+        - generic [ref=f1e50]: "1"
+        - generic [ref=f1e51]: x3
+      - generic [ref=f1e52]:
+        - generic [ref=f1e53]: "2"
+        - generic [ref=f1e54]: x3
+      - generic [ref=f1e55]:
+        - generic [ref=f1e56]: "3"
+        - generic [ref=f1e57]: x3
+  - generic [ref=f1e58]:
+    - heading "挑戰對手" [level=2] [ref=f1e59]
+    - generic [ref=f1e60]:
+      - generic [ref=f1e61]:
+        - text: Bob
+        - generic [ref=f1e62]: 剩9張
+      - generic [ref=f1e63]:
+        - generic [ref=f1e64]: 勝0
+        - button "挑戰" [ref=f1e65] [cursor=pointer]

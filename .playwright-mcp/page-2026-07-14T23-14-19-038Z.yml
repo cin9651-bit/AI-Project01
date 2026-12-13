@@ -1,0 +1,170 @@
+- generic [active] [ref=f221e1]:
+  - generic [ref=f221e3]:
+    - generic [ref=f221e5]:
+      - link [ref=f221e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f221e11]:
+        - link "首頁" [ref=f221e17] [cursor=pointer]:
+          - /url: /
+        - link "我的商品" [ref=f221e27] [cursor=pointer]:
+          - /url: /portal/product
+      - button [ref=f221e60] [cursor=pointer]
+      - generic [ref=f221e65]: leo91408
+    - generic [ref=f221e1204]:
+      - list [ref=f221e1207]:
+        - listitem [ref=f221e1208]:
+          - generic [ref=f221e1209] [cursor=pointer]: 訂單管理
+          - list [ref=f221e1214]:
+            - listitem [ref=f221e1215]:
+              - link "我的銷售" [ref=f221e1217] [cursor=pointer]:
+                - /url: /portal/sale/order
+            - listitem [ref=f221e1220]:
+              - link "批次出貨" [ref=f221e1222] [cursor=pointer]:
+                - /url: /portal/sale/mass/ship
+            - listitem [ref=f221e1225]:
+              - link "退貨/退款/不成立" [ref=f221e1227] [cursor=pointer]:
+                - /url: /portal/sale/returnrefundcancel
+            - listitem [ref=f221e1230]:
+              - link "物流設定" [ref=f221e1232] [cursor=pointer]:
+                - /url: /portal/all-settings/shipping
+        - listitem [ref=f221e1235]:
+          - generic [ref=f221e1236] [cursor=pointer]: 商品管理
+          - list [ref=f221e1241]:
+            - listitem [ref=f221e1242]:
+              - link "我的商品" [ref=f221e1244] [cursor=pointer]:
+                - /url: /portal/product/list/live/all
+            - listitem [ref=f221e1247]:
+              - link "新增商品" [ref=f221e1249] [cursor=pointer]:
+                - /url: /portal/product/new?from=sidebar
+        - listitem [ref=f221e1252]:
+          - generic [ref=f221e1253] [cursor=pointer]: 行銷活動
+          - list [ref=f221e1258]:
+            - listitem [ref=f221e1259]:
+              - link "行銷活動" [ref=f221e1261] [cursor=pointer]:
+                - /url: /portal/marketing
+            - listitem [ref=f221e1264]:
+              - link "蝦皮廣告" [ref=f221e1266] [cursor=pointer]:
+                - /url: /portal/marketing/pas/index
+            - listitem [ref=f221e1269]:
+              - link "蝦皮聯盟行銷服務" [ref=f221e1271] [cursor=pointer]:
+                - /url: /portal/web-seller-affiliate/homepage
+            - listitem [ref=f221e1274]:
+              - link "直播短影音數據" [ref=f221e1276] [cursor=pointer]:
+                - /url: /creator-center
+            - listitem [ref=f221e1279]:
+              - link "我的行銷活動" [ref=f221e1281] [cursor=pointer]:
+                - /url: /portal/marketing/list/discount
+            - listitem [ref=f221e1284]:
+              - link "我的限時特賣" [ref=f221e1286] [cursor=pointer]:
+                - /url: /portal/marketing/shop-flash-sale/list
+            - listitem [ref=f221e1289]:
+              - link "優惠券" [ref=f221e1291] [cursor=pointer]:
+                - /url: /portal/marketing/vouchers/list
+            - listitem [ref=f221e1294]:
+              - link "蝦皮活動" [ref=f221e1296] [cursor=pointer]:
+                - /url: /portal/marketing/cmt/campaign
+        - listitem [ref=f221e1299]:
+          - generic [ref=f221e1300] [cursor=pointer]: 客服設置管理
+          - list [ref=f221e1305]:
+            - listitem [ref=f221e1306]:
+              - link "聊聊管理" [ref=f221e1308] [cursor=pointer]:
+                - /url: /portal/chat-management
+            - listitem [ref=f221e1311]:
+              - link "AI 賣場客服" [ref=f221e1313] [cursor=pointer]:
+                - /url: /shop-ai-assistant/home-page
+            - listitem [ref=f221e1316]:
+              - link "我的聊聊廣播" [ref=f221e1318] [cursor=pointer]:
+                - /url: /portal/crm/broadcast
+            - listitem [ref=f221e1321]:
+              - link "評價管理" [ref=f221e1323] [cursor=pointer]:
+                - /url: /portal/settings/shop/rating
+        - listitem [ref=f221e1326]:
+          - generic [ref=f221e1327] [cursor=pointer]: 財務管理
+          - list:
+            - listitem [ref=f221e1332]:
+              - link "我的進帳" [ref=f221e1334] [cursor=pointer]:
+                - /url: /portal/finance/income
+            - listitem [ref=f221e1337]:
+              - link "我的錢包" [ref=f221e1339] [cursor=pointer]:
+                - /url: /portal/finance/wallet/shopeepay
+            - listitem [ref=f221e1342]:
+              - link "銀行帳號" [ref=f221e1344] [cursor=pointer]:
+                - /url: /portal/finance/wallet/cards
+        - listitem [ref=f221e1347]:
+          - generic [ref=f221e1348] [cursor=pointer]: 數據中心
+          - list [ref=f221e1353]:
+            - listitem [ref=f221e1354]:
+              - link "賣家數據中心" [ref=f221e1356] [cursor=pointer]:
+                - /url: /datacenter/
+            - listitem [ref=f221e1359]:
+              - link "營運表現" [ref=f221e1361] [cursor=pointer]:
+                - /url: /portal/accounthealth
+        - listitem [ref=f221e1364]:
+          - generic [ref=f221e1365] [cursor=pointer]: 賣場管理
+          - list [ref=f221e1370]:
+            - listitem [ref=f221e1371]:
+              - link "賣場介紹" [ref=f221e1373] [cursor=pointer]:
+                - /url: /portal/settings/shop/profile
+            - listitem [ref=f221e1376]:
+              - link "賣場佈置" [ref=f221e1378] [cursor=pointer]:
+                - /url: /portal/decoration
+            - listitem [ref=f221e1381]:
+              - link "賣場設定" [ref=f221e1383] [cursor=pointer]:
+                - /url: /portal/all-settings/
+            - listitem [ref=f221e1386]:
+              - link "申訴中心" [ref=f221e1388] [cursor=pointer]:
+                - /url: /portal/appeal-center
+            - listitem [ref=f221e1391]:
+              - link "賣家任務" [ref=f221e1393] [cursor=pointer]:
+                - /url: /portal/seller-mission
+        - listitem [ref=f221e1396]:
+          - generic [ref=f221e1397] [cursor=pointer]: 付費服務中心
+          - list [ref=f221e1402]:
+            - listitem [ref=f221e1403]:
+              - link "付費服務中心" [ref=f221e1405] [cursor=pointer]:
+                - /url: /portal/value-add/home
+            - listitem [ref=f221e1408]:
+              - link "我的服務" [ref=f221e1410] [cursor=pointer]:
+                - /url: /portal/value-add/service
+      - generic [ref=f221e1417]:
+        - generic [ref=f221e1418]:
+          - generic [ref=f221e1419]: 我的商品
+          - generic [ref=f221e1420]:
+            - button [ref=f221e1422] [cursor=pointer]:
+              - generic [ref=f221e1423]:
+                - text: 商品內容設定工具
+                - superscript [ref=f221e1425]
+            - button "商品批次編輯工具" [ref=f221e1430] [cursor=pointer]
+            - button "新增商品" [ref=f221e1437] [cursor=pointer]
+        - generic [ref=f221e1449]:
+          - generic [ref=f221e1450] [cursor=pointer]: 全部
+          - generic [ref=f221e1453] [cursor=pointer]:
+            - text: 架上商品
+            - generic [ref=f221e1454]: (0)
+          - generic [ref=f221e1456] [cursor=pointer]:
+            - text: 違規/刪除
+            - generic [ref=f221e1457]: (0)
+          - generic [ref=f221e1459] [cursor=pointer]:
+            - text: 審核中
+            - generic [ref=f221e1460]: (0)
+          - generic [ref=f221e1462] [cursor=pointer]:
+            - text: 未上架 / 尚未刊登
+            - generic [ref=f221e1463]: (0)
+        - generic [ref=f221e1467]:
+          - generic [ref=f221e1470]:
+            - textbox "搜尋 商品名稱, 主商品貨號, 商品選項貨號, 商品ID" [ref=f221e1478]
+            - generic [ref=f221e1484]:
+              - generic [ref=f221e1485] [cursor=pointer]: 分類
+              - button [ref=f221e1488] [cursor=pointer]
+            - generic [ref=f221e1492]: 賣家行銷活動
+            - generic [ref=f221e1502]:
+              - button "搜尋" [ref=f221e1503] [cursor=pointer]
+              - button "重設" [ref=f221e1505] [cursor=pointer]
+              - button "展開" [ref=f221e1507] [cursor=pointer]
+          - generic [ref=f221e1513]:
+            - generic [ref=f221e1514]: 0 件商品
+            - button "以最近排序" [ref=f221e1519] [cursor=pointer]
+    - generic [ref=f221e697]:
+      - text:   
+      - superscript [ref=f221e716] [cursor=pointer]: "28"
+  - generic: 你已成功修改一個商品

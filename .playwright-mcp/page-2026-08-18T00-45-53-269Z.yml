@@ -1,0 +1,16 @@
+- generic [ref=e2]:
+  - button "❓ Q&A" [ref=e4] [cursor=pointer]
+  - generic [ref=e5]:
+    - generic [ref=e6]: Enter the Arena
+    - heading "不可能掌控" [level=1] [ref=e7]
+    - paragraph [ref=e12]: 改編自韓國生存綜藝的心理戰小遊戲，找朋友一起連線玩
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - text: 暱稱
+      - textbox "暱稱" [ref=e15]:
+        - /placeholder: 輸入你的名字
+    - button "🚪 建立新房間" [ref=e16] [cursor=pointer]
+    - paragraph [ref=e17]: 選一款遊戲，決定要拉幾個機器人直接開玩，還是建立真的房間、把邀請連結傳給朋友加入——同時間不同人各自建立的房間彼此獨立，不會互相干擾。
+    - generic [ref=e18]:
+      - textbox "有房號的話，輸入房號加入" [ref=e19]
+      - button "用房號加入" [ref=e20] [cursor=pointer]

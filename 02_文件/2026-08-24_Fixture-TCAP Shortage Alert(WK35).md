@@ -1,0 +1,315 @@
+# Fixture-TCAP Shortage Alert(WK35)
+(conversation id: 3118，共 1 封，2026-08-24，內容為增量差異)
+
+## 2026-08-24 09:01｜收件匣
+寄件者：TCAP_Production <TCAP_Production@mic.com.tw>
+收件者：HOU_BFT_PE <HOU_BFT_PE@mic.com.tw>; HOU_BFT TE <HOU_BFT_TE@mic.com.tw>; HOU_PMC_PMP <HOU_PMC@mic.com.tw>
+CC：chester.hwang (黃士哲 - MCT) <chester.hwang@mitaccomputing.com>; cl.chung (鍾兆良 - MCT) <cl.chung@mitaccomputing.com>; wen.chung (鍾雅雯 - MCT) <wen.chung@mitaccomputing.com>; mido.kao (高慶昇 - MCT) <mido.kao@mitaccomputing.com>; linda.huang (黃昱卿 - MCT) <linda.huang@mitaccomputing.com>; linda.huan (黃秀瓊 - MSL) <Linda.Huan@mic.com.tw>
+附件：FixtureShortageAlert_20260824.xlsx
+
+BFT - Fixture Shortage Alert
+Report Date : 2026.08.24
+⚠
+Fixture-TCAP Shortage Alert Based on Demand Forecast (W35)
+Bruno19(J014)
+Production Date
+BFT Test Date
+PN
+WO
+Demand Qty
+Fixture Shortage
+Option – Adjust Shipment (BFT End+2days)
+2026.08.21~2026.08.29
+2026.08.24~2026.08.27
+5411J014H007
+MHDA2608432B
+2800
+7
+09.09
+2026.08.22~2026.08.31
+2026.08.25~2026.08.28
+5411J014H007
+MHDA2608433B
+2800
+1
+09.01
+2026.08.23~2026.08.31
+2026.08.25~2026.08.28
+5412J0140038
+MHCA2608428
+4110
+11
+08.31
+2026.08.24~2026.09.01
+2026.08.26~2026.08.29
+5412J0140038
+MHCR2608403
+300
+1
+09.05
+2026.08.24~2026.09.01
+2026.08.26~2026.08.29
+5411J0140058
+MHDA2608417B
+2000
+4
+09.09
+2026.08.24~2026.09.01
+2026.08.26~2026.08.29
+5411J014H007
+MHDA2608442B
+2500
+9
+09.05
+2026.08.24~2026.09.01
+2026.08.26~2026.08.29
+5411J014H007
+MHDA2608435B
+2800
+10
+09.05
+2026.08.25~2026.09.02
+2026.08.27~2026.08.31
+5411J014H007
+MHDA2608444B
+2500
+8
+10.08
+2026.08.26~2026.09.03
+2026.08.28~2026.09.01
+5411J014H007
+MHDA2608446B
+3000
+6
+09.10
+2026.09.02~2026.09.10
+2026.09.04~2026.09.08
+5411J014H007
+MHDA2609407B
+2500
+4
+09.14
+2026.09.03~2026.09.11
+2026.09.05~2026.09.09
+5411J014H007
+MHDA2609409B
+3000
+8
+10.02
+2026.09.04~2026.09.12
+2026.09.07~2026.09.10
+5411J014H007
+MHDA2609421B
+2500
+9
+09.07
+2026.09.04~2026.09.12
+2026.09.07~2026.09.10
+5411J014H007
+MHDA2609422B
+2500
+9
+09.07
+2026.09.05~2026.09.14
+2026.09.08~2026.09.11
+5411J014H007
+MHDA2609423B
+2500
+9
+09.07
+2026.09.05~2026.09.14
+2026.09.08~2026.09.11
+5411J014H007
+MHDA2609424B
+2500
+9
+09.07
+2026.09.06~2026.09.14
+2026.09.08~2026.09.11
+5411J0140058
+MHDA2609403B
+2000
+6
+09.18
+2026.09.06~2026.09.14
+2026.09.08~2026.09.11
+5412J0140038
+MHCA2609402
+3702
+7
+09.24
+Read More...
+X12-2C(B091)
+Production Date
+BFT Test Date
+PN
+WO
+Demand Qty
+Fixture Shortage
+Option – Adjust Shipment (BFT End+2days)
+2026.08.30~2026.09.07
+2026.09.01~2026.09.04
+5411B0910031
+MHDA2608514B
+953
+8
+10.16
+Read More...
+M2810Z6(B105)
+Production Date
+BFT Test Date
+PN
+WO
+Demand Qty
+Fixture Shortage
+Option – Adjust Shipment (BFT End+2days)
+2026.09.06~2026.09.14
+2026.09.08~2026.09.11
+411B10500055
+PHDA2609953B
+185
+1
+09.16
+Read More...
+M2710G7(B102)
+Production Date
+BFT Test Date
+PN
+WO
+Demand Qty
+Fixture Shortage
+Option – Adjust Shipment (BFT End+2days)
+2026.08.18~2026.08.26
+2026.08.20~2026.08.24
+411B10200093
+PHDA2608232B
+8
+1
+No machine assigned
+2026.08.24~2026.09.01
+2026.08.26~2026.08.29
+411B10200088
+PHDA2608233B
+8
+1
+No machine assigned
+2026.09.28~2026.10.06
+2026.09.30~2026.10.03
+5411B1020019
+8
+1
+No machine assigned
+2026.09.28~2026.10.06
+2026.09.30~2026.10.03
+5411B1020018
+8
+1
+No machine assigned
+2026.10.19~2026.10.28
+2026.10.21~2026.10.24
+5411B1020018
+92
+1
+No machine assigned
+2026.10.19~2026.10.28
+2026.10.21~2026.10.24
+5411B1020019
+104
+1
+No machine assigned
+Read More...
+R2610Z6(B137)
+Production Date
+BFT Test Date
+PN
+WO
+Demand Qty
+Fixture Shortage
+Option – Adjust Shipment (BFT End+2days)
+2026.08.26~2026.09.03
+2026.08.28~2026.09.01
+411B13700042
+PHDA2608801B
+72
+1
+No machine assigned
+Read More...
+RMC(B127)
+Production Date
+BFT Test Date
+PN
+WO
+Demand Qty
+Fixture Shortage
+Option – Adjust Shipment (BFT End+2days)
+2026.08.28~2026.09.05
+2026.08.31~2026.09.03
+411B12700004
+PHDA2607661B
+30
+1
+No machine assigned
+2026.08.28~2026.09.05
+2026.08.31~2026.09.03
+5411B1270001
+PHDA2607660B
+54
+1
+No machine assigned
+Read More...
+Cosmos_E6-2C(B136)
+Production Date
+BFT Test Date
+PN
+WO
+Demand Qty
+Fixture Shortage
+Option – Adjust Shipment (BFT End+2days)
+2026.08.28~2026.09.05
+2026.08.31~2026.09.03
+411B13600024
+MHDA2608743B
+500
+4
+No machine assigned
+Read More...
+C3(B088)
+Production Date
+BFT Test Date
+PN
+WO
+Demand Qty
+Fixture Shortage
+Option – Adjust Shipment (BFT End+2days)
+2026.08.31~2026.09.08
+2026.09.02~2026.09.05
+5411B0880070
+MHDA2608519B
+360
+3
+No machine assigned
+2026.09.03~2026.09.11
+2026.09.05~2026.09.09
+5411B0880070
+MHDA2609501B
+400
+3
+No machine assigned
+Read More...
+M2610Z6(B125)
+Production Date
+BFT Test Date
+PN
+WO
+Demand Qty
+Fixture Shortage
+Option – Adjust Shipment (BFT End+2days)
+2026.10.12~2026.10.20
+2026.10.14~2026.10.17
+5411B1250003
+370
+6
+No machine assigned
+Read More...
+
+---

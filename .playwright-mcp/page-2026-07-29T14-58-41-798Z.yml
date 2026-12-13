@@ -1,0 +1,21 @@
+- generic [ref=f1e2]:
+  - heading "房間 ZS7CA" [level=1] [ref=f1e12]
+  - generic [ref=f1e13]:
+    - generic [ref=f1e14]: http://localhost:8787/?room=ZS7CA
+    - button "複製邀請連結" [ref=f1e15] [cursor=pointer]
+  - generic [ref=f1e16]:
+    - heading "玩家（1）" [level=2] [ref=f1e17]
+    - generic [ref=f1e19]:
+      - text: Alice
+      - generic [ref=f1e20]: 房主
+  - generic [ref=f1e21]:
+    - heading "開始遊戲" [level=2] [ref=f1e22]
+    - generic [ref=f1e23]:
+      - text: 時間限制（分鐘）
+      - combobox "時間限制（分鐘）" [ref=f1e24]:
+        - option "5"
+        - option "10" [selected]
+        - option "15"
+        - option "20"
+    - button "開始遊戲" [disabled] [ref=f1e25]
+    - paragraph [ref=f1e26]: 至少需要2位玩家

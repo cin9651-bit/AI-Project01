@@ -1,0 +1,18 @@
+# HOU Fremont & Cosmos  shortage report ----请pull in & update 交期
+(conversation id: 204，共 1 封，2026-08-20)
+
+## 2026-08-20 08:52｜收件匣
+寄件者：jennifer.hu (胡悠 - MSL) <jennifer.hu@mic.com.tw>
+收件者：sina.xiong (熊豪坤 - MSL) <Sina.Xiong@mic.com.tw>; xiang.li (劉立湘 - MSL) <Xiang.Li@mic.com.tw>; robin.lin (林俊甫 - MCT) <robin.lin@mitaccomputing.com>; roger_chen (陳弘毅 - MSL) <roger_chen@mic.com.tw>; emily.hsiung (熊億芳 - MCT) <emily.hsiung@mitaccomputing.com>; bruce.kao (高嘉揚 - MCT) <bruce.kao@mitaccomputing.com>; jimchen (陳政順 - MCT) <jimchen@mitaccomputing.com>; james_huang (黃偉昌 - MCT) <james_huang@mitaccomputing.com>; SBU_MC_MSL <SBU_MC_MSL@mic.com.tw>; MSL_SBU_PD <MSL_SBU_PD@mic.com.tw>
+CC：ivy.wu (吳芃樺 - MCT) <ivy.wu@mitaccomputing.com>; bella.wt.yu (余玟葶 - MCT) <bella.wt.yu@mitaccomputing.com>; chester.hwang (黃士哲 - MCT) <chester.hwang@mitaccomputing.com>; linda.huang (黃昱卿 - MCT) <linda.huang@mitaccomputing.com>; HOU_PMC_PMP <HOU_PMC@mic.com.tw>; EBU_HYVE_OFD <EBU_HYVE_OFD@mic.com.tw>; emily.hsiung (熊億芳 - MCT) <emily.hsiung@mitaccomputing.com>; doris.chou (周欣怡 - MCT) <doris.chou@mitaccomputing.com>; momo.chen (陳怡潔 - MCT) <momo.chen@mitaccomputing.com>; happy.lee (李麗華 - MSL) <happy.lee@mic.com.tw>; mandy.fan (范美良 - MCT) <mandy.fan@mitaccomputing.com>; richi.lu (呂瑞琪 - MCT) <richi.lu@mitaccomputing.com>; weki.hsu (許倩瑜 - MCT) <weki.hsu@mitaccomputing.com>; chihping.ken (根誌平 - MCT) <chihping.ken@mitaccomputing.com>; jojo.shi (徐子菊 - MCT) <jojo.shi@mitaccomputing.com>; eason.yh.chen (陳煜鑫 - MIC) <eason.yh.chen@mic.com.tw>; phoenix.lin (林意倫 - MCT) <phoenix.lin@mitaccomputing.com>; debby.mu.chen (陳慕容 - MCT) <debby.mu.chen@mitaccomputing.com>; m.c.lin (林羿君 - MCT) <m.c.lin@mitaccomputing.com>; pei.jung.lin (林沛蓉 - MCT) <pei.jung.lin@mitaccomputing.com>; bianca.ye (葉韻濤 - MSL) <bianca.ye@mic.com.tw>; owen.zhang (張行健 - MSL) <Owen.zhang@mic.com.tw>; simon.hwang (黃元澤 - MCT) <simon.hwang@mitaccomputing.com>; janice.chen (陳素惠 - MSL) <janice.chen@mic.com.tw>; mariane.shao (邵茜芸 - MCT) <mariane.shao@mitaccomputing.com>; sindy.tsai (蔡馨誼 - MCT) <sindy.tsai@mitaccomputing.com>; susan.chen (陳淑真 - MCT) <susan.chen@mitaccomputing.com>; carrie.zhou (周麗萍 - MSL) <Carrie.Zhou@mitaccomputing.com>; kelly.wanghf (汪慧芳 - MSL) <kelly.wanghf@mitaccomputing.com>; linna.chur (邱愛蓮 - MSL) <linna.chur@mitaccomputing.com>; linda.huan (黃秀瓊 - MSL) <Linda.Huan@mic.com.tw>; tina.l (李蕙菁 - MCT) <tina.l@mitaccomputing.com>; carol.wang (王欽蘭 - MCT) <carol.wang@mitaccomputing.com>; zona.huang (黃霈宜 - MCT) <zona.huang@mitaccomputing.com>; meiting.liu (劉美婷 - MCT) <meiting.liu@mitaccomputing.com>; vanissa.peng (彭鈺涵 - MCT) <vanissa.peng@mitaccomputing.com>; freeman.m (黃慶安 - MSL) <Freeman.M@mitaccomputing.com>; cathrine.wang (王碧瑩 - MCT) <cathrine.wang@mitaccomputing.com>; cherry.linn (林媼倩 - MCT) <cherry.linn@mitaccomputing.com>; carol.wang (王欽蘭 - MCT) <carol.wang@mitaccomputing.com>; zona.huang (黃霈宜 - MCT) <zona.huang@mitaccomputing.com>; weki.hsu (許倩瑜 - MCT) <weki.hsu@mitaccomputing.com>; doris.w (吳咨叡 - MCT) <doris.w@mitaccomputing.com>; lauren.yang (楊家怡 - MCT) <lauren.yang@mitaccomputing.com>; anna.wh.feng (馮文函 - MCT) <anna.wh.feng@mitaccomputing.com>
+附件：image001.png; Hyve HOU shortage report 0817-2026.xlsx
+
+Dear All,
+Bruno19 demand upside 112K and Hopper26 demand upside 1.6k in lase week. Updated HOU shortage till early Oct as attached file. Please try to pull in and update the delivery schedule of gating items. Thanks
+P.S. RR items for Cosmos E6-2C rack *250sets (MB*4250+SBD*34K)
+Hi Sina/Xiang/Roger/Emily/Robin/Bruce,
+Need your help to pull in the top gating items which remarked ”Yellow” of Fremont projects and RR items of Cosmos E6-2C to increase the CTB . Thanks
+Best regards,
+Jennifer.hu
+
+---

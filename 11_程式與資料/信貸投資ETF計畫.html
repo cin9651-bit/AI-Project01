@@ -1,0 +1,462 @@
+<!doctype html>
+<title>信貸啟動定期定額</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --bg:#EDF1F0;
+    --surface:#FFFFFF;
+    --surface-alt:#E3EAE6;
+    --ink:#16283A;
+    --ink-soft:#48596C;
+    --ink-faint:#7C8A99;
+    --accent:#A66A25;
+    --accent-deep:#7C531E;
+    --accent-ink:#4A3110;
+    --good:#2F7A4F;
+    --good-bg:#E4F1E8;
+    --warn:#B5432E;
+    --warn-bg:#F8E7E1;
+    --line:#D6DEDA;
+    --shadow: 0 1px 2px rgba(22,40,58,.06), 0 8px 24px rgba(22,40,58,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0F1720;
+      --surface:#17222E;
+      --surface-alt:#1D2B3A;
+      --ink:#E8EDF1;
+      --ink-soft:#AAB9C6;
+      --ink-faint:#7C8B99;
+      --accent:#DBA455;
+      --accent-deep:#F0C077;
+      --accent-ink:#FCE7C4;
+      --good:#67C48D;
+      --good-bg:#173425;
+      --warn:#E58969;
+      --warn-bg:#3A211B;
+      --line:#293B4B;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0F1720;
+    --surface:#17222E;
+    --surface-alt:#1D2B3A;
+    --ink:#E8EDF1;
+    --ink-soft:#AAB9C6;
+    --ink-faint:#7C8B99;
+    --accent:#DBA455;
+    --accent-deep:#F0C077;
+    --accent-ink:#FCE7C4;
+    --good:#67C48D;
+    --good-bg:#173425;
+    --warn:#E58969;
+    --warn-bg:#3A211B;
+    --line:#293B4B;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"IBM Plex Sans", "Noto Sans TC", system-ui, sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{ background:var(--accent); color:#fff; }
+
+  h1,h2,h3{
+    font-family:"Source Serif 4","Noto Serif TC",serif;
+    color:var(--ink);
+    text-wrap:balance;
+    font-weight:600;
+    letter-spacing:.01em;
+  }
+  a{ color:var(--accent-deep); }
+  a:focus-visible, button:focus-visible, .navlink:focus-visible{
+    outline:2px solid var(--accent); outline-offset:2px; border-radius:3px;
+  }
+
+  .wrap{ max-width:800px; margin:0 auto; padding:0 24px 96px; }
+
+  /* ---------- Header ---------- */
+  header.hero{
+    border-bottom:1px solid var(--line);
+    padding:56px 0 32px;
+  }
+  .eyebrow{
+    font-family:"IBM Plex Mono", monospace;
+    font-size:.78rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--accent-deep);
+    display:flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{
+    content:""; width:22px; height:1px; background:var(--accent);
+  }
+  h1.title{
+    font-size:clamp(1.9rem, 4vw, 2.6rem);
+    margin:14px 0 10px;
+    line-height:1.25;
+  }
+  .subtitle{ color:var(--ink-soft); font-size:1.02rem; max-width:56ch; }
+
+  /* ---------- Sticky mini nav ---------- */
+  nav.jump{
+    position:sticky; top:0; z-index:20;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  nav.jump .track{
+    max-width:800px; margin:0 auto; padding:10px 24px;
+    display:flex; gap:6px; overflow-x:auto; scrollbar-width:none;
+  }
+  nav.jump .track::-webkit-scrollbar{ display:none; }
+  .navlink{
+    font-family:"IBM Plex Mono", monospace;
+    font-size:.76rem;
+    color:var(--ink-soft);
+    background:var(--surface);
+    border:1px solid var(--line);
+    padding:6px 12px;
+    border-radius:999px;
+    white-space:nowrap;
+    text-decoration:none;
+    transition:color .15s, border-color .15s, background .15s;
+  }
+  .navlink:hover{ color:var(--accent-deep); border-color:var(--accent); }
+
+  /* ---------- Risk banner ---------- */
+  .banner{
+    margin:28px 0 8px;
+    padding:18px 20px;
+    background:var(--warn-bg);
+    border:1px solid color-mix(in srgb, var(--warn) 35%, var(--line));
+    border-left:4px solid var(--warn);
+    border-radius:6px;
+    font-size:.95rem;
+    color:var(--ink);
+  }
+  .banner strong{ color:var(--warn); }
+  .banner a{ font-weight:600; }
+
+  /* ---------- Stat strip ---------- */
+  .stats{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+    border-radius:8px;
+    overflow:hidden;
+    margin:28px 0 8px;
+  }
+  .stat{ background:var(--surface); padding:18px 16px; }
+  .stat .k{
+    font-family:"IBM Plex Mono", monospace;
+    font-size:.68rem; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--ink-faint);
+  }
+  .stat .v{
+    font-family:"IBM Plex Mono", monospace;
+    font-variant-numeric:tabular-nums;
+    font-size:1.32rem; font-weight:600; color:var(--ink); margin-top:6px;
+  }
+  .stat .v small{ font-size:.62rem; font-weight:500; color:var(--ink-faint); display:block; margin-top:3px; }
+  @media (max-width:640px){ .stats{ grid-template-columns:repeat(2,1fr); } }
+
+  /* ---------- Sections ---------- */
+  section{ padding:52px 0 8px; border-top:1px solid var(--line); }
+  section:first-of-type{ border-top:none; }
+  .section-index{
+    font-family:"IBM Plex Mono", monospace;
+    color:var(--accent);
+    font-size:.85rem;
+  }
+  h2{ font-size:1.5rem; margin:6px 0 6px; }
+  .lede{ color:var(--ink-soft); margin:0 0 24px; max-width:62ch; }
+  h3{ font-size:1.08rem; margin:32px 0 10px; color:var(--ink); }
+  h3 .tag{
+    font-family:"IBM Plex Mono", monospace; font-size:.7rem;
+    color:var(--accent-deep); background:color-mix(in srgb, var(--accent) 14%, transparent);
+    padding:2px 8px; border-radius:4px; margin-right:8px; letter-spacing:.03em;
+  }
+  p{ margin:0 0 14px; }
+  ul, ol{ margin:0 0 16px; padding-left:1.3em; }
+  li{ margin-bottom:6px; }
+
+  /* ---------- Tables ---------- */
+  .tblwrap{ overflow-x:auto; margin:16px 0 20px; border:1px solid var(--line); border-radius:8px; }
+  table{ width:100%; border-collapse:collapse; font-size:.92rem; min-width:520px; }
+  thead th{
+    text-align:left; font-family:"IBM Plex Mono",monospace; font-weight:600;
+    font-size:.72rem; letter-spacing:.05em; text-transform:uppercase;
+    color:var(--ink-faint); background:var(--surface-alt);
+    padding:11px 14px; border-bottom:1px solid var(--line);
+  }
+  tbody td{ padding:11px 14px; border-bottom:1px solid var(--line); color:var(--ink); }
+  tbody tr:last-child td{ border-bottom:none; }
+  tbody tr:nth-child(even){ background:color-mix(in srgb, var(--surface-alt) 45%, var(--surface)); }
+  td.num, th.num{ font-family:"IBM Plex Mono",monospace; font-variant-numeric:tabular-nums; text-align:right; }
+  td.emph{ color:var(--accent-deep); font-weight:600; }
+
+  /* ---------- Callouts ---------- */
+  .callout{
+    border:1px solid var(--line); border-radius:8px; padding:18px 20px;
+    margin:18px 0; background:var(--surface); box-shadow:var(--shadow);
+  }
+  .callout.good{ border-color:color-mix(in srgb, var(--good) 35%, var(--line)); background:var(--good-bg); }
+  .callout.warn{ border-color:color-mix(in srgb, var(--warn) 35%, var(--line)); background:var(--warn-bg); }
+  .callout h4{
+    margin:0 0 8px; font-family:"IBM Plex Mono",monospace; font-size:.76rem;
+    letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft);
+  }
+  .callout.good h4{ color:var(--good); }
+  .callout.warn h4{ color:var(--warn); }
+  .callout p:last-child{ margin-bottom:0; }
+
+  /* ---------- Risk grid ---------- */
+  .risks{ display:grid; grid-template-columns:1fr; gap:12px; margin:18px 0 24px; }
+  .risk{
+    display:grid; grid-template-columns:auto 1fr; gap:14px;
+    padding:16px 18px; background:var(--surface); border:1px solid var(--line); border-radius:8px;
+    align-items:start;
+  }
+  .risk .lvl{
+    font-family:"IBM Plex Mono",monospace; font-size:.68rem; font-weight:600;
+    padding:4px 10px; border-radius:999px; white-space:nowrap; margin-top:2px;
+  }
+  .lvl.high{ background:var(--warn-bg); color:var(--warn); border:1px solid color-mix(in srgb, var(--warn) 40%, transparent); }
+  .lvl.mid{ background:color-mix(in srgb, var(--accent) 16%, transparent); color:var(--accent-deep); border:1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+  .risk .body b{ display:block; margin-bottom:3px; color:var(--ink); }
+  .risk .body span{ color:var(--ink-soft); font-size:.93rem; }
+
+  /* ---------- Checklist ---------- */
+  .checklist{ list-style:none; padding:0; margin:16px 0 24px; display:grid; gap:8px; }
+  .checklist li{
+    display:flex; gap:12px; align-items:flex-start;
+    padding:12px 14px; background:var(--surface); border:1px solid var(--line); border-radius:7px;
+    margin:0;
+  }
+  .checklist .n{
+    font-family:"IBM Plex Mono",monospace; color:var(--accent-deep); font-weight:600; font-size:.85rem;
+    flex:none; width:1.6em;
+  }
+  .checklist b{ display:block; color:var(--ink); font-size:.95rem; }
+  .checklist span{ color:var(--ink-soft); font-size:.88rem; }
+
+  /* ---------- Verdict ---------- */
+  .verdict{
+    background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--accent);
+    border-radius:8px; padding:22px 24px; margin:20px 0; box-shadow:var(--shadow);
+  }
+  .verdict h4{
+    font-family:"IBM Plex Mono",monospace; font-size:.76rem; letter-spacing:.06em;
+    text-transform:uppercase; color:var(--accent-deep); margin:0 0 10px;
+  }
+  .verdict ol{ margin-bottom:0; }
+  .verdict li{ margin-bottom:10px; }
+  .verdict li:last-child{ margin-bottom:0; }
+
+  footer{
+    margin-top:56px; padding-top:24px; border-top:1px solid var(--line);
+    color:var(--ink-faint); font-size:.82rem;
+  }
+  footer .src{ margin:10px 0 18px; padding-left:1.2em; }
+  footer .src li{ margin-bottom:5px; }
+  footer a{ color:var(--ink-soft); }
+  .disclaimer{
+    font-size:.8rem; color:var(--ink-faint); background:var(--surface-alt);
+    border-radius:6px; padding:12px 14px; margin-top:14px;
+  }
+</style>
+
+<nav class="jump" aria-label="章節捷徑">
+  <div class="track">
+    <a class="navlink" href="#loan">01 信貸方案</a>
+    <a class="navlink" href="#invest">02 投資試算</a>
+    <a class="navlink" href="#risk">03 風險評估</a>
+    <a class="navlink" href="#verdict">04 我的建議</a>
+    <a class="navlink" href="#docs">05 準備文件</a>
+    <a class="navlink" href="#sources">資料來源</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">個人財務規劃 · 2026年9月</div>
+    <h1 class="title">信貸啟動定期定額：可行性與風險評估</h1>
+    <p class="subtitle">背景：首份工作滿3個月，月薪48,000元，計畫申請信貸並以每月約2萬元定期定額＋逢低加碼投入ETF，長期不賣出。</p>
+  </header>
+
+  <div class="banner">
+    <strong>先講風險：</strong>信貸投資的本質是「借錢買波動性資產」——貸款月付是固定義務，ETF淨值卻會漲跌。你現在在職僅3個月（多數公司試用期尚未結束），一旦收入中斷，會同時面對「要還債」和「投資可能正虧損」的雙重壓力。這份計畫會把可行的做法列出來，但<a href="#risk">第3節的風險評估</a>和<a href="#verdict">第4節的建議</a>請務必看完再決定金額。
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="k">DBR22倍法定上限</div><div class="v">105.6萬<small>理論值，非核貸保證</small></div></div>
+    <div class="stat"><div class="k">實際預估可貸</div><div class="v">20–40萬<small>年資3個月，保守估</small></div></div>
+    <div class="stat"><div class="k">預估核貸利率</div><div class="v">5–8%<small>年百分率，非牌告最低</small></div></div>
+    <div class="stat"><div class="k">打平所需年化報酬</div><div class="v">＞5–8%<small>需高於貸款利率才划算</small></div></div>
+  </div>
+
+  <section id="loan">
+    <div class="section-index">01 / 05</div>
+    <h2>信貸方案評估</h2>
+    <p class="lede">你的處境比一般申請人多一個變數：多數銀行內規要求現職年資滿6個月至1年，你目前僅滿3個月。這會直接壓低「實際核貸額度」與「拿到的利率」，跟網路上看到的最低牌告價有落差。</p>
+
+    <h3><span class="tag">1a</span>可貸金額</h3>
+    <p>信用貸款的法定天花板是 <b>DBR22倍</b>：全體金融機構無擔保負債（信用卡、信貸、現金卡加總）不得超過月均收入的22倍。以你月薪48,000元計算：</p>
+    <div class="tblwrap">
+      <table>
+        <thead><tr><th>項目</th><th class="num">倍數</th><th class="num">金額（元）</th><th>說明</th></tr></thead>
+        <tbody>
+          <tr><td>法定上限（DBR 22倍）</td><td class="num">22×</td><td class="num">1,056,000</td><td>理論值，銀行極少貸到滿</td></tr>
+          <tr><td>一般族群實務核貸區間</td><td class="num">15–18×</td><td class="num">720,000–864,000</td><td>需年資1年以上＋信用良好</td></tr>
+          <tr><td class="emph">你的實際預估區間</td><td class="num emph">4–8×</td><td class="num emph">190,000–380,000</td><td>年資僅3個月，銀行保守估算</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>換句話說，網路上算出的「105萬額度」對你目前不具參考意義——實際可能落在<b>20–40萬元</b>之間，而且銀行通常會要求提供「前一份工作的在職／離職證明」把年資累加到6個月以上；如果這是你的第一份工作，沒有前一份工作可以累加，核貸金額會更靠近下限，甚至部分銀行直接婉拒到滿6個月再申請。</p>
+
+    <h3><span class="tag">1b</span>利率與還款年限</h3>
+    <p>以下是目前（2026年9月）市場公開的信貸方案，作為比價基準——<b>牌告最低利率是最優信用族群才拿得到</b>，年資3個月的你，實際核給利率大概率落在中段甚至更高，建議用 <b>5%–8%</b> 抓保守值來規劃現金流。</p>
+    <div class="tblwrap">
+      <table>
+        <thead><tr><th>銀行 / 方案</th><th class="num">機動利率</th><th class="num">總費用年百分率</th><th class="num">最長年限</th></tr></thead>
+        <tbody>
+          <tr><td>樂天銀行 樂天貸</td><td class="num">2.12% 起</td><td class="num">—</td><td class="num">7年</td></tr>
+          <tr><td>將來銀行 將來免等貸</td><td class="num">2.38% 起</td><td class="num">—</td><td class="num">10年</td></tr>
+          <tr><td>永豐銀行（活動期至2026/9/30）</td><td class="num">2.67–14.84%</td><td class="num">2.58–15.68%</td><td class="num">7年</td></tr>
+          <tr><td>LINE Bank 分期信貸</td><td class="num">3.08% 起</td><td class="num">3.28–16.44%</td><td class="num">10年</td></tr>
+          <tr><td>台新銀行（信用卡循環利率基準）</td><td class="num">2.88–15%</td><td class="num">—</td><td class="num">依方案</td></tr>
+          <tr><td>玉山銀行（一般信貸另計，此為專案利率參考）</td><td class="num">2.86% 起</td><td class="num">—</td><td class="num">依方案</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>年限雖然最長可到7–10年，但<b>不建議為了降低月付而拉長年限</b>：年限越長，總利息成本越高，槓桿曝險的時間也拉得越長。這份計畫以 <b>3–5年期</b> 為主來試算。</p>
+
+    <h3><span class="tag">1c</span>推薦銀行方向</h3>
+    <ul>
+      <li><b>先問你的薪轉銀行。</b>如果你的薪水固定轉入某家銀行，該行看得到你實際入帳紀錄，即使年資短，核貸速度與額度通常會比「陌生申請」友善，也常有薪轉戶利率優惠——這是第一順位該詢問的對象。</li>
+      <li><b>純網銀（樂天銀行、LINE Bank、將來銀行）。</b>全數位審核、動用快、利率具競爭力，介面上對年輕／新鮮人申請人相對友善，適合線上直接比價試算。</li>
+      <li><b>傳統銀行信貸（永豐、台新、玉山等）。</b>作為額度與利率的比較基準，建議一次鎖定2–3家送件比較——短時間內申請太多家會被聯徵記錄扣分，反而拉低核貸條件。</li>
+    </ul>
+    <div class="callout">
+      <h4>提醒</h4>
+      <p>以上利率與額度為2026年9月查證的市場公開資訊，實際核貸結果因個人信用評分、聯徵記錄、銀行當下政策而異，僅供比價參考，非保證額度或利率。申請前建議直接電洽銀行客服，明確詢問「現職年資3個月」是否可受理、需否補前份工作年資證明。</p>
+    </div>
+  </section>
+
+  <section id="invest">
+    <div class="section-index">02 / 05</div>
+    <h2>投資規劃試算</h2>
+    <p class="lede">你的策略是：貸款下來後，以每月約2萬元的節奏定期定額＋逢低加碼投入ETF，短期不賣。這代表貸款本金會被「分批」投入市場，而不是一次全押。</p>
+
+    <h3><span class="tag">2a</span>貸款金額情境表</h3>
+    <p>下表用「每月投入2萬元」回推：貸款金額越大，資金分批投入市場所需的月數越長，同時月付本息也越高。假設核貸利率落在5–8%區間：</p>
+    <div class="tblwrap">
+      <table>
+        <thead><tr><th class="num">貸款金額</th><th class="num">2萬/月可投入月數</th><th class="num">5年期月付</th><th class="num">3年期月付</th></tr></thead>
+        <tbody>
+          <tr><td class="num">200,000</td><td class="num">10個月</td><td class="num">3,800–4,100</td><td class="num">6,000–6,300</td></tr>
+          <tr><td class="num emph">300,000</td><td class="num emph">15個月</td><td class="num emph">5,700–6,100</td><td class="num">9,000–9,400</td></tr>
+          <tr><td class="num">400,000</td><td class="num">20個月</td><td class="num">7,500–8,100</td><td class="num">12,000–12,500</td></tr>
+          <tr><td class="num">500,000</td><td class="num">25個月</td><td class="num">9,400–10,100</td><td class="num">15,000–15,700</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>單位：新台幣元。300,000元這一列以粗體標示，是第4節建議的起點金額。</p>
+
+    <h3><span class="tag">2b</span>現金流檢查（以30萬元、5年期為例）</h3>
+    <div class="tblwrap">
+      <table>
+        <thead><tr><th>項目</th><th class="num">金額（元／月）</th></tr></thead>
+        <tbody>
+          <tr><td>月薪</td><td class="num">48,000</td></tr>
+          <tr><td>勞健保／勞退自負額（估）</td><td class="num">−2,800</td></tr>
+          <tr><td>稅後約略可用</td><td class="num">45,200</td></tr>
+          <tr><td>生活開銷（房租／伙食／交通，請自行帶入實際數字）</td><td class="num">−25,000</td></tr>
+          <tr><td>貸款月付本息（5年期，5–8%）</td><td class="num">−5,700 ～ −6,100</td></tr>
+          <tr><td class="emph">每月剩餘可運用</td><td class="num emph">約 13,900–14,300</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>這筆剩餘的1.3–1.4萬元，是你之後<b>貸款用罄後接續定期定額，或優先拿去建立緊急預備金</b>的關鍵資金——見第4節建議。若與家人同住、生活開銷遠低於2.5萬，這個緩衝會更寬裕；若在外租屋，務必用自己的實際數字重算一次。</p>
+
+    <h3><span class="tag">2c</span>執行策略：定期定額＋逢低加碼</h3>
+    <ul>
+      <li><b>自動化扣款：</b>用券商定期定額功能設定每月固定扣款（例如每月5號2萬元），避免自己「選時機」導致情緒化決策。</li>
+      <li><b>逢低加碼要有明確規則，不是憑感覺：</b>例如「大盤或該檔ETF自波段高點回檔達10%時，額外加碼5千–1萬元」，並且加碼資金要是你事先規劃好、不影響貸款月付與生活費的閒錢，而非臨時挪用生活費。</li>
+      <li><b>貸款用完之後怎麼辦，現在就要想清楚：</b>貸款本金分15個月（以30萬為例）投完之後，若要繼續每月2萬元的定期定額，資金來源必須換成你自己的薪水結餘。這代表貸款只是「提早進場的啟動金」，長期能不能持續，取決於你屆時的薪水成長與儲蓄率，不是這筆貸款能保證的。</li>
+      <li><b>「短期不賣」需要事先想過最壞情境：</b>台股ETF歷史上出現過單年下跌20%–40%的情形（如2022年、2008年、2020年初）。既然策略是不賣，要能撐過帳面虧損的同時，還要準時繳貸款月付——這需要獨立於投資部位之外的現金，而不是打算「虧了就先賣一點應急」，那樣會違背你自己的策略。</li>
+    </ul>
+  </section>
+
+  <section id="risk">
+    <div class="section-index">03 / 05</div>
+    <h2>風險評估</h2>
+    <p class="lede">槓桿（借錢投資）不太會改變長期預期報酬率，但會顯著放大「運氣不好時」的傷害。以下依你目前處境排序。</p>
+    <div class="risks">
+      <div class="risk"><span class="lvl high">高</span><div class="body"><b>試用期／年資風險</b><span>多數公司試用期為3–6個月，你正處在這個階段。若試用不通過或短期內離職，會同時失去薪水來源與貸款還款能力，而ETF部位可能還沒有累積足夠的緩衝獲利。</span></div></div>
+      <div class="risk"><span class="lvl high">高</span><div class="body"><b>雙重打擊（市場下跌＋債務不變）</b><span>貸款本金與利息是固定義務，不會因為ETF淨值下跌而減少。如果進場後不久遇到修正，你會同時看到帳面虧損和每月固定要還的錢，這是心理與現金流的雙重壓力，也是很多人在低點被迫賣出的主因。</span></div></div>
+      <div class="risk"><span class="lvl mid">中</span><div class="body"><b>浮動利率風險</b><span>目前查到的方案多為機動利率，若市場利率走升，月付金額會跟著調高，压缩你原本規劃的「剩餘可運用」空間。</span></div></div>
+      <div class="risk"><span class="lvl mid">中</span><div class="body"><b>資金閒置成本（Cash Drag）</b><span>貸款是一次撥款，但你分15–25個月才投完。等待投入的資金若只是放活存，等於你已經開始付全額利息，卻只有部分資金真正參與市場——這段期間存在「借錢成本先發生、報酬後發生」的落差。</span></div></div>
+      <div class="risk"><span class="lvl mid">中</span><div class="body"><b>信用與後續理財彈性風險</b><span>信貸會計入你的負債紀錄，未來若要辦房貸、車貸或其他信貸，銀行會把這筆負債納入負債比計算，可能壓縮你之後更重要的借款額度（例如未來購屋）。</span></div></div>
+      <div class="risk"><span class="lvl mid">中</span><div class="body"><b>心理面：「不賣」是否真的撐得住</b><span>策略上寫「短期不賣」，但實際遇到帳面虧損2–3成、同時每月還要扣款繳貸款時，是否真的能不恐慌賣出，是計畫外最大的變數，建議先設想好最壞情境下自己的實際反應。</span></div></div>
+    </div>
+    <p>正面來看：台灣大盤型ETF（如0050）長期年化報酬歷史上多落在9%–10%左右（含股息），高於前述5–8%的預估貸款利率，理論上有正的利差空間；ETF配息需計入個人綜合所得稅，股票型ETF買賣另有0.1%證交稅。但「歷史平均」不等於「你進場後這幾年一定發生」，尤其你目前完全沒有緩衝的財務狀態下，序列風險（進場後恰好遇到下跌）的殺傷力會被放大。</p>
+  </section>
+
+  <section id="verdict">
+    <div class="section-index">04 / 05</div>
+    <h2>我的建議</h2>
+    <div class="verdict">
+      <h4>具體建議</h4>
+      <ol>
+        <li><b>先確認緊急預備金，這一步不能省略。</b>如果你目前沒有等值3–6個月生活費（以2.5萬元估，約7.5萬–15萬元）的現金存款，建議先用薪水存到這筆錢，再考慮貸款投資。理由：緊急預備金是你在試用期不確定、又背著貸款月付的情況下，唯一能讓你不被迫在低點賣出ETF的緩衝。</li>
+        <li><b>若已有緊急預備金、且仍想執行，貸款金額建議控制在20–30萬元，不建議貸好貸滿。</b>以30萬元、5年期估算，月付約5,700–6,100元，落在你薪水可負擔的範圍內，也讓貸款分批投入市場的期間（約15個月）不會拖太長。</li>
+        <li><b>等在職滿6個月至1年後再重新評估。</b>屆時銀行會把你視為「年資完整」的一般申請人，實際核貸額度與利率都會明顯改善，如果30萬元的規模執行下來感覺可控、心理上也撐得住波動，再考慮是否加碼或轉貸到更低利率的方案，會是更穩健的節奏。</li>
+        <li><b>如果現在就是想先動起來，折衷做法是先用薪水而非貸款，每月定期定額5千–1萬元。</b>用這幾個月時間實際體驗「帳戶下跌時自己的心理反應」，同時觀察自己在新工作是否穩定過了試用期，比一次借30萬元下去更能驗證這套策略適不適合你，成本也低很多。</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="docs">
+    <div class="section-index">05 / 05</div>
+    <h2>申貸準備文件</h2>
+    <p class="lede">建議一次備齊、鎖定2–3家銀行送件比較，避免短期內多次查詢聯徵記錄影響信用評分。</p>
+    <ol class="checklist">
+      <li><span class="n">1</span><div><b>身分證正反面影本</b><span>部分銀行需再附第二證件（健保卡、駕照擇一）。</span></div></li>
+      <li><span class="n">2</span><div><b>近期薪轉存摺封面＋內頁</b><span>呈現薪資入帳紀錄，通常需近1–3個月；這是短年資申請人最重要的財力佐證。</span></div></li>
+      <li><span class="n">3</span><div><b>勞保／就保投保資料表</b><span>可至勞保局e化服務系統或健保快易通App線上列印，用來佐證在職狀態與加保日期。</span></div></li>
+      <li><span class="n">4</span><div><b>在職證明或錄取通知／勞動合約</b><span>載明到職日、職稱、薪資，是第一份工作、沒有前份年資可累加時的關鍵補件。</span></div></li>
+      <li><span class="n">5</span><div><b>扣款帳戶存摺封面</b><span>供撥款與後續每月自動扣繳貸款本息使用。</span></div></li>
+      <li><span class="n">6</span><div><b>信用卡或其他銀行往來紀錄（如有）</b><span>持卡滿1年以上、無循環利息紀錄，有助於核貸與利率加分，非必要但建議附上。</span></div></li>
+      <li><span class="n">7</span><div><b>前一份工作在職／離職證明（如適用）</b><span>若非第一份工作，用來把年資累加到銀行要求的6個月至1年門檻，可能改善核貸額度與利率。</span></div></li>
+    </ol>
+    <div class="callout warn">
+      <h4>送件前務必電洽確認</h4>
+      <p>由於你現職僅滿3個月，不同銀行的內規差異很大——有些可直接受理、有些要求滿6個月。建議送件前先致電銀行客服，明確說明你的在職月數，確認是否可受理、需否補件，避免白跑一趟或留下不必要的聯徵查詢紀錄。</p>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>延伸閱讀：</b><a href="https://claude.ai/code/artifact/e7d2836d-3c5a-4fbe-9118-cbf0847d1362" target="_blank" rel="noopener">信貸投資讀本</a>——關於這個主題的文章、PTT實戰心得、真實案例與影片彙整。</p>
+    <p><b>資料時效：</b>本文所列利率、額度與方案為2026年9月查證的市場公開資訊，銀行隨時可能調整，請以官網當下公告與個人實際核貸結果為準。</p>
+    <p><b>資料來源</b></p>
+    <ol class="src">
+      <li><a href="https://www.money101.com.tw/blog/%E7%B4%94%E7%B6%B2%E9%8A%80%E4%BF%A1%E8%B2%B8-linebank%E4%BF%A1%E8%B2%B8-%E6%A8%82%E5%A4%A9%E4%BF%A1%E8%B2%B8-%E5%B0%87%E4%BE%86%E9%8A%80%E8%A1%8C%E4%BF%A1%E8%B2%B8-%E5%88%A9%E7%8E%87" target="_blank" rel="noopener">Money101｜純網銀信貸方案比較（LINE Bank／樂天銀行／將來銀行）</a></li>
+      <li><a href="https://www.cardu.com.tw/message/detail.php?33038=" target="_blank" rel="noopener">卡優新聞網｜2026信用貸款各銀行方案與優惠利率比較</a></li>
+      <li><a href="https://www.money101.com.tw/blog/%E4%BF%A1%E8%B2%B8%E9%A1%8D%E5%BA%A6%E6%9C%89%E5%A4%9A%E5%B0%91-%E6%8F%AD%E9%9C%B2%E9%8A%80%E8%A1%8C%E4%B8%8D%E6%9C%83%E8%AA%AA%E7%9A%84%E9%97%9C%E9%8D%B5%E6%95%B8%E5%AD%97" target="_blank" rel="noopener">Money101｜信貸額度上限、DBR22倍計算方式</a></li>
+      <li><a href="https://www.imoney.com.tw/article/credit-loans-notes/4-major-application-conditions-for-credit-loans" target="_blank" rel="noopener">台灣理財通｜信貸工作滿3個月才能辦嗎？申請條件說明</a></li>
+      <li><a href="https://banks.tw/newcomer-loans/" target="_blank" rel="noopener">Banks.tw｜社會新鮮人貸款過件方式</a></li>
+      <li><a href="https://www.sinotrade.com.tw/richclub/aiinvest/2026%E6%9C%80%E6%96%B0%E5%AE%9A%E6%9C%9F%E5%AE%9A%E9%A1%8DETF%E6%8E%92%E8%A1%8C-0050-0056-00878-00981A%E7%B8%BE%E6%95%88-%E9%85%8D%E6%81%AF%E8%88%87%E6%8A%95%E8%B3%87%E7%AD%96%E7%95%A5%E6%95%B4%E7%90%86-6a2a1773f94dd7bf77f5b2ac" target="_blank" rel="noopener">豐雲學堂｜2026最新定期定額ETF排行與投資策略</a></li>
+      <li><a href="https://vocus.cc/article/652ce239fd897800019f312f" target="_blank" rel="noopener">Vocus｜0050要定期定額還是等低點再買進？</a></li>
+    </ol>
+    <div class="disclaimer">本文為個人財務規劃參考整理，非正式理財顧問建議或投資邀約。信貸核貸結果、利率與投資報酬均存在不確定性，實際決策前請諮詢銀行與具資格的理財顧問，並以自身完整財務狀況為準。</div>
+  </footer>
+
+</div>

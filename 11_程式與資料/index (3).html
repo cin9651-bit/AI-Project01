@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tap Health｜零時病歷</title>
+<meta name="description" content="一款指令輸入式互動推理遊戲：暴風雪封院的一夜，四次「藍色代碼」，你要在集體失憶籠罩全院之前，找出真兇。">
+<style>
+  :root{
+    --bg: #060a0c;
+    --bg-panel: #0b1214;
+    --bg-input: #0e1618;
+    --line: #16302c;
+    --text: #cdece2;
+    --text-dim: #6f938a;
+    --accent: #35e2a6;
+    --accent-dim: #1f7a5c;
+    --alert: #ff5c5c;
+    --alert-dim: #7a2b2b;
+    --amber: #f5c15c;
+    --redact: #ff8fb3;
+  }
+  *{ box-sizing: border-box; }
+  html,body{
+    margin:0; padding:0; height:100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Noto Sans Mono TC", monospace;
+  }
+  body{
+    display:flex; flex-direction:column;
+    min-height:100vh;
+    min-height:100dvh;
+  }
+
+  /* ---------- header ---------- */
+  header{
+    padding: 14px 18px 10px;
+    border-bottom: 1px solid var(--line);
+    background: linear-gradient(180deg, #081011, transparent);
+    flex-shrink:0;
+  }
+  .titlebar{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px; flex-wrap:wrap;
+  }
+  .title{
+    font-size: 1.05rem; letter-spacing: 0.14em; font-weight:700; color: var(--accent);
+  }
+  .title small{ color: var(--text-dim); font-weight:400; letter-spacing:0.05em; }
+  .ecg{
+    height: 22px; width: 130px; flex-shrink:0;
+  }
+  .ecg svg{ width:100%; height:100%; display:block; }
+  .ecg path{
+    fill:none; stroke: var(--accent); stroke-width:1.6;
+    stroke-dasharray: 220; stroke-dashoffset: 220;
+    animation: pulse 2.4s linear infinite;
+    filter: drop-shadow(0 0 4px rgba(53,226,166,.55));
+  }
+  @keyframes pulse{
+    0%{ stroke-dashoffset: 220; }
+    60%{ stroke-dashoffset: 0; }
+    100%{ stroke-dashoffset: -10; }
+  }
+
+  /* ---------- terminal ---------- */
+  main{
+    flex:1; overflow:hidden; display:flex; flex-direction:column;
+    max-width: 900px; width:100%; margin: 0 auto; padding: 0 4px;
+  }
+  #viewport{
+    flex:1; overflow-y:auto; padding: 16px 14px 6px;
+    font-size: 0.86rem; line-height:1.65;
+  }
+  #viewport::-webkit-scrollbar{ width:8px; }
+  #viewport::-webkit-scrollbar-thumb{ background: var(--line); border-radius:4px; }
+
+  .line{ white-space: pre-wrap; word-break: break-word; margin: 0 0 6px; }
+  .line.echo{ color: var(--text-dim); }
+  .line.echo::before{ content: "▸ "; color: var(--accent-dim); }
+  .line.sys{ color: var(--text-dim); }
+  .line.err{ color: var(--amber); }
+  .line.alert{ color: var(--alert); font-weight:700; }
+  .line.win{ color: var(--accent); font-weight:700; }
+
+  .card{
+    border:1px solid var(--line); background: var(--bg-panel);
+    border-radius:6px; padding:10px 14px; margin: 4px 0 14px;
+  }
+  .card .hd{
+    color: var(--accent); font-size:0.72rem; letter-spacing:0.08em;
+    border-bottom:1px dashed var(--line); padding-bottom:6px; margin-bottom:8px;
+    display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;
+  }
+  .card .bd{ white-space: pre-wrap; color: var(--text); font-size:0.84rem; }
+  .card.alert{ border-color: var(--alert-dim); }
+  .card.alert .hd{ color: var(--alert); }
+  .card.win{ border-color: var(--accent-dim); }
+  .redact{ color: var(--redact); }
+
+  /* ---------- nav row ---------- */
+  .nav-row{
+    flex-shrink:0; display:flex; align-items:center; justify-content:center; gap:14px;
+    padding: 6px 14px; border-top:1px solid var(--line);
+  }
+  .nav-row button{
+    background:transparent; border:1px solid var(--line); color: var(--text-dim);
+    font: inherit; font-size:0.72rem; padding: 4px 12px; border-radius:20px; cursor:pointer;
+  }
+  .nav-row button:hover:not(:disabled){ border-color: var(--accent-dim); color: var(--accent); }
+  .nav-row button:disabled{ opacity:.3; cursor:default; }
+  .nav-row #navPos{ font-size:0.68rem; color: var(--text-dim); min-width: 60px; text-align:center; }
+
+  .prompt-row{
+    flex-shrink:0; display:flex; align-items:center; gap:8px;
+    border-top:1px solid var(--line); padding: 10px 14px;
+    background: var(--bg-input);
+  }
+  .prompt-row .caret{ color: var(--accent); font-weight:700; }
+  #cmd{
+    flex:1; background:transparent; border:none; outline:none;
+    color: var(--text); font: inherit; font-size:0.9rem;
+    caret-color: var(--accent);
+  }
+  #cmd::placeholder{ color: var(--text-dim); opacity:.7; }
+  #skipBoot{
+    background: transparent; border:1px solid var(--line); color: var(--text-dim);
+    font: inherit; font-size:0.7rem; padding: 4px 8px; border-radius:4px; cursor:pointer;
+    display:none;
+  }
+  #skipBoot.show{ display:inline-block; }
+  #skipBoot:hover{ border-color: var(--accent-dim); color: var(--accent); }
+
+  footer{
+    text-align:center; font-size:0.65rem; color: var(--text-dim);
+    padding: 6px 10px 10px; flex-shrink:0;
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+  }
+  footer a{ color: var(--accent-dim); }
+  #aboutBtn{
+    background:transparent; border:1px solid var(--line); color: var(--text-dim);
+    font: inherit; font-size:0.65rem; padding: 3px 9px; border-radius:20px; cursor:pointer;
+  }
+  #aboutBtn:hover{ border-color: var(--accent-dim); color: var(--accent); }
+
+  /* ---------- about overlay ---------- */
+  #aboutOverlay{
+    position:fixed; inset:0; background: rgba(2,5,6,.72);
+    display:none; align-items:center; justify-content:center; padding:20px; z-index:50;
+  }
+  #aboutOverlay.show{ display:flex; }
+  .about-card{
+    max-width: 480px; width:100%; max-height: 82vh; overflow-y:auto;
+    background: var(--bg-panel); border:1px solid var(--line); border-radius:10px;
+    padding: 22px 22px 20px; box-shadow: 0 20px 60px rgba(0,0,0,.5);
+  }
+  .about-card h2{
+    margin:0 0 4px; font-size:1rem; color: var(--accent); letter-spacing:0.05em;
+  }
+  .about-card .sub{ color: var(--text-dim); font-size:0.72rem; margin-bottom:16px; }
+  .about-card dl{ margin:0 0 16px; }
+  .about-card dt{
+    color: var(--accent); font-size:0.68rem; letter-spacing:0.08em; margin-top:12px;
+  }
+  .about-card dt:first-child{ margin-top:0; }
+  .about-card dd{
+    margin: 4px 0 0; color: var(--text); font-size:0.8rem; line-height:1.6;
+  }
+  .about-card code{
+    background: var(--bg-input); border:1px solid var(--line); border-radius:4px;
+    padding: 1px 5px; font-size: 0.76rem; color: var(--accent);
+  }
+  .notion-card{
+    display:flex; align-items:center; gap:10px; margin-top:18px;
+    border:1px solid var(--line); border-radius:8px; padding:10px 12px;
+    text-decoration:none; background: var(--bg-input);
+  }
+  .notion-card:hover{ border-color: var(--accent-dim); }
+  .notion-card .icon{ font-size:1.2rem; flex-shrink:0; }
+  .notion-card .meta{ font-size:0.68rem; color: var(--text-dim); line-height:1.5; }
+  .notion-card .meta b{ display:block; color: var(--text); font-size:0.78rem; font-weight:600; }
+  .about-close{
+    display:block; margin: 18px auto 0; background:transparent;
+    border:1px solid var(--line); color: var(--text-dim); border-radius:20px;
+    padding: 5px 18px; font: inherit; font-size:0.72rem; cursor:pointer;
+  }
+  .about-close:hover{ border-color: var(--accent-dim); color: var(--accent); }
+
+  @media (max-width: 560px){
+    .title{ font-size:0.92rem; }
+    .ecg{ width: 90px; }
+    #viewport{ font-size:0.8rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="titlebar">
+    <div class="title">TAP HEALTH <small>／ 零時病歷 · EMR 終端機</small></div>
+    <div class="ecg" aria-hidden="true">
+      <svg viewBox="0 0 220 40" preserveAspectRatio="none">
+        <path d="M0,20 L40,20 L52,20 L60,4 L70,36 L80,20 L96,20 L104,12 L112,28 L120,20 L220,20"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div id="viewport" role="log" aria-live="polite"></div>
+  <div class="nav-row">
+    <button id="navBack" type="button">‹ 上一步</button>
+    <span id="navPos"></span>
+    <button id="navForward" type="button">下一步 ›</button>
+  </div>
+  <div class="prompt-row">
+    <span class="caret">&gt;</span>
+    <input id="cmd" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="輸入指令，例如 help" />
+    <button id="skipBoot" type="button">略過開場</button>
+  </div>
+</main>
+
+<footer>
+  <span>Tap Health · Act 1 Demo — 框架致敬《Type Help》(William Rous)</span>
+  <button id="aboutBtn" type="button">ℹ️ 關於本專案</button>
+</footer>
+
+<div id="aboutOverlay" role="dialog" aria-modal="true" aria-label="關於本專案">
+  <div class="about-card">
+    <h2>TAP HEALTH · 零時病歷</h2>
+    <div class="sub">專案筆記 — Act 1 Demo</div>
+    <dl>
+      <dt>這是什麼</dt>
+      <dd>一款指令輸入式互動推理遊戲。暴風雪封院的一夜，廣播響起四次「藍色代碼」，
+        每響一次就有一人死去，而全院的人（包括玩家自己）都會集體忘記死者曾經存在——
+        你只能靠監視器門禁代碼、藥局領用單這些「機器不會遺忘」的紀錄，交叉比對出
+        矛盾，在天亮前找出真兇。</dd>
+      <dt>為什麼做</dt>
+      <dd>研究了《Type Help》（作者 William Rous）這款同類型指令式推理遊戲後，
+        借用它「指令查檔案 + 集體失憶詭計」的機制骨架，改寫成一個發生在醫院裡的
+        原創故事——故事、人物、文案全部重新創作，非改作或翻譯版本。</dd>
+      <dt>怎麼玩</dt>
+      <dd>輸入 <code>help</code> 看目前可用指令，<code>wait</code> 讓時間前進。
+        每次要進入下一個階段前，會有一段需要你自己比對兩份檔案才能算出答案的
+        推理確認（<code>confirm &lt;答案&gt;</code>）。畫面只顯示目前這一步，
+        用 <code>back</code>／<code>forward</code> 或畫面下方按鈕回頭查看比對。</dd>
+      <dt>目前進度</dt>
+      <dd>Act 1 完整可玩：16 份檔案、4 次藍色代碼、3 個推理確認關卡、
+        1 個識別證代碼保險箱謎題、1 個真兇。
+        Act 2（玩家自己的身分之謎）尚未開始製作。</dd>
+      <dt>關鍵檔案（本機）</dt>
+      <dd><code>AI Project01/tap_health/index.html</code>（遊戲本體）／
+        <code>DESIGN.md</code>（案件聖經：世界觀、人物表、真相、檔案清單）／
+        <code>README.md</code>（怎麼開啟、怎麼部署）</dd>
+    </dl>
+    <a class="notion-card" href="https://app.notion.com/p/3525d679de2280c988c9d0ab675fdd18" target="_blank" rel="noopener">
+      <span class="icon">📓</span>
+      <span class="meta"><b>Notion「AI學習」專案頁</b>對應記錄 — 🛠️ 工具與工作流清單</span>
+    </a>
+    <button class="about-close" id="aboutClose" type="button">關閉</button>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+/* ============================== 資料層 ============================== */
+
+var ORDER = ["OB-0","OB-1","NS-1","NS-2","SEC-0","ER-1","ER-2","CD-1","CD-2","PH-1","PH-2","SC-1","SC-2","OF-2","MG-1","OF-1"];
+
+var STAGE_EVENTS = [
+  null,
+  {
+    time:"23:47", loc:"305號房", victim:null,
+    narrative:
+      "遠處走廊傳來心電圖監視器刺耳的長音警報，接著是自動廣播：\n"+
+      "「藍色代碼，305號房。藍色代碼，305號房。」\n"+
+      "你聽見拖著醫療推車的腳步聲跑過你的房門口。\n"+
+      "幾分鐘後，一切安靜下來——太安靜了。",
+    note: "系統：305號房病患資料已無法比對到任何在院人員。"
+  },
+  {
+    time:"01:15", loc:"302號房", victim:"江美鳳",
+    narrative:
+      "「藍色代碼，302號房。藍色代碼，302號房。」\n"+
+      "你想起護理站交班紀錄裡提過302號房——一位姓江的老太太。\n"+
+      "但當警報聲停止的那一刻，你發現自己已經想不起她的姓氏怎麼寫了。",
+    note: "系統：江美鳳的病歷已改標記為『查無此人』。"
+  },
+  {
+    time:"02:40", loc:"藥局", victim:"何俊彥",
+    narrative:
+      "「藍色代碼，藥局。藍色代碼，藥局。」\n"+
+      "藥局在三樓，離護理站不遠，你聽見金屬托盤墜地的聲音。\n"+
+      "之後林護理師的廣播聲有些顫抖：「請所有非急救人員留在原地待命。」",
+    note: "系統：何俊彥的個人資料已無法對應到任何在職人員。"
+  },
+  {
+    time:"04:02", loc:"院長辦公室", victim:"傅萊明",
+    narrative:
+      "「藍色代碼，院長辦公室。藍色代碼，院長辦公室。」\n"+
+      "這是今晚第四次了。\n"+
+      "風雪聲忽然變得很遠，你只聽得見自己的心跳——一下，一下，\n"+
+      "規律得像是廣播裡那句反覆播送的警示音。\n"+
+      "天快亮了，聯外電話線路的指示燈，第一次亮了起來。",
+    note: "系統：傅萊明的人事資料已無法對應到任何在院人員。"
+  }
+];
+
+var FILES = {
+  "OB-0": {
+    title:"病患辨識手環資料", loc:"觀察室", stage:0, redactable:false,
+    content:
+      "病患辨識手環 —— 序號已模糊不清\n"+
+      "可辨讀文字：「… A P …」\n"+
+      "其餘刻痕遭外力刮除，僅剩「TAP」三字可辨識。\n"+
+      "手環內側嵌有一枚小型感應晶片，靠近終端機時會發出提示音：\n"+
+      "「嗶——嗶——」，與病房心電圖監視器的心跳聲同步。\n\n"+
+      "〔系統備註：此為你目前唯一的身分線索。〕"
+  },
+  "OB-1": {
+    title:"TAP 入院病歷（殘缺）", loc:"觀察室", stage:0, redactable:false,
+    content:
+      "姓名：__________（欄位空白，系統顯示「查無資料」）\n"+
+      "入院日期：本院氣象紀錄顯示為入冬首場暴風雪當日\n"+
+      "主訴：意識喪失、逆行性失憶\n"+
+      "生命徵象：穩定\n"+
+      "主治醫師：陳偉仁\n\n"+
+      "醫師手寫備註：\n"+
+      "「個案情況特殊，暫不對外通報，另案處理。—陳」\n\n"+
+      "血液檢驗附註：萊瑟諾（Lethenol）代謝殘留物 —— 微量陽性"
+  },
+  "NS-1": {
+    title:"22:00 護理站交班紀錄", loc:"護理站", stage:0, redactable:true,
+    content:
+      "夜班交接 22:00\n\n"+
+      "在院人員：\n"+
+      "－ 主治醫師 陳偉仁（值班）\n"+
+      "－ 護理長 林郁婷（夜班）\n"+
+      "－ 保全 周金水（巡邏）\n"+
+      "－ 藥劑師 何俊彥（加班盤點）\n"+
+      "－ 302號房 江美鳳（65歲，心臟病史，本院董事）\n"+
+      "－ 305號房 車禍傷患一名（意識不清，身分待確認）\n"+
+      "－ 觀察室 TAP（失憶個案，陳醫師特案）\n\n"+
+      "氣象：暴風雪持續增強，聯外道路預計清晨才可能搶通，對外通訊已中斷。\n"+
+      "院長 傅萊明 本晚留院，於辦公室處理院務。"
+  },
+  "NS-2": {
+    title:"廣播記錄簿", loc:"護理站", stage:0, redactable:false,
+    content: function(state){
+      if(state.stage === 0){
+        return "尚無廣播紀錄。輸入 wait 讓時間繼續前進，聆聽下一次廣播。";
+      }
+      var lines = [];
+      for(var i=1;i<=state.stage;i++){
+        var e = STAGE_EVENTS[i];
+        lines.push("　"+e.time+"　藍色代碼，"+e.loc+(e.victim ? "（"+e.victim+"）":""));
+      }
+      return "本院廣播系統自動留存紀錄（機器紀錄，不受人員記憶狀態影響）：\n\n"+lines.join("\n");
+    }
+  },
+  "SEC-0": {
+    title:"識別證代號對照表（部分受潮模糊）", loc:"護理站", stage:0, redactable:false,
+    content:
+      "本院醫療人員識別證代碼一覽\n"+
+      "〔除濕系統故障，部分字跡暈開，無法辨識〕\n\n"+
+      "STF-01　傅萊明　院長\n"+
+      "STF-02　陳偉仁　主治醫師\n"+
+      "STF-05　林郁婷　護理長\n"+
+      "STF-07　（字跡暈開）\n"+
+      "STF-09　何俊彥　藥劑師\n\n"+
+      "〔備註：保全人員的識別證另由監視室系統獨立管理，\n"+
+      "本表僅收錄醫療人員，供臨床端查核使用。〕"
+  },
+  "ER-1": {
+    title:"305號房病歷", loc:"305號房", stage:1, redactable:false,
+    content:
+      "病患：身分不明（車禍創傷，送醫時意識不清，未帶證件）\n"+
+      "入院時間：本院氣象紀錄暴風雪封路前，最後一批轉診病患\n"+
+      "傷勢：多處骨折、顱內出血，陳醫師會診後轉入觀察治療\n\n"+
+      "特別醫囑（陳偉仁 簽署）：\n"+
+      "「經傅萊明院長核可，納入萊瑟諾臨床觀察組，劑量 0.5ml，密切監測。」"
+  },
+  "ER-2": {
+    title:"監視器時間戳 23:40–23:52 · 305號房外走廊", loc:"305號房", stage:1, redactable:false,
+    content:
+      "〔機器自動紀錄，門禁讀卡系統——僅記錄識別證代碼，不記錄姓名〕\n\n"+
+      "23:41　STF-07　刷卡進入305號房外走廊\n"+
+      "23:42　STF-07　持藥物推車進入305號房\n"+
+      "23:46　STF-07　離開305號房\n"+
+      "23:47　305號房心電圖監視器　警報觸發（心律停止）\n"+
+      "23:48　廣播系統自動播送：藍色代碼，305號房\n"+
+      "23:52　STF-02　刷卡進入305號房，到場急救，宣告不治\n\n"+
+      "〔如需比對代碼對應人員身分，請參閱識別證代號對照表。〕"
+  },
+  "CD-1": {
+    title:"302號房病歷", loc:"302號房", stage:2, redactable:true,
+    content:
+      "病患：江美鳳，65歲\n"+
+      "病史：陳舊性心肌梗塞、心房顫動，長期服用抗凝血藥物\n"+
+      "入院原因：本次為定期回院複診留觀\n\n"+
+      "附註：病患為本院董事會成員之一，近期多次要求調閱藥局進出貨紀錄，\n"+
+      "另有一次與藥劑師何俊彥的非公開會談紀錄（詳見會議室預約系統）。"
+  },
+  "CD-2": {
+    title:"江美鳳的舉報信草稿（於床頭櫃尋獲）", loc:"302號房", stage:2, redactable:true,
+    content:
+      "（手寫信件草稿，未寄出）\n\n"+
+      "致 衛生福利部醫事司：\n\n"+
+      "本人於董事會職務中，發現本院傅萊明院長未經核准，於意識不清或\n"+
+      "無法表達同意之病患身上，秘密進行代號「萊瑟諾」的實驗性藥物人體\n"+
+      "試驗。該藥物副作用包含短暫性記憶喪失、規律性幻聽（患者形容如\n"+
+      "「心跳聲」或「遠方雷鳴」），過量注射恐危及生命。\n\n"+
+      "本人已與藥劑師何俊彥先生核對藥局領用紀錄，數量差異明顯，\n"+
+      "證據確鑿……\n\n"+
+      "（信件在此中斷，未完成）"
+  },
+  "PH-1": {
+    title:"藥局領藥紀錄表", loc:"藥局", stage:2, redactable:false,
+    content:
+      "〔電腦列印，機器紀錄〕\n"+
+      "萊瑟諾（Lethenol）本月領用紀錄\n\n"+
+      "本月初庫存：20 支\n"+
+      "－－\n"+
+      "10/xx　領用 3 支　醫囑：陳偉仁　病患：305號房\n"+
+      "10/xx　領用 1 支　醫囑：陳偉仁　病患：TAP（觀察室）\n"+
+      "10/xx　領用 5 支　醫囑：傅萊明院長本人簽核　病患欄：空白\n"+
+      "10/xx　領用 2 支　醫囑：傅萊明院長本人簽核　病患欄：空白\n"+
+      "－－\n"+
+      "今晚盤點：架上實際剩餘 5 支"
+  },
+  "PH-2": {
+    title:"何俊彥的私人筆記", loc:"藥局", stage:3, redactable:true,
+    content:
+      "（藥局辦公桌抽屜找到的筆記本內頁）\n\n"+
+      "盤點對不上快一個月了。院長簽核的領藥單，病患欄位永遠是空的——\n"+
+      "這不合規定。\n\n"+
+      "江董事今天找我談，她說她掌握了更完整的名單，想一起去衛福部。\n"+
+      "我答應幫她把這幾個月的領用單影本整理出來，藏在藥局保險箱夾層。\n\n"+
+      "今晚風雪這麼大，等班表結束我再去找她討論怎麼送出去。\n\n"+
+      "——如果你看到這篇筆記而我不在了，保險箱密碼是我太太的生日。"
+  },
+  "SC-1": {
+    title:"監視器主機門禁總表（整晚）", loc:"監視室", stage:3, redactable:false,
+    content:
+      "〔機器自動紀錄，門禁讀卡系統〕\n\n"+
+      "00:58　STF-07　刷卡進入302號房外走廊\n"+
+      "01:02　STF-07　持藥物推車進入302號房\n"+
+      "01:12　STF-07　離開302號房\n"+
+      "01:15　302號房心電圖監視器　警報觸發\n"+
+      "－－\n"+
+      "02:20　STF-07　刷卡進入藥局\n"+
+      "02:35　STF-07　離開藥局\n"+
+      "02:40　藥局內部警報觸發（送醫不治）\n"+
+      "－－\n"+
+      "03:50　STF-07　刷卡進入院長辦公室\n"+
+      "04:00　STF-07　離開院長辦公室\n"+
+      "04:02　院長辦公室隨身心電監測器　警報觸發"
+  },
+  "SC-2": {
+    title:"老周的巡邏日誌（本人手寫提供）", loc:"監視室", stage:3, redactable:false,
+    content:
+      "巡邏日誌　填寫人：周金水　識別證：STF-07\n\n"+
+      "22:00–23:30　一樓大廳、電梯間　巡查正常\n"+
+      "23:30–01:00　二樓病房區　巡查正常，全程未見異常\n"+
+      "01:00–02:30　三樓藥局、辦公室區　巡查正常\n"+
+      "02:30–04:00　一樓大廳　休息，待命中\n\n"+
+      "——一切正常，無異常事件。——\n\n"+
+      "〔系統提示：本檔案為當事人自述，與 SC-1 機器紀錄之時間、地點\n"+
+      "存在明顯出入，請自行比對。〕"
+  },
+  "OF-2": {
+    title:"院長與陳醫師往來紙條", loc:"院長辦公室", stage:4, redactable:true,
+    content:
+      "陳醫師　致　傅萊明院長：\n"+
+      "「江董事和藥局那邊都在查帳，這樣下去試驗會曝光，\n"+
+      "我不想再簽這些醫囑了。」\n\n"+
+      "傅萊明　回覆：\n"+
+      "「放心，交給老周處理就好，你只要顧好病歷紀錄別出紕漏。」"
+  },
+  "MG-1": {
+    title:"太平間驗屍紀錄", loc:"太平間", stage:4, redactable:false,
+    content:
+      "〔法醫初步紀錄〕\n\n"+
+      "305號房患者、302號房病患、藥局人員——三具遺體血液中均驗出\n"+
+      "萊瑟諾濃度嚴重超標，注射部位皆為靜脈留置針口，非自然給藥途徑。\n\n"+
+      "死因初步認定：藥物過量致心律不整猝死，非病歷所載之「自然死亡」。\n\n"+
+      "〔院長辦公室有一個電子鎖保險箱，尚未取得存取權限。\n"+
+      "請嘗試指令：code OF-1〕"
+  },
+  "OF-1": {
+    title:"Lethenol計畫備忘錄殘頁", loc:"院長辦公室保險箱", stage:4, redactable:false, puzzleGate:true,
+    content:
+      "〔院內機密備忘錄 — 傅萊明 撰〕\n\n"+
+      "萊瑟諾三期人體試驗進度報告\n\n"+
+      "受試對象需求：意識能力受限、家屬聯繫困難、短期內不會被外界\n"+
+      "查證身分者為佳。\n\n"+
+      "副作用觀察：受試者對規律性聲響（心跳監測器嗶聲）產生制約性\n"+
+      "焦慮，並伴隨事件相關記憶的選擇性喪失——目前推測為藥物對\n"+
+      "海馬迴的可逆性抑制。\n\n"+
+      "過量注射（>2ml）將導致心律不整，建議嚴格管控劑量。\n\n"+
+      "如試驗曝光，授權安全部門（STF-07）採取「必要清理措施」。"
+  }
+};
+
+var GATES = {
+  1: {
+    prompt:
+      "根據 ER-2 的門禁紀錄：STF-07 持藥物推車進入305號房的時間，\n"+
+      "跟警報觸發的時間，中間相隔幾分鐘？\n\n"+
+      "輸入 confirm <數字> 回答。",
+    check: function(ans){ return ans.trim() === "5"; },
+    hint1: "提示：比對「持推車進入病房」跟「警報觸發」這兩個時間戳記，兩者相減。",
+    solvedNote: "你在筆記本上記下：STF-07 有整整 5 分鐘獨自待在病房裡，足夠完成一次注射。"
+  },
+  2: {
+    prompt:
+      "根據 PH-1：本月初庫存 20 支，四筆領用紀錄合計一個數字，\n"+
+      "再用庫存減掉領用量、減掉今晚盤點剩餘的 5 支，帳面上少了幾支？\n\n"+
+      "輸入 confirm <數字> 回答。",
+    check: function(ans){ return ans.trim() === "4"; },
+    hint1: "提示：20 － (3+1+5+2) － 5 = ？",
+    solvedNote: "你在筆記本上記下：有 4 支萊瑟諾的去向，帳面上完全沒有紀錄。"
+  },
+  3: {
+    prompt:
+      "把 SC-1 的門禁代碼、跟 SC-2 巡邏日誌表頭登記的識別證代碼放在一起看——\n"+
+      "三次案發現場都出現過、同一個人的識別證代碼是？\n\n"+
+      "輸入 confirm <代碼> 回答。",
+    check: function(ans){ return ans.trim().toLowerCase().replace(/-/g,"") === "stf07"; },
+    hint1: "提示：SC-2 的表頭寫著填寫人的識別證代碼，跟 SC-1 裡反覆出現的代碼比對看看。",
+    solvedNote: "你在筆記本上記下：STF-07——三次「藍色代碼」，同一組代碼都在現場。"
+  }
+};
+
+var EPILOGUE_TEXT =
+  "你把所有非人腦記憶的紀錄攤開比對：監視器門禁代碼、藥局領用單、\n"+
+  "保全本人手寫的巡邏日誌——三起「藍色代碼」事件發生前，同一組識別證\n"+
+  "代碼都出現在同一個地點：STF-07，周金水。\n\n"+
+  "黎明前，暴風雪稍歇，聯外電話終於接通。你用護理站的分機撥出去\n"+
+  "的那一刻，才驚覺自己數了四次「藍色代碼」，卻一次都不記得那些\n"+
+  "名字曾經活著的樣子。\n\n"+
+  "但機器記得。\n\n"+
+  "—— CASE FILE A1 CLOSED ——\n"+
+  "死亡人數：4\n"+
+  "真相：萊瑟諾非法人體試驗 ＋ 保全周金水（識別證 STF-07）的滅口行動\n\n"+
+  "你自己的身分，以及「TAP」這個代號真正的意義，仍未解開。\n"+
+  "（第二幕．待續）";
+
+var COMMAND_HELP = {
+  help:    "help                顯示這份說明",
+  read:    "read <ID>           閱讀檔案（也可以直接輸入編號，例如 CD-1）",
+  list:    "list                已發現的檔案清單",
+  find:    "find <關鍵字>       全文搜尋，系統級，不受記憶抹除影響",
+  note:    "note <內容>         新增個人筆記",
+  notes:   "notes               查看所有筆記",
+  wait:    "wait                讓時間繼續前進",
+  confirm: "confirm <答案>      確認你的推理，通過後才能繼續前進",
+  code:    "code <ID>           嘗試開啟加密檔案",
+  guess:   "guess <代碼>        解鎖作業進行中使用",
+  diagnose:"diagnose <姓名/代碼> 提出最終診斷",
+  back:    "back                回上一步查看",
+  forward: "forward             回到下一步",
+  about:   "about               製作說明",
+  reset:   "reset confirm       清除進度，重新開始"
+};
+var COMMAND_ORDER = ["help","read","list","find","note","notes","wait","confirm","code","guess","diagnose","back","forward","about","reset"];
+
+/* ============================== 狀態層 ============================== */
+
+var SAVE_KEY = "tapHealthSave_v2";
+
+function initialDiscovered(){
+  return ORDER.filter(function(id){ return FILES[id].stage === 0; });
+}
+
+function defaultState(){
+  return {
+    stage: 0,
+    bootDone: false,
+    discovered: initialDiscovered(),
+    readFiles: [],
+    knownCommands: ["help","read","list","find","note","notes","wait","back","forward","about","reset"],
+    notes: [],
+    puzzles: { "OF-1": { solved:false, wrong:0 } },
+    activePuzzle: null,
+    gatesSolved: {},
+    gateAttempts: {},
+    diagnoseAttempts: 0,
+    solved: false,
+    viewLog: [],
+    viewIndex: -1
+  };
+}
+
+var state = loadState();
+
+function loadState(){
+  try{
+    var raw = localStorage.getItem(SAVE_KEY);
+    if(!raw) return defaultState();
+    var loaded = JSON.parse(raw);
+    var def = defaultState();
+    for(var k in def){ if(!(k in loaded)) loaded[k] = def[k]; }
+    if(!loaded.puzzles || !loaded.puzzles["OF-1"]) loaded.puzzles = def.puzzles;
+    return loaded;
+  }catch(e){
+    return defaultState();
+  }
+}
+
+function saveState(){
+  try{ localStorage.setItem(SAVE_KEY, JSON.stringify(state)); }catch(e){}
+}
+
+function deadNames(){
+  var names = [];
+  for(var i=1;i<=state.stage;i++){
+    var e = STAGE_EVENTS[i];
+    if(e && e.victim) names.push(e.victim);
+  }
+  return names;
+}
+
+function addKnownCommand(cmd){
+  if(state.knownCommands.indexOf(cmd) < 0) state.knownCommands.push(cmd);
+}
+
+/* ============================== HTML 建構工具 ============================== */
+
+function esc(s){
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+function escapeRegExp(s){ return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+
+function hLine(text, cls){
+  return '<div class="line'+(cls?" "+cls:"")+'">'+esc(text)+"</div>";
+}
+function hCard(header, body, cls){
+  return '<div class="card'+(cls?" "+cls:"")+'"><div class="hd">'+esc(header)+'</div><div class="bd">'+esc(body)+"</div></div>";
+}
+function hRedactCard(header, rawText){
+  var names = deadNames();
+  var bodyHtml;
+  if(names.length === 0){
+    bodyHtml = esc(rawText);
+  }else{
+    var pattern = names.map(escapeRegExp).join("|");
+    var re = new RegExp(pattern, "g");
+    var lastIndex = 0, m, parts = [];
+    while((m = re.exec(rawText))){
+      if(m.index > lastIndex) parts.push(esc(rawText.slice(lastIndex, m.index)));
+      parts.push('<span class="redact">❰已抹除❱</span>');
+      lastIndex = re.lastIndex;
+    }
+    if(lastIndex < rawText.length) parts.push(esc(rawText.slice(lastIndex)));
+    bodyHtml = parts.join("");
+  }
+  return '<div class="card"><div class="hd">'+esc(header)+'</div><div class="bd">'+bodyHtml+"</div></div>";
+}
+
+/* ============================== 檔案輔助 ============================== */
+
+function fileContent(id){
+  var f = FILES[id];
+  if(typeof f.content === "function") return f.content(state);
+  return f.content;
+}
+
+function newlyDiscovered(stage){
+  return ORDER.filter(function(id){ return FILES[id].stage === stage; });
+}
+
+function currentStageUnread(){
+  return ORDER.filter(function(id){
+    var f = FILES[id];
+    return f.stage === state.stage && !f.puzzleGate && state.readFiles.indexOf(id) < 0;
+  });
+}
+
+/* ============================== 指令實作（每個都回傳 HTML 字串） ============================== */
+
+function cmdHelp(){
+  var lines = COMMAND_ORDER.filter(function(c){ return state.knownCommands.indexOf(c) >= 0; })
+    .map(function(c){ return COMMAND_HELP[c]; });
+  return hCard("指令說明", lines.join("\n"));
+}
+
+function cmdList(){
+  if(state.discovered.length === 0) return hCard("EMR 檔案總覽", "目前沒有已知的檔案。");
+  var groups = {}, order = [];
+  state.discovered.forEach(function(id){
+    var f = FILES[id];
+    if(!groups[f.loc]){ groups[f.loc] = []; order.push(f.loc); }
+    groups[f.loc].push(id);
+  });
+  var out = [];
+  order.forEach(function(loc){
+    out.push("【"+loc+"】");
+    groups[loc].forEach(function(id){
+      var f = FILES[id];
+      var tag;
+      if(f.puzzleGate && !state.puzzles[id].solved) tag = "〔待解密〕";
+      else tag = state.readFiles.indexOf(id) >= 0 ? "〔已讀〕" : "〔未讀〕";
+      out.push("  "+id+"  "+f.title+"  "+tag);
+    });
+  });
+  return hCard("EMR 檔案總覽", out.join("\n"));
+}
+
+function cmdRead(idRaw){
+  var id = (idRaw||"").toUpperCase();
+  var f = FILES[id];
+  if(!f || state.discovered.indexOf(id) < 0){
+    return hLine("查無此檔案編號，或者你還沒有發現它。", "err");
+  }
+  if(f.puzzleGate && !state.puzzles[id].solved){
+    return hLine("此檔案已定位，但內容遭加密。輸入 code "+id+" 嘗試解密。", "err");
+  }
+  if(state.readFiles.indexOf(id) < 0){
+    state.readFiles.push(id);
+    if(id === "MG-1"){ addKnownCommand("code"); addKnownCommand("guess"); }
+  }
+  var raw = fileContent(id);
+  var html = f.redactable ? hRedactCard(id+"　"+f.title+"　／"+f.loc, raw) : hCard(id+"　"+f.title+"　／"+f.loc, raw);
+  saveState();
+  return html;
+}
+
+function cmdFind(keyword){
+  if(!keyword) return hLine("請輸入要搜尋的關鍵字，例如：find 萊瑟諾", "err");
+  var results = state.discovered.filter(function(id){
+    var f = FILES[id];
+    if(f.puzzleGate && !state.puzzles[id].solved) return false;
+    var raw = fileContent(id);
+    return raw.indexOf(keyword) >= 0 || f.title.indexOf(keyword) >= 0;
+  });
+  if(results.length === 0) return hLine("沒有找到符合「"+keyword+"」的檔案。", "sys");
+  var out = ["系統搜尋結果（機器全文檢索，不受人員記憶狀態影響）："];
+  results.forEach(function(id){ out.push("  "+id+" — "+FILES[id].title); });
+  return hCard("find: "+keyword, out.join("\n"));
+}
+
+function cmdCheck(){
+  var out = [];
+  var flavor = ["深夜，一切還算平靜。","已經經歷了一次死亡。","接連兩起死亡，風雪更大了。","第三個人也走了，天還沒亮。","黎明將至，你數到了第四次廣播。"][state.stage] || "";
+  out.push(flavor);
+  if(state.stage > 0){
+    out.push("");
+    out.push("目前為止的廣播紀錄：");
+    for(var i=1;i<=state.stage;i++){
+      var e = STAGE_EVENTS[i];
+      out.push("  "+e.time+"　"+e.loc+(e.victim?"（"+e.victim+"）":""));
+    }
+  }
+  out.push("");
+  out.push("已讀檔案："+state.readFiles.length+" 份");
+  out.push("個人筆記："+state.notes.length+" 則");
+  return hCard("案件進度", out.join("\n"));
+}
+
+function cmdNote(text){
+  if(!text) return hLine("請輸入筆記內容，例如：note 周金水在三次案發前都出現在現場", "err");
+  state.notes.push(text);
+  saveState();
+  return hLine("已記錄筆記 #"+state.notes.length+"。", "sys");
+}
+
+function cmdNotes(){
+  if(state.notes.length === 0) return hLine("尚無筆記。輸入 note <內容> 新增。", "sys");
+  var out = state.notes.map(function(n, i){ return (i+1)+". "+n; });
+  return hCard("個人筆記", out.join("\n"));
+}
+
+function cmdWait(){
+  if(state.activePuzzle) return hLine("解密作業進行中，請先完成，或輸入 exit 放棄。", "err");
+  if(state.stage >= 4) return hLine("夜已至盡頭，暴風雪漸歇。你只能提出你的診斷了。輸入 diagnose <姓名>。", "sys");
+
+  var unread = currentStageUnread();
+  if(unread.length) return hLine("你還沒仔細看過："+unread.join("、")+"。", "err");
+
+  var gate = GATES[state.stage];
+  if(gate && !state.gatesSolved[state.stage]){
+    addKnownCommand("confirm");
+    saveState();
+    return hCard("在你繼續之前……", gate.prompt, "alert");
+  }
+
+  state.stage++;
+  var e = STAGE_EVENTS[state.stage];
+  var parts = [];
+  parts.push(hLine("廣播：「藍色代碼，"+e.loc+"。藍色代碼，"+e.loc+"。」", "alert"));
+  parts.push(hCard(e.time+"　藍色代碼・"+e.loc, e.narrative, "alert"));
+  if(e.note) parts.push(hLine(e.note, "sys"));
+  var newly = newlyDiscovered(state.stage);
+  newly.forEach(function(id){ if(state.discovered.indexOf(id) < 0) state.discovered.push(id); });
+  if(newly.length) parts.push(hLine("已解鎖新檔案："+newly.join("、"), "sys"));
+  if(state.stage === 4) addKnownCommand("diagnose");
+  saveState();
+  return parts.join("");
+}
+
+function cmdConfirm(ans){
+  var gate = GATES[state.stage];
+  if(!gate) return hLine("目前沒有需要確認的推理。", "sys");
+  if(state.gatesSolved[state.stage]) return hLine("這個階段的推理已經確認過了。輸入 wait 繼續。", "sys");
+  if(!ans) return hLine("請輸入你推理出的答案，例如：confirm 4", "err");
+
+  state.gateAttempts[state.stage] = (state.gateAttempts[state.stage]||0) + 1;
+  if(gate.check(ans)){
+    state.gatesSolved[state.stage] = true;
+    saveState();
+    return hCard("推理確認", gate.solvedNote+"\n\n現在可以輸入 wait 繼續前進。", "win");
+  }
+  var attempts = state.gateAttempts[state.stage];
+  var msg = "還不太對。";
+  if(attempts >= 2) msg += "\n"+gate.hint1;
+  saveState();
+  return hLine(msg, "err");
+}
+
+function cmdCode(idRaw){
+  var id = (idRaw||"").toUpperCase();
+  var f = FILES[id];
+  if(!f || !f.puzzleGate) return hLine("此檔案沒有加密內容。", "err");
+  if(state.discovered.indexOf(id) < 0) return hLine("此檔案尚未定位。", "err");
+  var p = state.puzzles[id];
+  if(p.solved) return hLine("此檔案已解密，直接輸入 "+id+" 即可閱讀。", "sys");
+  state.activePuzzle = id;
+  saveState();
+  return hCard("解密作業："+id,
+    "保險箱是電子鎖，需要輸入一組有效的識別證代碼才能開啟。\n\n"+
+    "輸入 guess <代碼> 嘗試。錯誤次數：" + (p.wrong||0) + " 次"
+  );
+}
+
+function cmdGuess(raw){
+  if(!state.activePuzzle) return hLine("目前沒有進行中的解密作業。輸入 code <檔案編號> 開始。", "err");
+  var id = state.activePuzzle;
+  var p = state.puzzles[id];
+  var g = (raw||"").trim().toLowerCase().replace(/-/g, "");
+  if(!g) return hLine("請輸入要嘗試的代碼。", "err");
+  if(g === "stf07"){
+    p.solved = true;
+    state.activePuzzle = null;
+    saveState();
+    return hCard("解密完成："+id, "保險箱應聲彈開。\n\n輸入 "+id+" 即可閱讀完整內容。", "win");
+  }
+  p.wrong = (p.wrong||0) + 1;
+  saveState();
+  var msg = "代碼錯誤。";
+  if(p.wrong >= 2) msg += "\n提示：三起案發現場的門禁記錄裡，都出現過同一組代碼。";
+  return hLine(msg, "err");
+}
+
+var CANON_SUSPECT = ["周金水","老周","保全周金水","保全老周","zhou","zhoujinshui","stf07","stf-07"];
+function normalizeName(s){ return String(s).replace(/[（）()\s-]/g, "").toLowerCase(); }
+var CANON_SUSPECT_N = CANON_SUSPECT.map(normalizeName);
+
+function cmdDiagnose(text){
+  if(!text) return hLine("請輸入嫌疑人姓名或識別證代碼，例如：diagnose 周金水", "err");
+  if(state.stage < 4) return hLine("證據尚不完整，你需要撐過整個暴風雪夜。輸入 wait 讓時間繼續前進。", "err");
+  if(state.solved) return hLine("案件已結案。若要重新遊玩，輸入 reset confirm。", "sys");
+
+  state.diagnoseAttempts++;
+  var g = normalizeName(text);
+  var hit = CANON_SUSPECT_N.indexOf(g) >= 0;
+
+  if(hit){
+    state.solved = true;
+    saveState();
+    return hLine("──────────────────────────", "win") + hCard("【診斷確立】", EPILOGUE_TEXT, "win");
+  }
+  var out = "證據尚不足以起訴——你需要更明確的關聯。輸入 find <關鍵字> 重新梳理線索。";
+  if(state.diagnoseAttempts === 2) out += "\n\n提示：比對「機器紀錄」與「當事人自述」之間的矛盾。";
+  if(state.diagnoseAttempts >= 3) out += "\n\n提示：識別證代碼對照表能幫你把代碼換成人名。";
+  saveState();
+  return hLine(out, "err");
+}
+
+function cmdAbout(){
+  return hCard("About",
+    "《Tap Health》靈感框架參考自互動推理遊戲《Type Help》\n"+
+    "（作者 William Rous，type-help-game.netlify.app）。\n\n"+
+    "本作為原創獨立故事與美術設計，並非改作或翻譯版本，\n"+
+    "僅借用「指令輸入 → 查閱檔案庫 → 集體失憶詭計」這套機制骨架，\n"+
+    "重新打造一個發生在醫院裡的原創懸疑故事。"
+  );
+}
+
+/* ============================== 單頁瀏覽 + 上一步/下一步 ============================== */
+
+var viewport = document.getElementById("viewport");
+var cmdEl = document.getElementById("cmd");
+var skipBtn = document.getElementById("skipBoot");
+var navBack = document.getElementById("navBack");
+var navForward = document.getElementById("navForward");
+var navPos = document.getElementById("navPos");
+
+function pushView(html){
+  state.viewLog = state.viewLog.slice(0, state.viewIndex+1);
+  state.viewLog.push(html);
+  state.viewIndex = state.viewLog.length - 1;
+  saveState();
+  renderCurrent();
+}
+function renderCurrent(){
+  viewport.innerHTML = state.viewLog[state.viewIndex] || "";
+  viewport.scrollTop = 0;
+  updateNav();
+}
+function updateNav(){
+  navBack.disabled = state.viewIndex <= 0;
+  navForward.disabled = state.viewIndex >= state.viewLog.length - 1;
+  navPos.textContent = state.viewLog.length ? ("第 "+(state.viewIndex+1)+" 步") : "";
+}
+function goBack(){ if(state.viewIndex > 0){ state.viewIndex--; saveState(); renderCurrent(); } }
+function goForward(){ if(state.viewIndex < state.viewLog.length-1){ state.viewIndex++; saveState(); renderCurrent(); } }
+
+navBack.addEventListener("click", goBack);
+navForward.addEventListener("click", goForward);
+
+/* ============================== 指令派發 ============================== */
+
+var FILE_ID_RE = /^[A-Z]{2,4}-\d+$/i;
+
+function dispatch(raw){
+  var trimmed = raw.trim();
+  if(!trimmed) return;
+
+  var lower = trimmed.toLowerCase();
+  if(lower === "back"){ goBack(); return; }
+  if(lower === "forward"){ goForward(); return; }
+
+  var resultHtml;
+  if(FILE_ID_RE.test(trimmed)){
+    resultHtml = cmdRead(trimmed);
+  }else{
+    var sp = trimmed.indexOf(" ");
+    var cmdWord = (sp === -1 ? trimmed : trimmed.slice(0, sp)).toLowerCase();
+    var arg = sp === -1 ? "" : trimmed.slice(sp+1).trim();
+
+    switch(cmdWord){
+      case "help": resultHtml = cmdHelp(); break;
+      case "list": resultHtml = cmdList(); break;
+      case "read": resultHtml = cmdRead(arg); break;
+      case "find": resultHtml = cmdFind(arg); break;
+      case "check": resultHtml = cmdCheck(); break;
+      case "note": resultHtml = cmdNote(arg); break;
+      case "notes": resultHtml = cmdNotes(); break;
+      case "wait": case "繼續": case "continue": resultHtml = cmdWait(); break;
+      case "confirm": resultHtml = cmdConfirm(arg); break;
+      case "code": resultHtml = cmdCode(arg); break;
+      case "guess": resultHtml = cmdGuess(arg); break;
+      case "diagnose": resultHtml = cmdDiagnose(arg); break;
+      case "quit": case "exit":
+        if(state.activePuzzle){ state.activePuzzle = null; saveState(); resultHtml = hLine("已離開解密作業。", "sys"); }
+        else resultHtml = hLine("目前沒有進行中的作業。", "sys");
+        break;
+      case "about": case "credits": resultHtml = cmdAbout(); break;
+      case "clear": resultHtml = hLine("這個版本不需要清空畫面——新指令會自動取代目前畫面，之前的內容可以用 back 找回。", "sys"); break;
+      case "reset":
+        if(arg.trim().toLowerCase() !== "confirm"){
+          resultHtml = hLine("此動作將清除所有進度。如確定，請輸入：reset confirm", "err");
+        }else{
+          localStorage.removeItem(SAVE_KEY);
+          location.reload();
+          return;
+        }
+        break;
+      default:
+        resultHtml = hLine("無法辨識的指令：「"+cmdWord+"」。輸入 help 查看可用指令。", "err");
+    }
+  }
+  pushView(hLine(trimmed, "echo") + resultHtml);
+}
+
+/* ============================== 開場動畫 ============================== */
+
+var BOOT_LINES = [
+  ["[系統啟動中……]", "sys"],
+  ["[電力：備援發電機運作中]", "sys"],
+  ["[外部通訊：無訊號]", "sys"],
+  ["[院內廣播系統：待命]", "sys"],
+  ["", null],
+  ["風雪聲很大，你聽見自己的心跳，一下、一下，很規律。", null],
+  ["規律得不像自己的。", null],
+  ["", null],
+  ["你張開眼睛。天花板上的日光燈忽明忽滅。", null],
+  ["右手腕傳來一陣冰涼——是一條病患手環。", null],
+  ["", null],
+  ["你不記得自己的名字。", null],
+  ["但手環上，還留著三個字母，勉強看得出來：", null],
+  ["T A P", "win"],
+  ["", null],
+  ["護理站的電腦螢幕就在床邊，還亮著。", null],
+  ["或許，答案就在裡面。", null],
+  ["", null],
+  ["輸入 help 開始。", "sys"]
+];
+
+var bootTimer = null;
+
+function bootAppend(text, cls){
+  var d = document.createElement("div");
+  d.className = "line" + (cls ? " "+cls : "");
+  d.textContent = text;
+  viewport.appendChild(d);
+  viewport.scrollTop = viewport.scrollHeight;
+}
+
+function playBoot(){
+  skipBtn.classList.add("show");
+  var i = 0;
+  function step(){
+    if(i >= BOOT_LINES.length){ finishBoot(); return; }
+    var item = BOOT_LINES[i];
+    bootAppend(item[0], item[1]);
+    i++;
+    bootTimer = setTimeout(step, 260);
+  }
+  step();
+}
+
+function finishBoot(){
+  clearTimeout(bootTimer);
+  skipBtn.classList.remove("show");
+  state.bootDone = true;
+  state.viewLog = [viewport.innerHTML];
+  state.viewIndex = 0;
+  saveState();
+  updateNav();
+  cmdEl.focus();
+}
+
+function skipBoot(){
+  clearTimeout(bootTimer);
+  viewport.innerHTML = "";
+  BOOT_LINES.forEach(function(item){ bootAppend(item[0], item[1]); });
+  finishBoot();
+}
+
+skipBtn.addEventListener("click", skipBoot);
+
+/* ============================== 指令歷史（上下鍵） ============================== */
+
+var cmdHistory = [];
+var histIdx = -1;
+
+cmdEl.addEventListener("keydown", function(ev){
+  if(ev.key === "Enter"){
+    var v = cmdEl.value;
+    if(v.trim()){
+      cmdHistory.push(v);
+      histIdx = cmdHistory.length;
+    }
+    cmdEl.value = "";
+    dispatch(v);
+  }else if(ev.key === "ArrowUp"){
+    if(cmdHistory.length){
+      histIdx = Math.max(0, histIdx-1);
+      cmdEl.value = cmdHistory[histIdx] || "";
+      setTimeout(function(){ cmdEl.setSelectionRange(cmdEl.value.length, cmdEl.value.length); }, 0);
+    }
+    ev.preventDefault();
+  }else if(ev.key === "ArrowDown"){
+    if(cmdHistory.length){
+      histIdx = Math.min(cmdHistory.length, histIdx+1);
+      cmdEl.value = cmdHistory[histIdx] || "";
+    }
+    ev.preventDefault();
+  }
+});
+
+document.addEventListener("click", function(ev){
+  if(aboutOverlay.classList.contains("show")) return;
+  cmdEl.focus();
+});
+
+/* ============================== 關於本專案 overlay ============================== */
+
+var aboutBtn = document.getElementById("aboutBtn");
+var aboutOverlay = document.getElementById("aboutOverlay");
+var aboutClose = document.getElementById("aboutClose");
+
+function openAbout(){ aboutOverlay.classList.add("show"); }
+function closeAbout(){ aboutOverlay.classList.remove("show"); cmdEl.focus(); }
+
+aboutBtn.addEventListener("click", openAbout);
+aboutClose.addEventListener("click", closeAbout);
+aboutOverlay.addEventListener("click", function(ev){ if(ev.target === aboutOverlay) closeAbout(); });
+document.addEventListener("keydown", function(ev){
+  if(ev.key === "Escape" && aboutOverlay.classList.contains("show")) closeAbout();
+});
+
+/* ============================== 初始化 ============================== */
+
+function init(){
+  if(state.bootDone){
+    if(!state.viewLog || state.viewLog.length === 0){
+      state.viewLog = [hLine("系統：已載入先前進度。輸入 help 查看指令。", "sys")];
+      state.viewIndex = 0;
+      saveState();
+    }
+    renderCurrent();
+    cmdEl.focus();
+  }else{
+    playBoot();
+  }
+}
+
+init();
+
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+- generic [ref=e2]:
+  - button "🏠 回首頁" [ref=e51] [cursor=pointer]
+  - heading "單機測試" [level=1] [ref=e52]
+  - paragraph [ref=e53]: 跟電腦對戰，用來測試畫面操作，不會連線給任何人。
+  - generic [ref=e54]:
+    - heading "玩家（2）" [level=2] [ref=e55]
+    - generic [ref=e57]:
+      - text: 你
+      - generic [ref=e58]: 房主
+    - generic [ref=e60]:
+      - text: 電腦
+      - generic [ref=e61]: 電腦
+  - generic [ref=e62]:
+    - heading "開始遊戲" [level=2] [ref=e63]
+    - generic [ref=e64]:
+      - text: 時間限制（分鐘）
+      - combobox "時間限制（分鐘）" [ref=e65]:
+        - option "5"
+        - option "10" [selected]
+        - option "15"
+        - option "20"
+    - button "開始遊戲" [ref=e66] [cursor=pointer]

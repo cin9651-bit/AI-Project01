@@ -1,0 +1,15 @@
+monotonic_alignment_search-0.2.1.dist-info/INSTALLER,sha256=zuuue4knoyJ-UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg,4
+monotonic_alignment_search-0.2.1.dist-info/METADATA,sha256=gxdqmIpoxdmuWdn03xrXCqo_qaM4TkHtkFrB_hmR1tw,3614
+monotonic_alignment_search-0.2.1.dist-info/RECORD,,
+monotonic_alignment_search-0.2.1.dist-info/WHEEL,sha256=sunMa2yiYbrNLGeMVDqEA0ayyJbHlex7SCn1TZrEq60,136
+monotonic_alignment_search-0.2.1.dist-info/licenses/LICENSE,sha256=uoqeDiYI36povJu1ikIUk86TkXMHJC8nvxjOP7TpR7s,1069
+monotonic_alignment_search-0.2.1.dist-info/top_level.txt,sha256=b0B10g3GxZNxpVWEbQQ7zNfIMLZCxNNJeuN7DUPLobg,27
+monotonic_alignment_search/__init__.py,sha256=XPeyXaQitKdvvaXGTuePEpfOj2jp7V35qDZlIDj_iz8,296
+monotonic_alignment_search/__pycache__/__init__.cpython-311.pyc,,
+monotonic_alignment_search/__pycache__/path.cpython-311.pyc,,
+monotonic_alignment_search/core.c,sha256=he1TLh3qKziVZ-Un5saxQp4NlLqdkDtW1O9sJVLH-K4,1161161
+monotonic_alignment_search/core.cpython-311-darwin.so,sha256=fPbqI8VUEX_pxBqSSBbMPTByQB9QBc6O3sdv7742NhY,213816
+monotonic_alignment_search/core.pyi,sha256=y41RHebc1SIJ-4ccMEjSlHlXGsadW6PNAR1b84aTxTc,322
+monotonic_alignment_search/core.pyx,sha256=HtBFR4vMRMzrK7ireQCXwsnuQvFo4RYVQY1_ovP7Un4,1431
+monotonic_alignment_search/path.py,sha256=h6JXfTDRm6iNI2Wj_podR_9MDRvXSMoI36TwVaW6Kyk,3203
+monotonic_alignment_search/py.typed,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0

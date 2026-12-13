@@ -1,0 +1,342 @@
+- generic [ref=f339e3]:
+  - generic [ref=f339e5]:
+    - link [ref=f339e7] [cursor=pointer]:
+      - /url: /
+    - generic [ref=f339e11]:
+      - link "首頁" [ref=f339e17] [cursor=pointer]:
+        - /url: /
+      - link "我的商品" [ref=f339e27] [cursor=pointer]:
+        - /url: /portal/product
+      - link "商品詳情" [ref=f339e37] [cursor=pointer]:
+        - /url: /portal/product/45459451709
+    - button [ref=f339e60] [cursor=pointer]
+    - generic [ref=f339e65]: leo91408
+  - generic [ref=f339e82]:
+    - generic [ref=f339e83]:
+      - generic [ref=f339e91]:
+        - generic [ref=f339e92] [cursor=pointer]: 基本資訊
+        - generic [ref=f339e93] [cursor=pointer]: 屬性
+        - generic [ref=f339e94] [cursor=pointer]: 商品描述
+        - generic [ref=f339e95] [cursor=pointer]: 銷售資訊
+        - generic [ref=f339e96] [cursor=pointer]: 運費
+        - generic [ref=f339e97] [cursor=pointer]: 其他
+      - generic [ref=f339e100]:
+        - generic [ref=f339e101]: 基本資訊
+        - generic [ref=f339e106]:
+          - generic [ref=f339e107]:
+            - generic [ref=f339e108]:
+              - generic [ref=f339e109]:
+                - generic [ref=f339e110]: "*"
+                - generic [ref=f339e111]: 商品圖片
+              - generic [ref=f339e112]:
+                - generic [ref=f339e113]:
+                  - generic [ref=f339e117]:
+                    - generic [ref=f339e118] [cursor=pointer]: 1:1比例圖片
+                    - generic [ref=f339e121] [cursor=pointer]: 3:4比例圖片
+                  - button "查看範例" [ref=f339e124] [cursor=pointer]
+                - generic [ref=f339e126]: 新增圖片 (6/9)
+            - generic [ref=f339e168]:
+              - generic [ref=f339e169]:
+                - generic [ref=f339e170]: "*"
+                - generic [ref=f339e171]: 行銷活動圖片
+              - list [ref=f339e183]:
+                - listitem [ref=f339e184]: 新增 1:1 商品圖片
+                - listitem [ref=f339e185]: 行銷活動圖片將會被使用於行銷活動頁面，包含搜尋結果頁、每日新發現頁
+          - generic [ref=f339e186]:
+            - generic [ref=f339e187]: 商品影片
+            - generic [ref=f339e190]:
+              - generic [ref=f339e191]: 新增影片
+              - list [ref=f339e206]:
+                - listitem [ref=f339e207]: 檔案大小：不得超過 30MB, 解析度不得低於 1x1 px
+                - listitem [ref=f339e208]: "影片長度 : 10秒-60秒"
+                - listitem [ref=f339e209]: 格式：MP4（不支援 vp9 影像編碼格式）
+                - listitem [ref=f339e210]: 請注意：商品影片狀態為處理中時仍可上架商品，商品影片將在處理完成後顯示於商品頁
+          - generic [ref=f339e211]:
+            - generic [ref=f339e212]:
+              - generic [ref=f339e213]: "*"
+              - generic [ref=f339e214]: 商品名稱
+            - generic [ref=f339e221]:
+              - textbox "品牌名稱 + 商品類型 + 重要功能 (材質 / 顏色 / 尺寸 / 規格)" [ref=f339e222]:
+                - /placeholder: "品牌名稱 + 商品類型 + 重要功能\n(材質 / 顏色 / 尺寸 / 規格)"
+                - text: commodore美麗華戰車 21吋登機箱 二手 藍色 輕巧好收納
+              - generic [ref=f339e223]: 33/60
+          - generic [ref=f339e225]:
+            - generic [ref=f339e226]:
+              - generic [ref=f339e227]: "*"
+              - generic [ref=f339e228]: 類別
+            - generic [ref=f339e229]: 旅行相關用品/行李箱 > 行李箱
+          - generic [ref=f339e241]:
+            - generic [ref=f339e242]: 國際條碼 (GTIN)
+            - generic [ref=f339e250]:
+              - textbox "Input" [ref=f339e257]
+              - generic [ref=f339e258]: 商品無有效的國際條碼 (GTIN)
+      - generic [ref=f339e264]:
+        - generic [ref=f339e265]:
+          - generic [ref=f339e266]: 屬性
+          - generic [ref=f339e267]: 完成度： 5 / 17填寫更多的屬性資料來加強您商品的曝光機會
+        - generic [ref=f339e276]:
+          - generic [ref=f339e277]:
+            - generic [ref=f339e278]:
+              - generic [ref=f339e280]:
+                - generic [ref=f339e283]:
+                  - generic [ref=f339e284]: "*"
+                  - text: 品牌
+                - generic [ref=f339e285]: 自有/其他品牌
+              - generic [ref=f339e299]:
+                - generic [ref=f339e302]:
+                  - generic [ref=f339e303]: "*"
+                  - generic [ref=f339e304]: 尺寸
+                - generic [ref=f339e305]: 20-25吋
+              - generic [ref=f339e319]:
+                - generic [ref=f339e322]:
+                  - generic [ref=f339e323]: "*"
+                  - generic [ref=f339e324]: BSMI
+                - textbox "請輸入" [ref=f339e332]: R55126
+              - generic [ref=f339e334]:
+                - generic [ref=f339e335]: 產地
+                - generic [ref=f339e339]: 請選擇
+              - generic [ref=f339e353]:
+                - generic [ref=f339e355]:
+                  - generic [ref=f339e356]: 材質
+                  - generic [ref=f339e358]: 0/5
+                - generic [ref=f339e359]: 請選擇
+            - generic [ref=f339e374]:
+              - generic [ref=f339e376]:
+                - generic [ref=f339e379]:
+                  - generic [ref=f339e380]: "*"
+                  - generic [ref=f339e381]: 商品種類
+                - generic [ref=f339e382]: 一般商品／聯名款／其他
+              - generic [ref=f339e396]:
+                - generic [ref=f339e399]:
+                  - generic [ref=f339e400]: "*"
+                  - generic [ref=f339e401]: 行李箱多件組
+                - generic [ref=f339e402]: 否
+              - generic [ref=f339e416]:
+                - generic [ref=f339e417]: NCC
+                - textbox "請輸入" [ref=f339e428]
+              - generic [ref=f339e430]:
+                - generic [ref=f339e431]: 保固期限
+                - generic [ref=f339e435]: 請選擇
+              - generic [ref=f339e449]:
+                - generic [ref=f339e451]:
+                  - generic [ref=f339e452]: 功能
+                  - generic [ref=f339e454]: 0/5
+                - generic [ref=f339e455]: 請選擇
+          - button "展開全部" [ref=f339e474] [cursor=pointer]
+      - generic [ref=f339e480]:
+        - generic [ref=f339e481]: 商品描述
+        - generic [ref=f339e487]:
+          - generic [ref=f339e488]:
+            - generic [ref=f339e489]: "*"
+            - generic [ref=f339e490]: 商品描述
+          - generic [ref=f339e499]:
+            - generic [ref=f339e500]:
+              - generic [ref=f339e501]: 新增圖片 (0/12)
+              - generic [ref=f339e513]: 25/3000
+            - paragraph [ref=f339e520]: commodore 美麗華戰車 21吋 二手行李箱
+      - generic [ref=f339e522]:
+        - generic [ref=f339e523]: 銷售資訊
+        - generic [ref=f339e527]:
+          - generic [ref=f339e528]:
+            - generic [ref=f339e530]:
+              - generic [ref=f339e531]:
+                - superscript [ref=f339e536]
+                - generic [ref=f339e537]: 規格
+              - button "開啟商品規格" [ref=f339e541] [cursor=pointer]
+            - generic [ref=f339e546]:
+              - generic [ref=f339e547]:
+                - generic [ref=f339e548]: "*"
+                - generic [ref=f339e549]: 價格
+              - generic [ref=f339e556]:
+                - generic [ref=f339e557]: NT$
+                - textbox "Input" [ref=f339e560]: "999"
+            - generic [ref=f339e561]:
+              - generic [ref=f339e562]:
+                - generic [ref=f339e563]: "*"
+                - generic [ref=f339e564]: 商品數量
+              - textbox "Input" [ref=f339e578]: "0"
+          - generic [ref=f339e581]:
+            - generic [ref=f339e582]: 尺寸表
+            - generic [ref=f339e584]:
+              - generic [ref=f339e585]:
+                - generic [ref=f339e586] [cursor=pointer]: 模板
+                - generic [ref=f339e589] [cursor=pointer]: 圖片尺寸表
+              - generic [ref=f339e592]:
+                - generic [ref=f339e593]:
+                  - generic [ref=f339e594]: 新增尺寸表可提高買家對商品的了解
+                  - button "新增新版尺寸表" [ref=f339e607] [cursor=pointer]
+                - button "將圖片尺寸表轉換為新版尺寸表" [ref=f339e615] [cursor=pointer]
+          - generic [ref=f339e620]:
+            - generic [ref=f339e622]:
+              - generic [ref=f339e623]: "*"
+              - text: 最低購買數量
+            - generic [ref=f339e625]:
+              - textbox "Input" [ref=f339e633]: "1"
+              - generic [ref=f339e634]: 最低購買數量是指買家一次至少購買的商品數量。請注意，若庫存少於最低購買數量，買家將無法下單購買。
+          - generic [ref=f339e636]:
+            - generic [ref=f339e637]: 多件優惠
+            - generic [ref=f339e640]:
+              - button "新增優惠區間" [ref=f339e641] [cursor=pointer]
+              - generic [ref=f339e646]: 若商品設有加價購或促銷組合時 ，多件優惠將被隱藏
+      - generic [ref=f339e648]:
+        - generic [ref=f339e649]: 運費
+        - generic [ref=f339e653]:
+          - generic [ref=f339e654]:
+            - generic [ref=f339e655]:
+              - generic [ref=f339e656]: 重量
+              - generic [ref=f339e663]:
+                - textbox "Input" [ref=f339e664]: "0"
+                - generic [ref=f339e665]: kg
+            - generic [ref=f339e667]:
+              - generic [ref=f339e668]: 包裹尺寸大小
+              - generic [ref=f339e670]:
+                - generic [ref=f339e675]:
+                  - textbox "寬" [ref=f339e676]
+                  - generic [ref=f339e677]: cm
+                - generic [ref=f339e686]:
+                  - textbox "長" [ref=f339e687]
+                  - generic [ref=f339e688]: cm
+                - generic [ref=f339e697]:
+                  - textbox "高" [ref=f339e698]
+                  - generic [ref=f339e699]: cm
+          - generic [ref=f339e702]:
+            - generic [ref=f339e703]:
+              - generic [ref=f339e704]: "*"
+              - generic [ref=f339e705]: 禁運品
+            - generic [ref=f339e714]:
+              - generic [ref=f339e715] [cursor=pointer]: 否
+              - generic [ref=f339e717] [cursor=pointer]: 是
+          - generic [ref=f339e720]:
+            - generic [ref=f339e721]: 買家支付運費
+            - generic [ref=f339e728]:
+              - generic [ref=f339e730]:
+                - generic [ref=f339e733]:
+                  - generic [ref=f339e734]:
+                    - generic [ref=f339e735]: 新竹物流
+                    - generic "蝦皮支援物流" [ref=f339e736]
+                  - generic [ref=f339e738]: NT$65
+                - generic [ref=f339e751]:
+                  - generic [ref=f339e752]:
+                    - generic [ref=f339e753]: 蝦皮店到店 - 隔日到貨
+                    - generic "蝦皮支援物流" [ref=f339e754]
+                  - generic [ref=f339e756]: NT$60
+                - generic [ref=f339e769]:
+                  - generic [ref=f339e770]:
+                    - generic [ref=f339e771]: 黑貓宅急便
+                    - generic "蝦皮支援物流" [ref=f339e772]
+                  - generic [ref=f339e774]: NT$210
+                - generic [ref=f339e787]:
+                  - generic [ref=f339e788]:
+                    - generic [ref=f339e789]: 蝦皮店到店
+                    - generic "蝦皮支援物流" [ref=f339e790]
+                  - generic [ref=f339e792]: NT$45
+                - generic [ref=f339e805]:
+                  - generic [ref=f339e806]:
+                    - generic [ref=f339e807]: 店到家宅配
+                    - generic "蝦皮支援物流" [ref=f339e808]
+                  - generic [ref=f339e810]: NT$65
+                - generic [ref=f339e823]:
+                  - generic [ref=f339e824]:
+                    - generic [ref=f339e825]: 7-ELEVEN
+                    - generic "蝦皮支援物流" [ref=f339e826]
+                  - generic [ref=f339e828]: NT$60
+                - generic [ref=f339e841]:
+                  - generic [ref=f339e842]:
+                    - generic [ref=f339e843]: 全家
+                    - generic "蝦皮支援物流" [ref=f339e844]
+                  - generic [ref=f339e846]: NT$60
+                - generic [ref=f339e859]:
+                  - generic [ref=f339e860]:
+                    - generic [ref=f339e861]: 萊爾富
+                    - generic "蝦皮支援物流" [ref=f339e862]
+                  - generic [ref=f339e864]: NT$50
+                - generic [ref=f339e877]:
+                  - generic [ref=f339e878]:
+                    - generic [ref=f339e879]: 嘉里快遞
+                    - generic "蝦皮支援物流" [ref=f339e880]
+                  - generic [ref=f339e882]: NT$105
+              - generic [ref=f339e893]: 商品物流設定僅適用於此商品
+          - generic [ref=f339e894]:
+            - generic [ref=f339e895]: 較長備貨
+            - generic [ref=f339e899]:
+              - generic [ref=f339e901]:
+                - generic [ref=f339e902]: 否
+                - generic [ref=f339e907]: 是
+              - generic [ref=f339e912]: 我會在 1 個工作日之內出貨 (不包含週六、週日、行政院公告之國定假日與第三方物流休息日)
+      - generic [ref=f339e915]:
+        - generic [ref=f339e916]: 其他
+        - generic [ref=f339e920]:
+          - generic [ref=f339e921]:
+            - generic [ref=f339e922]: 商品保存狀況
+            - generic [ref=f339e924]: 全新
+          - generic [ref=f339e934]: 預約上架時間
+          - generic [ref=f339e954]:
+            - generic [ref=f339e955]: 主商品貨號
+            - textbox "-" [ref=f339e963]
+      - generic [ref=f339e970]:
+        - button "取消" [ref=f339e971] [cursor=pointer]
+        - button "下架" [ref=f339e974] [cursor=pointer]
+        - button "更新" [ref=f339e977] [cursor=pointer]
+    - generic [ref=f339e980]:
+      - generic [ref=f339e981]:
+        - generic [ref=f339e982]:
+          - paragraph [ref=f339e983]: 商品內容優化
+          - paragraph [ref=f339e984]: 符合標準
+          - generic [ref=f339e985]: 好極了
+        - generic [ref=f339e999]:
+          - paragraph [ref=f339e1000]: 查看商品內容優化建議
+          - generic [ref=f339e1001]:
+            - paragraph [ref=f339e1006] [cursor=pointer]: 新增影片
+            - paragraph [ref=f339e1011] [cursor=pointer]: 商品名稱的字數需介於 25~100
+            - paragraph [ref=f339e1016] [cursor=pointer]: 商品描述需填入至少 100 個文字或是 1 張圖片
+            - paragraph [ref=f339e1021] [cursor=pointer]: 新增品牌資訊
+            - paragraph [ref=f339e1026] [cursor=pointer]: 填寫至少 3 個屬性欄位
+      - generic [ref=f339e1176]:
+        - paragraph [ref=f339e1183]: 小撇步
+        - paragraph [ref=f339e1184]: 商品描述
+        - generic [ref=f339e1187]:
+          - list [ref=f339e1188]:
+            - listitem [ref=f339e1189]: • 請詳細描述商品規格、使用方法、保存期限
+            - listitem [ref=f339e1190]:
+              - text: •
+              - strong [ref=f339e1191]: 若您的商品符合消保法例外情事，請務必於商品描述中說明。
+            - listitem [ref=f339e1192]: • 請注意：未記載上述說明之商品依法仍適用 7 天鑑賞期規定。另，是否適用消保法例外情事仍將依照實際商品進行判斷。請說明商品退貨須知，買家應如何適當檢查商品
+            - listitem [ref=f339e1193]: • 上架刊登販售之商品若為「特定用途化粧品」，應填具製造、輸入許可證號於商品頁面中以供查證，如有不合規或不實標示之情事，將會依法下架所販售之商品。
+            - listitem [ref=f339e1194]: • 提醒您，當您新增、上架或修改商品後，商品可能會進入審核流程，在審核通過前商品可能暫時無法被購買及搜尋，審核最長需兩個工作天
+          - paragraph [ref=f339e1195]
+          - paragraph [ref=f339e1196]: "了解更多 :"
+          - paragraph [ref=f339e1197]:
+            - link "消保法鑑賞期規範" [ref=f339e1198] [cursor=pointer]:
+              - /url: https://seller.shopee.tw/edu/article/542
+          - paragraph [ref=f339e1199]:
+            - link "商品上架規範" [ref=f339e1200] [cursor=pointer]:
+              - /url: https://seller.shopee.tw/edu/article/517
+          - paragraph [ref=f339e1201]:
+            - link "商城賣家上架規範" [ref=f339e1202] [cursor=pointer]:
+              - /url: https://seller.shopee.tw/edu/article/171
+          - paragraph [ref=f339e1203]:
+            - link "正確商品描述範例" [ref=f339e1204] [cursor=pointer]:
+              - /url: https://seller.shopee.tw/edu/article/7912
+    - generic [ref=f339e1028]:
+      - generic [ref=f339e1029]: 預覽
+      - generic [ref=f339e1031]: 商品詳情
+      - generic [ref=f339e1033]:
+        - generic [ref=f339e1039]:
+          - generic [ref=f339e1040]: 1/6
+          - generic [ref=f339e1068]: 0 個規格可用
+          - generic [ref=f339e1073]: "--.---"
+          - generic [ref=f339e1074]: commodore美麗華戰車 21吋登機箱 二手 藍色 輕巧好收納
+          - generic [ref=f339e1076]:
+            - generic [ref=f339e1079]: leo91408
+            - button "前往" [disabled] [ref=f339e1082]
+          - generic [ref=f339e1084]:
+            - generic [ref=f339e1085]: 屬性
+            - generic [ref=f339e1086] [cursor=pointer]: 品牌, 商品種類, 尺寸, 行李箱多件組, BSMI
+          - generic [ref=f339e1091]:
+            - generic [ref=f339e1092]: 商品描述
+            - generic [ref=f339e1093]: commodore 美麗華戰車 21吋 二手行李箱
+        - generic [ref=f339e1095]: 立即購買
+      - generic [ref=f339e1113]: 預覽僅供參考使用，最終展示結果請前往商品詳情頁確認
+  - generic [ref=f339e1114]:
+    - text:   
+    - superscript [ref=f339e1133] [cursor=pointer]: "28"

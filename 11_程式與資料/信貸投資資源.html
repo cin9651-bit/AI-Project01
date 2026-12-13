@@ -1,0 +1,225 @@
+<!doctype html>
+<title>信貸投資讀本</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --bg:#EDF1F0; --surface:#FFFFFF; --surface-alt:#E3EAE6;
+    --ink:#16283A; --ink-soft:#48596C; --ink-faint:#7C8A99;
+    --accent:#A66A25; --accent-deep:#7C531E;
+    --good:#2F7A4F; --good-bg:#E4F1E8;
+    --warn:#B5432E; --warn-bg:#F8E7E1;
+    --line:#D6DEDA;
+    --shadow: 0 1px 2px rgba(22,40,58,.06), 0 8px 24px rgba(22,40,58,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0F1720; --surface:#17222E; --surface-alt:#1D2B3A;
+      --ink:#E8EDF1; --ink-soft:#AAB9C6; --ink-faint:#7C8B99;
+      --accent:#DBA455; --accent-deep:#F0C077;
+      --good:#67C48D; --good-bg:#173425;
+      --warn:#E58969; --warn-bg:#3A211B;
+      --line:#293B4B;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0F1720; --surface:#17222E; --surface-alt:#1D2B3A;
+    --ink:#E8EDF1; --ink-soft:#AAB9C6; --ink-faint:#7C8B99;
+    --accent:#DBA455; --accent-deep:#F0C077;
+    --good:#67C48D; --good-bg:#173425;
+    --warn:#E58969; --warn-bg:#3A211B;
+    --line:#293B4B;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box;}
+  body{ background:var(--bg); color:var(--ink); font-family:"IBM Plex Sans","Noto Sans TC",system-ui,sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased; }
+  ::selection{ background:var(--accent); color:#fff; }
+  h1,h2,h3{ font-family:"Source Serif 4","Noto Serif TC",serif; color:var(--ink); text-wrap:balance; font-weight:600; }
+  a{ color:var(--accent-deep); text-decoration-thickness:1px; }
+  a:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; border-radius:3px; }
+  .wrap{ max-width:800px; margin:0 auto; padding:0 24px 96px; }
+
+  header.hero{ border-bottom:1px solid var(--line); padding:56px 0 32px; }
+  .eyebrow{ font-family:"IBM Plex Mono",monospace; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--accent-deep); display:flex; align-items:center; gap:10px; }
+  .eyebrow::before{ content:""; width:22px; height:1px; background:var(--accent); }
+  h1.title{ font-size:clamp(1.9rem,4vw,2.6rem); margin:14px 0 10px; line-height:1.25; }
+  .subtitle{ color:var(--ink-soft); font-size:1.02rem; max-width:60ch; }
+  .backlink{ margin-top:14px; font-size:.86rem; }
+
+  .banner{ margin:28px 0 8px; padding:18px 20px; background:var(--warn-bg); border:1px solid color-mix(in srgb, var(--warn) 35%, var(--line)); border-left:4px solid var(--warn); border-radius:6px; font-size:.94rem; }
+  .banner strong{ color:var(--warn); }
+
+  nav.jump{ position:sticky; top:0; z-index:20; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
+  nav.jump .track{ max-width:800px; margin:0 auto; padding:10px 24px; display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; }
+  nav.jump .track::-webkit-scrollbar{ display:none; }
+  .navlink{ font-family:"IBM Plex Mono",monospace; font-size:.76rem; color:var(--ink-soft); background:var(--surface); border:1px solid var(--line); padding:6px 12px; border-radius:999px; white-space:nowrap; text-decoration:none; }
+  .navlink:hover{ color:var(--accent-deep); border-color:var(--accent); }
+
+  section{ padding:48px 0 8px; border-top:1px solid var(--line); }
+  section:first-of-type{ border-top:none; }
+  .section-index{ font-family:"IBM Plex Mono",monospace; color:var(--accent); font-size:.85rem; }
+  h2{ font-size:1.42rem; margin:6px 0 6px; }
+  .lede{ color:var(--ink-soft); margin:0 0 22px; max-width:62ch; font-size:.96rem; }
+
+  .cards{ display:grid; gap:12px; margin-bottom:8px; }
+  .card{ background:var(--surface); border:1px solid var(--line); border-radius:9px; padding:16px 18px; box-shadow:var(--shadow); }
+  .card .row{ display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:6px; }
+  .card .tag{ font-family:"IBM Plex Mono",monospace; font-size:.66rem; letter-spacing:.05em; text-transform:uppercase; padding:3px 8px; border-radius:4px; background:color-mix(in srgb, var(--accent) 15%, transparent); color:var(--accent-deep); flex:none; }
+  .card .tag.news{ background:color-mix(in srgb, var(--warn) 16%, transparent); color:var(--warn); }
+  .card .tag.forum{ background:color-mix(in srgb, var(--good) 16%, transparent); color:var(--good); }
+  .card a.h{ font-weight:600; color:var(--ink); text-decoration:none; font-size:1rem; }
+  .card a.h:hover{ color:var(--accent-deep); text-decoration:underline; }
+  .card p{ margin:4px 0 0; color:var(--ink-soft); font-size:.92rem; }
+  .card .stance{ display:inline-block; margin-top:8px; font-size:.78rem; color:var(--ink-faint); font-family:"IBM Plex Mono",monospace; }
+  .card .stance b{ color:var(--ink-soft); font-weight:600; }
+
+  .callout{ border:1px solid var(--line); border-radius:8px; padding:18px 20px; margin:18px 0; background:var(--surface); box-shadow:var(--shadow); }
+  .callout.warn{ border-color:color-mix(in srgb, var(--warn) 35%, var(--line)); background:var(--warn-bg); }
+  .callout h4{ margin:0 0 8px; font-family:"IBM Plex Mono",monospace; font-size:.76rem; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft); }
+  .callout.warn h4{ color:var(--warn); }
+  .callout p:last-child{ margin-bottom:0; }
+  .callout p{ margin:0 0 10px; }
+
+  footer{ margin-top:52px; padding-top:22px; border-top:1px solid var(--line); color:var(--ink-faint); font-size:.82rem; }
+  .disclaimer{ font-size:.8rem; color:var(--ink-faint); background:var(--surface-alt); border-radius:6px; padding:12px 14px; margin-top:14px; }
+</style>
+
+<nav class="jump" aria-label="章節捷徑">
+  <div class="track">
+    <a class="navlink" href="#framework">01 框架文章</a>
+    <a class="navlink" href="#cases">02 真實案例</a>
+    <a class="navlink" href="#forum">03 論壇心得</a>
+    <a class="navlink" href="#video">04 影片</a>
+    <a class="navlink" href="#compliance">05 合規提醒</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">延伸閱讀 · 2026年9月彙整</div>
+    <h1 class="title">信貸投資讀本</h1>
+    <p class="subtitle">關於「借信用貸款投資股票／ETF」這個主題，目前公開能查到的文章、論壇實戰心得、真實案例新聞與影片，依角度分類整理。</p>
+    <p class="backlink"><a href="https://claude.ai/code/artifact/c0fddd1f-709c-4f10-baab-316f5a13d2c1" target="_blank" rel="noopener">← 回到你的〈信貸啟動定期定額〉計畫</a></p>
+  </header>
+
+  <div class="banner">
+    這個主題的內容天然分成兩派：**分享獲利心得的人比較願意公開發文**（倖存者偏差），**真正虧損出場的人通常安靜消失**。讀這份清單時，請假設看到的「成功案例」比實際發生的成功比例更常見。
+  </div>
+
+  <section id="framework">
+    <div class="section-index">01 / 05</div>
+    <h2>框架文章：先搞懂原則再看故事</h2>
+    <p class="lede">這幾篇是比較完整的說明文，建議照順序看：先懂原則，再看下面的案例跟心得會更有判斷力。</p>
+    <div class="cards">
+      <div class="card">
+        <div class="row"><span class="tag">文章</span><a class="h" href="https://rich01.com/loan-invest-risk/" target="_blank" rel="noopener">貸款投資可行嗎？先了解3大風險及5大借貸投資原則</a></div>
+        <p>Mr.Market市場先生的框架文，主張如果真的要做，標的只能選大盤型ETF或優質債券基金，單一個股、高風險資產一律不建議——跟本頁一開始幫你做的計畫邏輯一致。</p>
+        <span class="stance"><b>立場：</b>中立教學，偏保守</span>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag">文章</span><a class="h" href="https://www.stockfeel.com.tw/%E5%80%9F%E9%8C%A2-%E6%8A%95%E8%B3%87-%E9%A2%A8%E9%9A%AA/" target="_blank" rel="noopener">「借錢投資」才能賺更多？一文分析風險在哪？</a></div>
+        <p>股感的分析指出，借貸資金比自有資金更容易讓人心理壓力大、頻繁盯盤，反而破壞長期投資該有的紀律——這跟你原本設定「短期不賣」的策略是否真的做得到，直接相關。</p>
+        <span class="stance"><b>立場：</b>風險警示</span>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag">文章</span><a class="h" href="https://loanxiang.com/blog/credit-investment-etfs/" target="_blank" rel="noopener">信貸投資ETF：用借來的錢買ETF，到底可不可行？</a></div>
+        <p>債務顧問角度寫的入門解析，說明信貸投資ETF這個操作近年在台灣討論度變高的背景，適合當作第一篇入門讀物。</p>
+        <span class="stance"><b>立場：</b>中立教學</span>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag">文章</span><a class="h" href="https://blog.bei-sin.com/loan-knowledge/stock-on-credit/" target="_blank" rel="noopener">信貸買股票划算嗎？20家銀行利息與槓桿風險一次評估</a></div>
+        <p>橫向比較20家銀行信貸利率，並直接點出「合約寫明不得用於投資，拿去買股票理論上算違約」這個多數人會忽略的重點——第5節會再詳細講。</p>
+        <span class="stance"><b>立場：</b>中立教學，含合規提醒</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="section-index">02 / 05</div>
+    <h2>真實案例：一好一壞對照著看</h2>
+    <p class="lede">下面兩則新聞剛好是對照組——同樣是信貸全押0050，一個博得漂亮報酬，一個被網友提醒「很多人死於波動」。同一個操作，結果完全看進場時機跟能不能撐過中間的下跌，運氣成分很高。</p>
+    <div class="cards">
+      <div class="card">
+        <div class="row"><span class="tag news">新聞</span><a class="h" href="https://tw.stock.yahoo.com/news/%E4%BB%96%E5%80%9F%E8%B2%B850%E8%90%AC%E8%B2%B7-%E9%80%993%E6%AA%94etf-%E9%81%8E%E4%BE%86%E4%BA%BA%E6%9B%9D%E8%B6%85%E7%8B%82%E7%8D%B2%E5%88%A9-095352753.html" target="_blank" rel="noopener">他借貸50萬買「這3檔ETF」！過來人曝超狂獲利</a></div>
+        <p>50萬信貸分3檔ETF，過來人分享獲利心得。金額規模跟你前面算過的「實際可貸20–40萬」級距接近，可以對照看他怎麼配置。</p>
+        <span class="stance"><b>立場：</b>正面分享（注意倖存者偏差）</span>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag news">新聞</span><a class="h" href="https://tw.stock.yahoo.com/news/%E6%A7%93%E6%A1%BF%E6%8A%95%E8%B3%87%E5%8F%AF%E8%A1%8C%E5%97%8E-%E4%BB%96%E4%BF%A1%E8%B2%B8600%E8%90%AC%E6%83%B3-%E5%85%A8%E4%B8%9F0050-%E7%B6%B2%E8%A6%8B1%E6%A2%9D%E4%BB%B6%E6%8F%90%E9%86%92-%E5%BE%88%E5%A4%9A%E4%BA%BA%E6%AD%BB%E6%96%BC%E6%B3%A2%E5%8B%95-033500146.html" target="_blank" rel="noopener">槓桿投資可行嗎？他信貸600萬想「全丟0050」網見1條件提醒：很多人死於波動</a></div>
+        <p>跟你上一輪問的「200萬~500萬全押0050」情境幾乎一模一樣的真實提問（他甚至更誇張，600萬），底下網友的提醒重點是「波動」而不是「報酬率」——這正是本頁前面幫你算過的空頭情境會發生的事。</p>
+        <span class="stance"><b>立場：</b>風險警示，真實案例</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="forum">
+    <div class="section-index">03 / 05</div>
+    <h2>論壇實戰心得：PTT Stock板系列文</h2>
+    <p class="lede">同一位作者長期在PTT Stock板連載「信貸/質押/房增貸長期投資」心得，每季更新一次，公開實際利率、部位配置與心態調整，是少數持續追蹤（而不是曬單一次就消失）的第一手紀錄。</p>
+    <div class="cards">
+      <div class="card">
+        <div class="row"><span class="tag forum">論壇</span><a class="h" href="https://www.ptt.cc/bbs/Stock/M.1760081243.A.431.html" target="_blank" rel="noopener">[心得] 信貸/質押/房增貸長期投資策略分享 25Q3</a></div>
+        <p>系列文最新一篇，2025年第3季更新，可以看到作者部位隨時間怎麼調整。</p>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag forum">論壇</span><a class="h" href="https://www.pttweb.cc/bbs/Stock/M.1723365123.A.5F1" target="_blank" rel="noopener">[心得] 信貸/質押長期投資策略分享 24Q3</a></div>
+        <p>同系列前一年的版本，跟上面25Q3對照看，可以觀察一年之間他的槓桿部位跟策略有沒有變化。</p>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag forum">論壇</span><a class="h" href="https://www.ptt.cc/bbs/Stock/M.1715778187.A.C43.html" target="_blank" rel="noopener">[心得] 信貸/質押長期投資分享</a></div>
+        <p>系列文最早期的版本，能看到他一開始是怎麼決定要不要做這件事的。</p>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag forum">論壇</span><a class="h" href="https://www.ptt.cc/bbs/Stock/M.1743171282.A.F79.html" target="_blank" rel="noopener">[心得] 信貸買股票可行嗎?</a></div>
+        <p>比較初階的提問文，底下討論串很適合看鄉民對這件事的兩極反應（支持跟反對都有，是很典型的正反意見縮影）。</p>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag forum">社群</span><a class="h" href="https://www.threads.com/@more__choice/post/DSo6C-2EvT0/" target="_blank" rel="noopener">Threads討論：信貸50萬、5年期，直接投0050，每月還款約1萬，可行嗎？</a></div>
+        <p>提問情境跟你前面問過的「信貸50萬、分批投0050」幾乎完全一樣，是很好的參照組——可以看留言區大家怎麼拆解這個問題。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="video">
+    <div class="section-index">04 / 05</div>
+    <h2>影片</h2>
+    <p class="lede">財經節目跟YouTuber對「借錢開槓桿投資」的討論，角度比較活潑、也比較針對「槓桿ETF vs. 信貸」這個常被搞混的比較點。</p>
+    <div class="cards">
+      <div class="card">
+        <div class="row"><span class="tag">YouTube</span><a class="h" href="https://www.youtube.com/watch?v=3rlYu-Suy3U" target="_blank" rel="noopener">EP.22｜資本主義就是借錢｜信貸利率3%以上是盤子嗎？</a></div>
+        <p>財經Podcast風格節目，直接切入「信貸利率門檻多少算合理」這個你前面一直在算的問題。</p>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag">YouTube</span><a class="h" href="https://www.youtube.com/watch?v=v-fsp5ITMYI" target="_blank" rel="noopener">清流君（中天財經）｜買正二還是借錢開槓桿?0050慘輸主動基金?!一歐印就遇股災該怎辦</a></div>
+        <p>比較「信貸借錢買0050」跟「直接買槓桿型ETF(正二)」這兩種達到槓桿效果的不同做法，各自的風險機制不一樣，值得先搞懂再選。</p>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag">YouTube</span><a class="h" href="https://www.youtube.com/watch?v=tMKyofwjV4g" target="_blank" rel="noopener">財經鈔能力｜ALL IN 0050正2穩賺？誤觸這陷阱恐秒歸零！</a></div>
+        <p>標題聳動但內容在講正二（槓桿型ETF）跟一般信貸槓桿都會遇到的「單日下跌歸零陷阱」概念，跟你之前問過的融資斷頭風險是同一件事。</p>
+      </div>
+      <div class="card">
+        <div class="row"><span class="tag">YouTube</span><a class="h" href="https://www.youtube.com/shorts/HBm-lH7cZ3E" target="_blank" rel="noopener">融資買0050正二＝5倍槓桿？「正五神教」網路迷因短片</a></div>
+        <p>比較輕鬆的短片，反映的是台股社群目前對「多重槓桿疊加」現象半開玩笑半警惕的氛圍——當一件事變成迷因梗，通常也代表已經有不少人玩過頭。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="compliance">
+    <div class="section-index">05 / 05</div>
+    <h2>合規提醒：這件事之前沒提過，但很重要</h2>
+    <p class="lede">整理資料的過程中發現一個前面幾輪都沒特別提醒你的重點——貸款契約本身的用途限制。</p>
+    <div class="callout warn">
+      <h4>信貸合約可能明文禁止拿去買股票</h4>
+      <p>多篇資料（含<a href="https://blog.bei-sin.com/loan-knowledge/stock-on-credit/" target="_blank" rel="noopener">信貸買股票划算嗎？20家銀行利息與槓桿風險一次評估</a>）都指出：銀行的信貸定型化契約通常會約定資金用途，如果條款明確寫「不得用於投資」，把錢拿去買股票、ETF理論上就構成違約。</p>
+      <p>實務上後果可能包括：銀行要求<b>提前清償全部貸款</b>、收取違約金、調整利率，或影響你未來的信用評分——這是純粹的合約風險，跟股市漲跌完全無關，卻可能讓你在最不方便的時間點被要求一次還清整筆貸款。</p>
+      <p>建議：申請前直接看清楚合約的「資金用途」條款怎麼寫，或跟銀行行員當面確認；銀行通常不會積極查核每一筆信貸資金流向，但「不會被抓」不等於「合法」，這是你要自己承擔的合約風險，不是我能幫你判斷可不可以規避的事。</p>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>彙整時間：</b>2026年9月，內容為當下可公開查到的文章、論壇文與影片，各連結內容與時效由原作者負責，非本站查證。</p>
+    <div class="disclaimer">本頁為資源索引整理，不代表對任一資源觀點的背書；正反意見都收錄，是希望你能看到完整光譜再自己判斷，不是要說服你往任何一個方向做決定。</div>
+  </footer>
+
+</div>

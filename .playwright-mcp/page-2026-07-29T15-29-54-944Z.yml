@@ -1,0 +1,31 @@
+- generic [ref=f3e2]:
+  - button "🏠 回首頁" [ref=f3e101] [cursor=pointer]
+  - generic [ref=f3e102]:
+    - heading "1,2,3遊戲" [level=1] [ref=f3e103]
+    - generic [ref=f3e104]: 09:34
+  - generic [ref=f3e105]:
+    - heading "我的手牌（8張，0勝）" [level=2] [ref=f3e106]
+    - generic [ref=f3e107]:
+      - generic [ref=f3e108]:
+        - generic [ref=f3e109]: "1"
+        - generic [ref=f3e110]: x3
+      - generic [ref=f3e111]:
+        - generic [ref=f3e112]: "2"
+        - generic [ref=f3e113]: x3
+      - generic [ref=f3e114]:
+        - generic [ref=f3e115]: "3"
+        - generic [ref=f3e116]: x2
+  - generic [ref=f3e117]:
+    - heading "挑戰對手" [level=2] [ref=f3e118]
+    - generic [ref=f3e119]:
+      - generic [ref=f3e120]:
+        - text: 電腦
+        - generic [ref=f3e121]: 電腦
+        - generic [ref=f3e122]: 剩9張
+        - generic [ref=f3e123]: 對戰中
+      - generic [ref=f3e124]:
+        - generic [ref=f3e125]: 勝0
+        - button "挑戰" [disabled] [ref=f3e126]
+  - generic [ref=f3e128]:
+    - heading "與 電腦 對決！" [level=2] [ref=f3e129]
+    - paragraph [ref=f3e130]: 已送出，等待對方出牌...

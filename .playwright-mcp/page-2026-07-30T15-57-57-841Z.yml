@@ -1,0 +1,16 @@
+- generic [ref=e2]:
+  - heading "綜藝遊戲擂台" [level=1] [ref=e3]
+  - paragraph [ref=e4]: 改編自韓國生存綜藝的心理戰小遊戲，找朋友一起連線玩
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - text: 暱稱
+      - textbox "暱稱" [ref=e7]:
+        - /placeholder: 輸入你的名字
+    - paragraph [ref=e8]: 即將加入房間 J9R94
+    - button "加入房間" [ref=e9] [cursor=pointer]
+  - generic [ref=e10]:
+    - heading "🤖 單機測試" [level=2] [ref=e11]
+    - paragraph [ref=e12]: 沒有其他玩家時，先自己測試畫面怎麼操作。
+    - generic [ref=e13]:
+      - button "1,2,3遊戲" [ref=e14] [cursor=pointer]
+      - button "大選遊戲" [ref=e15] [cursor=pointer]

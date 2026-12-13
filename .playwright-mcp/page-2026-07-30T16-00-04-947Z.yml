@@ -1,0 +1,54 @@
+- generic [ref=f2e2]:
+  - button "🏠 回首頁" [ref=f2e199] [cursor=pointer]
+  - heading "選舉結果" [level=1] [ref=f2e200]
+  - generic [ref=f2e201]:
+    - heading "🏆 當選：你" [level=2] [ref=f2e202]
+    - table [ref=f2e203]:
+      - rowgroup [ref=f2e204]:
+        - row [ref=f2e205]:
+          - columnheader "候選人" [ref=f2e206]
+          - columnheader "得票" [ref=f2e207]
+        - row [ref=f2e208]:
+          - cell "你" [ref=f2e209]
+          - cell "3" [ref=f2e210]
+        - row [ref=f2e211]:
+          - cell "電腦A" [ref=f2e212]
+          - cell "0" [ref=f2e213]
+  - generic [ref=f2e214]:
+    - heading "💎 寶石兌換結果" [level=2] [ref=f2e215]
+    - table [ref=f2e216]:
+      - rowgroup [ref=f2e217]:
+        - row [ref=f2e218]:
+          - columnheader "排名" [ref=f2e219]
+          - columnheader "玩家" [ref=f2e220]
+          - columnheader "兌換寶石" [ref=f2e221]
+        - row [ref=f2e222]:
+          - cell "1" [ref=f2e223]
+          - cell "電腦A" [ref=f2e224]
+          - cell "6" [ref=f2e225]
+        - row [ref=f2e226]:
+          - cell "2" [ref=f2e227]
+          - cell "你" [ref=f2e228]
+          - cell "0" [ref=f2e229]
+        - row [ref=f2e230]:
+          - cell "3" [ref=f2e231]
+          - cell "電腦B" [ref=f2e232]
+          - cell "0" [ref=f2e233]
+    - paragraph [ref=f2e234]: 規則：手上持有當選者發出的籌碼，1 枚換 1 顆寶石——不管你投給誰。
+  - generic [ref=f2e235]:
+    - heading "再玩一局" [level=2] [ref=f2e236]
+    - generic [ref=f2e237]:
+      - text: 登記參選時間（分鐘）
+      - combobox "登記參選時間（分鐘）" [ref=f2e238]:
+        - option "1" [selected]
+        - option "2"
+        - option "3"
+        - option "5"
+    - generic [ref=f2e239]:
+      - text: 拉票時間（分鐘）
+      - combobox "拉票時間（分鐘）" [ref=f2e240]:
+        - option "3"
+        - option "5" [selected]
+        - option "10"
+        - option "15"
+    - button "再玩一局" [ref=f2e241] [cursor=pointer]

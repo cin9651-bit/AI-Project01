@@ -1,0 +1,79 @@
+- generic [ref=e2]:
+  - tablist [ref=e3]:
+    - tab "01 繚 撠��蝮質汗" [selected] [ref=e4] [cursor=pointer]
+    - tab "02 繚 123�𦠜��坔飛" [ref=e5] [cursor=pointer]
+  - tabpanel "01 繚 撠��蝮質汗" [ref=e6]:
+    - banner [ref=e7]:
+      - generic [ref=e8]: AI Project01 繚 撠��隤芣�
+      - heading "蝬𡏭��𦠜���蝱" [level=1] [ref=e9]
+      - paragraph [ref=e10]: �𨳍�𢠃��脩�瘜訫��卝�𢠃�擛潛�閮���卝�𡃏�銋钅��脯�钅�䠷��枏�敹���啁�摮条��肽ㄐ����莎�銝��见�𧢲㺿蝺冽��臭誑頝���钅����𣬚焵��雯�����
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - text: "1"
+          - generic [ref=e13]: x3
+        - generic [ref=e14]:
+          - text: "2"
+          - generic [ref=e15]: x3
+        - generic [ref=e16]:
+          - text: "3"
+          - generic [ref=e17]: x3
+      - generic [ref=e18]:
+        - generic [ref=e19]: Cloudflare Workers
+        - generic [ref=e20]: Durable Objects
+        - generic [ref=e21]: �單����
+        - generic [ref=e22]: 2026-07-29 撱箇�
+    - generic [ref=e23]:
+      - heading "�蹱糓隞�暻�" [level=2] [ref=e24]
+      - paragraph [ref=e25]: 韏琿��舀㟲���𢠃��脩�瘜訫���(The Genius)���𢠃�擛潛�閮����(The Devil's Plan)���𡃏�銋钅��脯��(Blood Game) �坔嗾�典�憿𧼮��枏�蝬𡏭�����脫��栽�婙�𥪯��函��桅膄鈭��𡃏�銋钅��脯�页��園��賢枂�芸�銝�雿� PD �剝��嗡��卝��㟲���皜�鱓敺䕘�瘙箏��𡃏ㄐ�Ｙ焵瘜閙�頞�������璆𡁶��𦠜�嚗屸�𣂷��𡁏��见�銋钅��臭誑�毺�����拍�蝬脤�����䔶��臬蘨�𦦵��具�𣬚�蝭��柴�溻��
+      - paragraph [ref=e26]:
+        - text: 蝚砌��衤�蝺𡁶��舐洵銝�摮�洵銝���� Main Match
+        - strong [ref=e27]: ��1,2,3�𦠜���
+        - text: 嚗𡁏�鈭� 1��2��3 ���撘萇�嚗諹䌊�勗��曉��𧢲�憭批����隤啣��箏����韐𤩺�憭𡁜聦��
+    - generic [ref=e28]:
+      - heading "�𡡞獐��" [level=2] [ref=e29]
+      - paragraph [ref=e30]: �蹂蜓撱箇��輸�敺䕘��𢠃�����澈蝯行��页�瘥誩�衤犖�刻䌊撌梁��𧢲��惩��䔶��𧢲��橒��單����撠齿��婙�𥪯��臬�銝��舀�璈蠘憚瘚���𠺶��
+      - link "�见��𦠜� �� tv-game-arena.cin9651.workers.dev" [ref=e31] [cursor=pointer]:
+        - /url: https://tv-game-arena.cin9651.workers.dev
+    - generic [ref=e32]:
+      - heading "1,2,3�𦠜�閬誩��䁅�" [level=2] [ref=e33]
+      - list [ref=e35]:
+        - listitem [ref=e36]: 鈭箸彍嚗�3 鈭箔誑銝𠺪�蝭��桀��� 13 鈭綽�
+        - listitem [ref=e37]: �枏�嚗𡁏�鈭箸彍摮㛖� 1��2��3 �� 3 撘蛛��� 9 撘�
+        - listitem [ref=e38]: �拇�嚗朞䌊�梢�撠齿�銝�撠滢�撠齿捱嚗����枂銝�撘萇�瘥𥪜之撠𧶏��詨�憭扯��� 1 �腈����詨�撟單�嚗𣬚鍂�𡒊��𣬚��喃�撱�
+        - listitem [ref=e39]: �𣂼�嚗𡁏��𣂼�敹���� 9 撘萇��券��箏�嚗�炏���隢𤥁�鈭�嗾�湛���蝯���� 0 ��
+      - paragraph [ref=e40]:
+        - text: 摰峕㟲閬誩�����瑯����嗥�閰喟敦��𧋦�典�獢���坔冗
+        - code [ref=e41]: rules/123_game.md
+        - text: ��
+    - generic [ref=e42]:
+      - heading "�桀��脣漲" [level=2] [ref=e43]
+      - table [ref=e44]:
+        - rowgroup [ref=e45]:
+          - row [ref=e46]:
+            - columnheader "�𦠜�" [ref=e47]
+            - columnheader "�箄�" [ref=e48]
+            - columnheader "����" [ref=e49]
+          - row [ref=e50]:
+            - cell "1,2,3�𦠜�" [ref=e51]
+            - cell "�𦠜������ S1E1" [ref=e52]
+            - cell "撌脖�蝺�" [ref=e53]
+          - row [ref=e54]:
+            - cell "銝衤�甈曉���" [ref=e55]
+            - cell "�𦠜������ / 擳娪狩���雓� / 銵�銋钅���" [ref=e56]
+            - cell "閬誩�銝�" [ref=e57]
+    - generic [ref=e58]:
+      - heading "��銵𤘪沲瑽�" [level=2] [ref=e59]
+      - paragraph [ref=e60]:
+        - text: 瘝輻鍂甇𣬚��剝𤨪鞈賢�銝��� Cloudflare 撣唾�嚗��鞎餅䲮獢����甇𣬚��剝𤨪鞈賜�撌桃㺭�荔��坔�见�獢��閬�����舀�璈笔朖���甇乓�㵪��桃������ PWA �帋��堆���隞亦鍂
+        - strong [ref=e61]: Durable Objects
+        - text: 霈𤘪��𧢲��𤘪��芸楛����见��见朖��撩�滚膥嚗屸�誯� WebSocket �峕郊�箇���������埝彍閮����
+      - generic [ref=e62]: "tv_game_arena/ �鎿��� wrangler.toml # Durable Object + Assets 閮剖� �鎿��� src/worker.js # �輸��讛摩嚗𡁜���/�见�/撠齿捱/閮�� �鎿��� public/ # �滨垢 (蝝� JS嚗𣬚�獢�沲) �� �鎿��� index.html �� �鎿��� app.js �� �婙��� style.css �婙��� rules/123_game.md # �𦠜�閬誩���辣"
+    - generic [ref=e63]:
+      - heading "�賊�閮㗛�" [level=2] [ref=e64]
+      - link "�� Notion嚚𦯷I摮貊� 撠���� ��儭� 撌亙���極雿𨀣� 皜�鱓鋆⊥��坔�见�獢��撠齿����" [ref=e65] [cursor=pointer]:
+        - /url: https://app.notion.com/p/3525d679de2280c988c9d0ab675fdd18
+        - generic [ref=e66]: ��
+        - generic [ref=e67]: Notion嚚𦯷I摮貊� 撠���� ��儭� 撌亙���極雿𨀣� 皜�鱓鋆⊥��坔�见�獢��撠齿����
+  - contentinfo [ref=e68]:
+    - text: AI Project01 繚
+    - code [ref=e69]: /Users/victor/Downloads/AI Project01/tv_game_arena

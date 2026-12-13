@@ -1,0 +1,663 @@
+- generic [active] [ref=f58e1]:
+  - generic [ref=f58e2]:
+    - link "Skip to content" [ref=f58e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=f58e4]:
+      - generic [ref=f58e5]:
+        - generic [ref=f58e6]:
+          - generic [ref=f58e8]:
+            - generic [ref=f58e9]: 文本内容当前以英语显示
+            - generic [ref=f58e14]:
+              - button "更改为中文" [ref=f58e15]
+              - button "其他语言" [ref=f58e18]
+          - button "Close" [ref=f58e21]
+        - generic [ref=f58e24]:
+          - generic [ref=f58e26]:
+            - generic [ref=f58e27]: New
+            - generic [ref=f58e28]:
+              - paragraph [ref=f58e33]: Product fidelity, down to every detail
+              - link "Try Product Fixer" [ref=f58e34] [cursor=pointer]:
+                - /url: /tools/product-fixer
+                - text: Try Product Fixer
+                - generic [ref=f58e35]: →
+          - button "Close" [ref=f58e36]
+        - banner [ref=f58e40]:
+          - generic [ref=f58e41]:
+            - generic [ref=f58e42]:
+              - link [ref=f58e43] [cursor=pointer]:
+                - /url: /
+              - navigation "Main" [ref=f58e52]:
+                - list [ref=f58e54]:
+                  - listitem [ref=f58e55]:
+                    - button "Product" [ref=f58e56]
+                  - listitem [ref=f58e59]:
+                    - button "Solutions" [ref=f58e60]
+                  - listitem [ref=f58e63]:
+                    - button "Resources" [ref=f58e64]
+                  - listitem [ref=f58e67]:
+                    - button "Enterprise" [ref=f58e68]
+                  - link "Pricing" [ref=f58e71] [cursor=pointer]:
+                    - /url: /pricing
+            - link "Start creating" [ref=f58e74] [cursor=pointer]:
+              - /url: https://app.photoroom.com
+      - navigation [ref=f58e77]:
+        - link "Home" [ref=f58e78] [cursor=pointer]:
+          - /url: /
+        - link "Tools" [ref=f58e81] [cursor=pointer]:
+          - /url: /tools
+        - generic [ref=f58e84]: Background Remover
+      - main [ref=f58e85]:
+        - generic [ref=f58e87]:
+          - generic [ref=f58e88]:
+            - heading "Remove backgrounds instantly with AI" [level=1] [ref=f58e90]:
+              - figure [ref=f58e91]
+              - text: Remove backgrounds instantly with AI
+            - generic [ref=f58e92]: The fastest way to go from product photo to listing-ready. No photoshoot, no agency, no wait.
+          - generic [ref=f58e94]:
+            - generic [ref=f58e885]:
+              - generic [ref=f58e887]:
+                - button [pressed] [ref=f58e888]
+                - button [ref=f58e889]
+                - button [ref=f58e890]
+              - group [ref=f58e893]:
+                - radio "Before" [ref=f58e894]
+                - radio "After" [checked] [ref=f58e897]
+            - generic [ref=f58e96]:
+              - generic:
+                - generic:
+                  - img "Original image"
+                  - generic:
+                    - img "Image with background removed"
+                    - img "Image with background removed"
+                  - button "close" [ref=f58e901]
+            - generic [ref=f58e107]:
+              - generic [ref=f58e905]:
+                - button "Edit for free" [ref=f58e906]
+                - button "Edit cutout" [ref=f58e911]
+                - button "Resize" [ref=f58e916]
+                - button "Add background" [ref=f58e933]
+                - button "Download" [ref=f58e941]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - paragraph:
+                          - strong: No image?
+                          - text: Try one of these
+                  - generic:
+                    - button
+                    - button
+                    - button
+                    - button
+        - generic [ref=f58e127]:
+          - generic [ref=f58e128]: Editors' Choice
+          - generic [ref=f58e164]: Editors' Choice
+          - paragraph [ref=f58e220]:
+            - strong [ref=f58e221]: 300+ million
+            - text: downloads
+        - generic [ref=f58e236]:
+          - generic [ref=f58e238]:
+            - generic [ref=f58e239]: Better workflow
+            - heading "Make your first impression count, every time." [level=2] [ref=f58e241]
+          - generic [ref=f58e247]:
+            - heading "Go from product photo to sale in minutes" [level=2] [ref=f58e249]
+            - generic [ref=f58e250]:
+              - paragraph [ref=f58e253]:
+                - text: Eliminate costly and time-consuming photo editing processes so you can focus resources on growing your business. Whether you’re an independent seller or a global brand, quickly remove backgrounds with AI for
+                - link "online store" [ref=f58e254] [cursor=pointer]:
+                  - /url: /use-cases/sell-online
+                - text: or
+                - link "marketplace" [ref=f58e255] [cursor=pointer]:
+                  - /url: /industry/marketplaces
+                - text: "-ready product photography that sells."
+              - link "Get started for free" [ref=f58e257] [cursor=pointer]:
+                - /url: https://app.photoroom.com/signup
+          - generic [ref=f58e264]:
+            - heading "Launch products faster by scaling background removal" [level=2] [ref=f58e266]
+            - generic [ref=f58e267]:
+              - paragraph [ref=f58e270]:
+                - text: Manually erasing backgrounds from hundreds of product images slows launch timelines and strains your team. Speed up workflows and handle large volumes of photo edits in minutes, from any device. Prepare for new e‑commerce drops and update
+                - link "Amazon listings" [ref=f58e271] [cursor=pointer]:
+                  - /url: /ai-product-photography/amazon
+                - text: with
+                - link "Batch" [ref=f58e272] [cursor=pointer]:
+                  - /url: /tools/batch-mode
+                - text: or our
+                - link "API" [ref=f58e273] [cursor=pointer]:
+                  - /url: /api/marketplace-playground
+                - text: to remove backgrounds across entire catalogs while maintaining consistent, high-quality visuals.
+              - link "Get started for free" [ref=f58e275] [cursor=pointer]:
+                - /url: https://app.photoroom.com/signup
+          - generic [ref=f58e282]:
+            - heading "Increase conversions with clean, professional images" [level=2] [ref=f58e284]
+            - generic [ref=f58e285]:
+              - paragraph [ref=f58e288]:
+                - text: Losing customers due to low-quality or inconsistent product images? Improve your brand’s visual identity and increase click-through and conversion rates across all your sales channels with our AI background remover. Stand out, build customer trust, and boost sales with high-quality
+                - link "AI product photography" [ref=f58e289] [cursor=pointer]:
+                  - /url: /ai-product-photography
+                - text: .
+              - link "Get started for free" [ref=f58e291] [cursor=pointer]:
+                - /url: https://app.photoroom.com/signup
+          - generic [ref=f58e298]:
+            - heading "Make every product photo look professional, everywhere" [level=2] [ref=f58e300]
+            - generic [ref=f58e301]:
+              - paragraph [ref=f58e304]:
+                - text: Whether you’re photographing
+                - link "furniture" [ref=f58e305] [cursor=pointer]:
+                  - /url: /ai-product-photography/furniture
+                - text: ","
+                - link "clothing" [ref=f58e306] [cursor=pointer]:
+                  - /url: /ai-product-photography/clothing
+                - text: ", or"
+                - link "food" [ref=f58e307] [cursor=pointer]:
+                  - /url: /ai-product-photography/food
+                - text: products, managing visuals across multiple channels is challenging without the right tools. Create marketplace and
+                - link "e-commerce" [ref=f58e308] [cursor=pointer]:
+                  - /url: /ai-product-photography/e-commerce
+                - text: platform compliant backgrounds, maintain visual consistency, and automate workflows with our background remover. Then continue improving your catalog images with our full suite of
+                - link "AI product photography tools" [ref=f58e309] [cursor=pointer]:
+                  - /url: /tools
+                - text: .
+              - link "Get started for free" [ref=f58e311] [cursor=pointer]:
+                - /url: https://app.photoroom.com/signup
+        - generic [ref=f58e314]:
+          - generic [ref=f58e315]:
+            - generic [ref=f58e316]: Real results
+            - heading "First impressions that convert" [level=3] [ref=f58e317]
+          - generic [ref=f58e318]:
+            - generic [ref=f58e319]:
+              - strong [ref=f58e320]: 96%
+              - heading "average boost in sales" [level=4] [ref=f58e321]
+            - generic [ref=f58e322]:
+              - strong [ref=f58e323]: 93%
+              - heading "reduction in photo editing costs" [level=4] [ref=f58e324]
+            - generic [ref=f58e325]:
+              - strong [ref=f58e326]: 56%
+              - heading "uplift in sell-through rate" [level=4] [ref=f58e327]
+            - generic [ref=f58e328]:
+              - strong [ref=f58e329]: 99%
+              - heading "visual branding compliance achieved" [level=4] [ref=f58e330]
+        - generic [ref=f58e331]:
+          - generic [ref=f58e333]:
+            - generic [ref=f58e334]: Try it yourself
+            - heading "How to remove a background from an image" [level=2] [ref=f58e336]
+          - generic [ref=f58e338]:
+            - generic [ref=f58e339]:
+              - generic [ref=f58e340]: "1"
+              - generic [ref=f58e341]:
+                - heading "Choose a photo" [level=3] [ref=f58e342]
+                - paragraph [ref=f58e346]: Upload your JPEG or PNG product image; any size works. We'll take care of erasing the background for you.
+            - generic [ref=f58e347]:
+              - generic [ref=f58e348]: "2"
+              - generic [ref=f58e349]:
+                - heading "Let AI do the work" [level=3] [ref=f58e350]
+                - generic [ref=f58e353]:
+                  - paragraph [ref=f58e354]: Photoroom removes the background. Keep it transparent or white, or pick your own color — it’s up to you.
+                  - blockquote:
+                    - paragraph
+            - generic [ref=f58e355]:
+              - generic [ref=f58e356]: "3"
+              - generic [ref=f58e357]:
+                - heading "Download your image" [level=3] [ref=f58e358]
+                - paragraph [ref=f58e362]: Download your photo in PNG, JPEG, or WEBP format, or save it to your Photoroom account to edit later.
+        - generic [ref=f58e363]:
+          - generic [ref=f58e364]:
+            - generic [ref=f58e365]:
+              - generic [ref=f58e366]: A complete solution
+              - heading "Every tool to make your products sell at first sight" [level=2] [ref=f58e368]
+            - generic [ref=f58e369]: From background removal to virtual models, every tool your catalog needs to convert, in one place.
+          - generic [ref=f58e371]:
+            - generic [ref=f58e372]:
+              - heading "Erase photo backgrounds" [level=4] [ref=f58e375]
+              - generic [ref=f58e378]:
+                - paragraph [ref=f58e379]:
+                  - text: Instantly
+                  - link [ref=f58e380] [cursor=pointer]:
+                    - /url: /tools/background-remover
+                    - text: remove
+                    - strong [ref=f58e381]
+                    - text: any background
+                  - text: and replace it with a studio-quality backdrop that professionally showcases your products.
+                - paragraph
+            - generic [ref=f58e382]:
+              - heading "Generate AI backgrounds" [level=4] [ref=f58e385]
+              - generic [ref=f58e388]:
+                - paragraph [ref=f58e389]:
+                  - text: Generate
+                  - link "custom product photo backgrounds with AI" [ref=f58e390] [cursor=pointer]:
+                    - /url: /tools/instant-backgrounds
+                  - text: or
+                  - link "change background colors" [ref=f58e391] [cursor=pointer]:
+                    - /url: /tools/change-background-color
+                  - text: while maintaining visual brand identity.
+                - paragraph
+            - generic [ref=f58e392]:
+              - heading "Create lifestyle images" [level=4] [ref=f58e395]
+              - generic [ref=f58e398]:
+                - paragraph [ref=f58e399]:
+                  - text: Help customers imagine your products in use by placing them in real-life scenes with Photoroom’s
+                  - link "Product Staging" [ref=f58e400] [cursor=pointer]:
+                    - /url: /tools/product-staging
+                  - text: AI tool
+                - paragraph
+            - generic [ref=f58e401]:
+              - heading "Enhance and resize images" [level=4] [ref=f58e404]
+              - generic [ref=f58e407]:
+                - paragraph [ref=f58e408]:
+                  - text: Adjust
+                  - link "brightness" [ref=f58e409] [cursor=pointer]:
+                    - /url: /tools/image-brightener
+                  - text: ","
+                  - link "resolution" [ref=f58e410] [cursor=pointer]:
+                    - /url: /tools/ai-upscale
+                  - text: ","
+                  - link "remove unwanted objects" [ref=f58e411] [cursor=pointer]:
+                    - /url: /tools/remove-object-from-photo
+                  - text: ", and"
+                  - link "resize your e‑commerce images" [ref=f58e412] [cursor=pointer]:
+                    - /url: /tools/image-resizer
+                  - text: for various sales channels.
+                - paragraph
+            - generic [ref=f58e413]:
+              - heading "Visualize products on AI models" [level=4] [ref=f58e416]
+              - generic [ref=f58e419]:
+                - paragraph [ref=f58e420]:
+                  - text: Show customers how your products fit on diverse, AI-generated models with Photoroom’s
+                  - link "Virtual Model" [ref=f58e421] [cursor=pointer]:
+                    - /url: /tools/virtual-model
+                  - text: tool.
+                - paragraph
+            - generic [ref=f58e422]:
+              - heading "Export and share" [level=4] [ref=f58e425]
+              - paragraph [ref=f58e429]:
+                - text: Export ready-to-use
+                - link "AI product photography" [ref=f58e430] [cursor=pointer]:
+                  - /url: /ai-product-photography
+                - text: for your website, marketplace listings, and other sales outlets.
+            - generic [ref=f58e431]:
+              - heading "Refine product shots with AI" [level=4] [ref=f58e434]
+              - generic [ref=f58e437]:
+                - paragraph [ref=f58e438]:
+                  - text: Upload a product photo to automatically enhance lighting, details, and color in seconds with
+                  - link "Photoroom’s Product Beautifier" [ref=f58e439] [cursor=pointer]:
+                    - /url: /tools/product-beautifier
+                  - text: tool.
+                - paragraph
+            - generic [ref=f58e440]:
+              - heading "Adapt image orientation" [level=4] [ref=f58e443]
+              - paragraph [ref=f58e447]:
+                - text: Resize and
+                - link "expand product photo backgrounds" [ref=f58e448] [cursor=pointer]:
+                  - /url: /tools/ai-expand
+                - text: from portrait to landscape and vice versa without losing image quality.
+            - generic [ref=f58e449]:
+              - heading "Automate workflows (API)" [level=4] [ref=f58e452]
+              - generic [ref=f58e455]:
+                - paragraph [ref=f58e456]:
+                  - text: Save time
+                  - strong [ref=f58e457]
+                  - text: and simplify visual asset editing and management by connecting
+                  - link "Photoroom’s API" [ref=f58e458] [cursor=pointer]:
+                    - /url: /api
+                  - text: directly with your website or marketplace.
+                - paragraph
+            - generic [ref=f58e459]:
+              - heading "Add text to a photo" [level=4] [ref=f58e462]
+              - paragraph [ref=f58e466]:
+                - text: Customize your images with
+                - link "text overlays" [ref=f58e467] [cursor=pointer]:
+                  - /url: /tools/curved-text
+                - text: . Choose from a variety of styles to create engaging messages.
+            - generic [ref=f58e468]:
+              - heading "Edit images in batches" [level=4] [ref=f58e471]
+              - paragraph [ref=f58e475]:
+                - text: Save time by
+                - link "batch editing" [ref=f58e476] [cursor=pointer]:
+                  - /url: /tools/batch-mode
+                - text: hundreds of images. Apply the same backgrounds, effects, or resizing options in just a few clicks.
+            - generic [ref=f58e477]:
+              - heading "Collaborate with your team" [level=4] [ref=f58e480]
+              - paragraph [ref=f58e484]:
+                - text: Keep projects moving by sharing designs and feedback with
+                - link "your team" [ref=f58e485] [cursor=pointer]:
+                  - /url: /teams
+                - text: in real-time.
+            - generic [ref=f58e486]:
+              - heading "Create a brand kit" [level=4] [ref=f58e489]
+              - generic [ref=f58e492]:
+                - paragraph [ref=f58e493]:
+                  - text: Store your logos, fonts, and colors in one place to keep your branding consistent and unified with
+                  - link "Brand kit" [ref=f58e494] [cursor=pointer]:
+                    - /url: /brand-kit
+                  - text: .
+                - paragraph
+            - generic [ref=f58e495]:
+              - heading "Create logos with AI" [level=4] [ref=f58e498]
+              - paragraph [ref=f58e502]:
+                - text: Design a unique logo in seconds using
+                - link "Photoroom's AI logo maker" [ref=f58e503] [cursor=pointer]:
+                  - /url: /tools/create-a-logo
+                - text: .
+            - generic [ref=f58e504]:
+              - heading "Access anywhere" [level=4] [ref=f58e507]
+              - paragraph [ref=f58e511]: Edit and manage your brand’s visuals from any desktop or mobile device.
+        - generic [ref=f58e515]:
+          - generic [ref=f58e516]:
+            - generic [ref=f58e517]:
+              - generic [ref=f58e518]: Customer stories
+              - heading "Trusted by leading companies and brands" [level=2] [ref=f58e520]
+            - generic [ref=f58e521]: Solo sellers, growing brands, and enterprise teams, all seeing measurable impact from better product visuals.
+          - generic [ref=f58e523]:
+            - generic [ref=f58e526]:
+              - generic [ref=f58e527]: Customer story
+              - generic [ref=f58e533]:
+                - generic [ref=f58e534]:
+                  - paragraph [ref=f58e539]: "\"Photoroom changed everything for us. It automated the background editing, making every photo consistent. This has considerably streamlined our process, giving us the freedom to innovate and improve the speed at which products are made available online.\""
+                  - generic [ref=f58e540]:
+                    - generic [ref=f58e541]: Audra Jones
+                    - generic [ref=f58e542]: Product Owner at GoodBuy Gear
+                - link "Read story" [ref=f58e543] [cursor=pointer]:
+                  - /url: /customer-stories/goodbuygear
+            - generic [ref=f58e548]:
+              - generic [ref=f58e549]: Customer story
+              - generic [ref=f58e555]:
+                - generic [ref=f58e556]:
+                  - paragraph [ref=f58e561]: “The time Photoroom saves me is HUGE. What took forever in Photoshop now takes seconds in Photoroom. It's phenomenal and fun!”
+                  - generic [ref=f58e562]:
+                    - generic [ref=f58e563]: Pam East
+                    - generic [ref=f58e564]: Founder, Pam East Designs
+                - link "Read story" [ref=f58e565] [cursor=pointer]:
+                  - /url: /customer-stories/pam-east-designs
+            - generic [ref=f58e570]:
+              - generic [ref=f58e571]: Customer story
+              - generic [ref=f58e577]:
+                - generic [ref=f58e578]:
+                  - paragraph [ref=f58e583]: “I’m really skeptical when it comes to AI photography and photo editing because I am a photographer, but Photoroom’s AI Backgrounds always looks great and realistic.”
+                  - generic [ref=f58e584]:
+                    - generic [ref=f58e585]: Nick Hawkins
+                    - generic [ref=f58e586]: Founder, The 1994 Candle Co.
+                - link "Read story" [ref=f58e587] [cursor=pointer]:
+                  - /url: /customer-stories/1994-candle-co
+        - generic [ref=f58e591]:
+          - generic [ref=f58e594]:
+            - generic [ref=f58e595]: Background Remover
+            - heading "Frequently asked questions" [level=2] [ref=f58e597]
+          - generic [ref=f58e598]:
+            - article [ref=f58e599]:
+              - button [ref=f58e600] [cursor=pointer]:
+                - heading "What is the best background remover for product photos?" [level=4] [ref=f58e601]
+                - button [ref=f58e602]
+              - paragraph [ref=f58e609]: Photoroom is built specifically for e‑commerce and brand visuals. Our AI background remover instantly erases backgrounds, leaving a transparent backdrop that you can replace with a studio or lifestyle setting, if necessary.
+            - article [ref=f58e610]:
+              - button [ref=f58e611] [cursor=pointer]:
+                - heading "How does an AI background remover work?" [level=4] [ref=f58e612]
+                - button [ref=f58e613]
+              - paragraph [ref=f58e620]: Upon uploading an image, Photoroom’s AI background remover detects and isolates the main subject of your image (a product, person, or object), separating it from the background before erasing it.
+            - article [ref=f58e621]:
+              - button [ref=f58e622] [cursor=pointer]:
+                - heading "Can I remove the background from an image without losing quality?" [level=4] [ref=f58e623]
+                - button [ref=f58e624]
+              - paragraph [ref=f58e631]: With Photoroom, you can remove the background from any image while preserving every detail. Our AI background remover maintains image resolution, sharpness, and edge precision, so your product or subject remains crisp and natural.
+            - article [ref=f58e632]:
+              - button [ref=f58e633] [cursor=pointer]:
+                - heading "Is there a free background remover that works on mobile and desktop?" [level=4] [ref=f58e634]
+                - button [ref=f58e635]
+              - paragraph [ref=f58e642]:
+                - text: Photoroom is available on
+                - link "mobile and desktop" [ref=f58e643] [cursor=pointer]:
+                  - /url: /across-devices
+                - text: . You can get started for free to remove backgrounds, and when you're ready,
+                - link "upgrade to access" [ref=f58e644] [cursor=pointer]:
+                  - /url: /pricing
+                - text: more AI photo editing tools and high-resolution exports.
+            - article [ref=f58e645]:
+              - button [ref=f58e646] [cursor=pointer]:
+                - heading "How can I automatically remove and replace a background with a new one?" [level=4] [ref=f58e647]
+                - button [ref=f58e648]
+              - paragraph [ref=f58e655]:
+                - text: Upload your photo to Photoroom, and our AI background remover automatically erases the background. Keep it transparent, or replace it with a professional studio setup,
+                - link "lifestyle" [ref=f58e656] [cursor=pointer]:
+                  - /url: /ai-product-photography/lifestyle
+                - text: scene, or custom backdrop with
+                - link "AI Backgrounds" [ref=f58e657] [cursor=pointer]:
+                  - /url: /tools/instant-backgrounds
+                - strong [ref=f58e658]: .
+        - generic [ref=f58e660]:
+          - generic [ref=f58e662]:
+            - generic [ref=f58e663]: Explore
+            - heading "AI product photography for every type of product shot" [level=2] [ref=f58e665]
+          - generic [ref=f58e667]:
+            - link "Change background color" [ref=f58e668] [cursor=pointer]:
+              - /url: /tools/change-background-color
+            - link "AI Backgrounds" [ref=f58e673] [cursor=pointer]:
+              - /url: /tools/instant-backgrounds
+            - link "AI Retouch" [ref=f58e678] [cursor=pointer]:
+              - /url: /tools/remove-object-from-photo
+            - link "Transparent background" [ref=f58e683] [cursor=pointer]:
+              - /url: /tools/transparent-background
+            - link "Add background" [ref=f58e688] [cursor=pointer]:
+              - /url: /tools/add-background
+            - link "AI Product Staging" [ref=f58e693] [cursor=pointer]:
+              - /url: /tools/product-staging
+            - link "Black & white background" [ref=f58e698] [cursor=pointer]:
+              - /url: /tools/black-white-background
+            - link "AI shadows" [ref=f58e703] [cursor=pointer]:
+              - /url: /tools/instant-shadows
+            - link "Bulk resize images" [ref=f58e708] [cursor=pointer]:
+              - /url: /tools/bulk-resize-images
+      - generic [ref=f58e713]:
+        - generic [ref=f58e716]:
+          - heading "Start selling at first sight" [level=3] [ref=f58e717]
+          - paragraph [ref=f58e721]: Get listing-ready product visuals in seconds.
+          - generic [ref=f58e722]:
+            - link "Start free trial" [ref=f58e723] [cursor=pointer]:
+              - /url: https://app.photoroom.com
+            - link "Contact sales" [ref=f58e727] [cursor=pointer]:
+              - /url: /contact-sales
+        - contentinfo [ref=f58e730]:
+          - generic [ref=f58e731]:
+            - generic [ref=f58e732]:
+              - generic [ref=f58e733]:
+                - region [ref=f58e734]:
+                  - checkbox "Tools" [ref=f58e735]
+                  - button "Tools" [ref=f58e736]
+                  - generic [ref=f58e739]:
+                    - link "Product Staging" [ref=f58e740] [cursor=pointer]:
+                      - /url: /tools/product-staging
+                    - link "AI Fashion Models New" [ref=f58e741] [cursor=pointer]:
+                      - /url: /tools/virtual-model
+                      - text: AI Fashion Models
+                      - generic [ref=f58e742]: New
+                    - link "Ghost Mannequin New" [ref=f58e743] [cursor=pointer]:
+                      - /url: /tools/ghost-mannequin
+                      - text: Ghost Mannequin
+                      - generic [ref=f58e744]: New
+                    - link "Flat Lay New" [ref=f58e745] [cursor=pointer]:
+                      - /url: /tools/flat-lay
+                      - text: Flat Lay
+                      - generic [ref=f58e746]: New
+                    - link "Product Beautifier" [ref=f58e747] [cursor=pointer]:
+                      - /url: /tools/product-beautifier
+                    - link "Unwrinkle clothes New" [ref=f58e748] [cursor=pointer]:
+                      - /url: /tools/remove-wrinkles-clothes
+                      - text: Unwrinkle clothes
+                      - generic [ref=f58e749]: New
+                    - link "AI Shadows" [ref=f58e750] [cursor=pointer]:
+                      - /url: /tools/instant-shadows
+                    - link "Edit with AI New" [ref=f58e751] [cursor=pointer]:
+                      - /url: /tools/edit-with-ai
+                      - text: Edit with AI
+                      - generic [ref=f58e752]: New
+                    - link "White Background" [ref=f58e753] [cursor=pointer]:
+                      - /url: /tools/white-background
+                    - link "Blur Background" [ref=f58e754] [cursor=pointer]:
+                      - /url: /tools/blur-background
+                    - link "Background Generator" [ref=f58e755] [cursor=pointer]:
+                      - /url: /tools/instant-backgrounds
+                    - link "Background Remover" [ref=f58e756] [cursor=pointer]:
+                      - /url: /tools/background-remover
+                    - link "Product Video Generator New" [ref=f58e757] [cursor=pointer]:
+                      - /url: /tools/video-generator
+                      - text: Product Video Generator
+                      - generic [ref=f58e758]: New
+                    - link "Remove objects" [ref=f58e759] [cursor=pointer]:
+                      - /url: /tools/remove-object-from-photo
+                    - link "Recolor clothing" [ref=f58e760] [cursor=pointer]:
+                      - /url: /tools/recolor
+                    - link "Resize image" [ref=f58e761] [cursor=pointer]:
+                      - /url: /tools/image-resizer
+                    - link "Transparent background" [ref=f58e762] [cursor=pointer]:
+                      - /url: /tools/transparent-background
+                - region [ref=f58e763]:
+                  - checkbox "Use cases" [ref=f58e764]
+                  - button "Use cases" [ref=f58e765]
+                  - generic [ref=f58e768]:
+                    - link "Faster product listings" [ref=f58e769] [cursor=pointer]:
+                      - /url: /use-cases/product-listing
+                    - link "Catalogue at scale" [ref=f58e770] [cursor=pointer]:
+                      - /url: /use-cases/catalog-images
+                    - link "Visuals that sell" [ref=f58e771] [cursor=pointer]:
+                      - /url: /use-cases/sell-online
+                    - link "Scale ads" [ref=f58e772] [cursor=pointer]:
+                      - /url: /use-cases/ads-at-scale
+                    - link "Increase brand visibility" [ref=f58e773] [cursor=pointer]:
+                      - /url: /use-cases/promote-your-business
+                    - link "Multichannel image optimisation" [ref=f58e774] [cursor=pointer]:
+                      - /url: /use-cases/multichannel-product-image-optimization
+                - region [ref=f58e775]:
+                  - checkbox "Product photography" [ref=f58e776]
+                  - button "Product photography" [ref=f58e777]
+                  - generic [ref=f58e780]:
+                    - link "E‑commerce" [ref=f58e781] [cursor=pointer]:
+                      - /url: /ai-product-photography/e-commerce
+                    - link "Food" [ref=f58e782] [cursor=pointer]:
+                      - /url: /ai-product-photography/food
+                    - link "Skincare" [ref=f58e783] [cursor=pointer]:
+                      - /url: /ai-product-photography/skincare
+                    - link "Jewelry" [ref=f58e784] [cursor=pointer]:
+                      - /url: /ai-product-photography/jewelry
+                    - link "Beauty" [ref=f58e785] [cursor=pointer]:
+                      - /url: /ai-product-photography/beauty
+                    - link "Clothing" [ref=f58e786] [cursor=pointer]:
+                      - /url: /ai-product-photography/clothing
+                    - link "For Amazon" [ref=f58e787] [cursor=pointer]:
+                      - /url: /ai-product-photography/amazon
+                    - link "Furniture" [ref=f58e788] [cursor=pointer]:
+                      - /url: /ai-product-photography/furniture
+                - region [ref=f58e789]:
+                  - checkbox "Industries" [ref=f58e790]
+                  - button "Industries" [ref=f58e791]
+                  - generic [ref=f58e794]:
+                    - link "Food & delivery" [ref=f58e795] [cursor=pointer]:
+                      - /url: /industry/delivery/food
+                    - link "Fashion & apparel" [ref=f58e796] [cursor=pointer]:
+                      - /url: /industry/clothing-and-apparel
+                    - link "Marketplaces" [ref=f58e797] [cursor=pointer]:
+                      - /url: /industry/marketplaces
+                    - link "Home & furniture" [ref=f58e798] [cursor=pointer]:
+                      - /url: /industry/furniture
+                    - link "Beauty" [ref=f58e799] [cursor=pointer]:
+                      - /url: /industry/beauty
+                    - link "Automotive" [ref=f58e800] [cursor=pointer]:
+                      - /url: /industry/automotive
+                - region [ref=f58e801]:
+                  - checkbox "Automation" [ref=f58e802]
+                  - button "Automation" [ref=f58e803]
+                  - generic [ref=f58e806]:
+                    - link "Batch editing" [ref=f58e807] [cursor=pointer]:
+                      - /url: /batch
+                    - link "Bulk resizing" [ref=f58e808] [cursor=pointer]:
+                      - /url: /tools/bulk-resize-images
+                    - link "Bulk background removal" [ref=f58e809] [cursor=pointer]:
+                      - /url: /batch/background-remover
+                    - link "Bulk positioning" [ref=f58e810] [cursor=pointer]:
+                      - /url: /batch/align-product-photos
+                    - link "Bulk converting" [ref=f58e811] [cursor=pointer]:
+                      - /url: /batch/convert-to-webp
+                    - link "API documentation" [ref=f58e812] [cursor=pointer]:
+                      - /url: https://docs.photoroom.com/
+                    - link "Photoroom MCP New" [ref=f58e813] [cursor=pointer]:
+                      - /url: /api/claude
+                      - text: Photoroom MCP
+                      - generic [ref=f58e814]: New
+                - region [ref=f58e815]:
+                  - checkbox "Company" [ref=f58e816]
+                  - button "Company" [ref=f58e817]
+                  - generic [ref=f58e820]:
+                    - link "About us" [ref=f58e821] [cursor=pointer]:
+                      - /url: /about
+                    - link "Job openings" [ref=f58e822] [cursor=pointer]:
+                      - /url: https://jobs.ashbyhq.com/photoroom
+                    - link "Media" [ref=f58e823] [cursor=pointer]:
+                      - /url: /media
+                    - link "Press Kit" [ref=f58e824] [cursor=pointer]:
+                      - /url: https://photoroom.notion.site/PhotoRoom-Press-Kit-45a669f7b47a4089bd3019fa0797a476
+                    - link "Blog" [ref=f58e825] [cursor=pointer]:
+                      - /url: /blog
+                    - link "Company blog" [ref=f58e826] [cursor=pointer]:
+                      - /url: /inside-photoroom
+                    - link "Customer stories" [ref=f58e827] [cursor=pointer]:
+                      - /url: /customer-stories
+                    - link "Impact & Sustainability" [ref=f58e828] [cursor=pointer]:
+                      - /url: /impact-and-sustainability
+                    - link "Industry reports" [ref=f58e829] [cursor=pointer]:
+                      - /url: /industry-trends
+                    - link "Glossary" [ref=f58e830] [cursor=pointer]:
+                      - /url: /glossary
+                    - link "Contact support" [ref=f58e831] [cursor=pointer]:
+                      - /url: https://help.photoroom.com/en/articles/8210523-contact-photoroom
+                - region [ref=f58e832]:
+                  - checkbox "Plans" [ref=f58e833]
+                  - button "Plans" [ref=f58e834]
+                  - generic [ref=f58e837]:
+                    - link "Pricing" [ref=f58e838] [cursor=pointer]:
+                      - /url: /pricing
+                    - link "Enterprise" [ref=f58e839] [cursor=pointer]:
+                      - /url: /enterprise
+                    - link "API pricing" [ref=f58e840] [cursor=pointer]:
+                      - /url: /api/pricing
+              - generic [ref=f58e841]:
+                - heading "Explore our apps" [level=3] [ref=f58e842]
+                - generic [ref=f58e843]:
+                  - link "iPhone app" [ref=f58e844] [cursor=pointer]:
+                    - /url: https://apps.apple.com/app/apple-store/id1455009060?pt=120355336&ct=prbr&mt=8
+                  - link "iPad app" [ref=f58e848] [cursor=pointer]:
+                    - /url: https://apps.apple.com/app/apple-store/id1455009060?pt=120355336&ct=prbr&mt=8
+                  - link "Android app" [ref=f58e852] [cursor=pointer]:
+                    - /url: https://play.google.com/store/apps/details?id=com.photoroom.app
+                  - link "Web app" [ref=f58e855] [cursor=pointer]:
+                    - /url: https://app.photoroom.com/create
+            - generic [ref=f58e858]:
+              - generic [ref=f58e859]:
+                - button "English" [ref=f58e860]
+                - generic [ref=f58e865]:
+                  - link [ref=f58e866] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/photoroomcommunity
+                    - img "Facebook" [ref=f58e867]
+                  - link [ref=f58e868] [cursor=pointer]:
+                    - /url: https://www.instagram.com/photoroom/
+                    - img "Instagram" [ref=f58e869]
+                  - link [ref=f58e870] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@photoroom?lang=en
+                    - img "TikTok" [ref=f58e871]
+                  - link [ref=f58e872] [cursor=pointer]:
+                    - /url: https://x.com/photoroom_ML
+                    - img "X" [ref=f58e873]
+                  - link [ref=f58e874] [cursor=pointer]:
+                    - /url: https://www.youtube.com/c/PhotoRoom
+                    - img "YouTube" [ref=f58e875]
+              - generic [ref=f58e876]:
+                - generic [ref=f58e877]:
+                  - link "Terms & conditions" [ref=f58e878] [cursor=pointer]:
+                    - /url: /legal/terms-and-conditions
+                  - link "Privacy policy" [ref=f58e879] [cursor=pointer]:
+                    - /url: /legal/privacy
+                  - link "Cookie policy" [ref=f58e880] [cursor=pointer]:
+                    - /url: /legal/cookie-policy
+                  - link "Legal" [ref=f58e881] [cursor=pointer]:
+                    - /url: /legal
+                - generic [ref=f58e882]: Copyright © 2026 Photoroom, Inc.
+  - iframe
+  - iframe
+  - alert [ref=f58e883]

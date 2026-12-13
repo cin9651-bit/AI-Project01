@@ -1,0 +1,16 @@
+ollama
+notion-client
+msal
+requests
+beautifulsoup4
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+chromadb
+sentence-transformers
+pypdf
+python-docx
+python-pptx
+extract-msg
+anthropic  # unused for now — kept in case of a future switch back to the paid API

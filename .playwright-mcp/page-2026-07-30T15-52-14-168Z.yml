@@ -1,0 +1,18 @@
+- generic [ref=e2]:
+  - button "🏠 回首頁" [ref=e78] [cursor=pointer]
+  - generic [ref=e79]:
+    - heading "登記參選" [level=1] [ref=e80]
+    - generic [ref=e81]: 00:31
+  - generic [ref=e82]:
+    - paragraph [ref=e83]: 時間內任何人都可以宣布參選，之後也還能中途退選。沒有參選的人自動是選民。
+    - button "退出參選" [ref=e84] [cursor=pointer]
+  - generic [ref=e85]:
+    - heading "目前參選人（3）" [level=2] [ref=e86]
+    - generic [ref=e87]: 測試員
+    - generic [ref=e90]:
+      - text: 電腦A
+      - generic [ref=e91]: 電腦
+    - generic [ref=e93]:
+      - text: 電腦B
+      - generic [ref=e94]: 電腦
+  - button "提前結束登記" [ref=e95] [cursor=pointer]

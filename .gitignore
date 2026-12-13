@@ -1,0 +1,39 @@
+# Python environments
+.venv/
+.venv_*/
+venv/
+venv_*/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node.js
+node_modules/
+
+# IDE and system
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Nested Git repositories
+**/.git/
+
+# Large files over GitHub's 100MB limit
+MoneyPrinterTurbo/storage/local_clips_raw/berlin_doc.webm
+13_安裝檔/Claude.dmg
+15_其他/libllvmlite (2).dylib
+15_其他/libtorch_cpu.dylib
+15_其他/libllvmlite.dylib
+
+# Python virtual environments
+.venv*/
+venv*/
+**/.venv*/
+**/venv*/
+**/node_modules/

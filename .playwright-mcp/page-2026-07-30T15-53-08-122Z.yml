@@ -1,0 +1,20 @@
+- generic [ref=e2]:
+  - button "🏠 回首頁" [ref=e178] [cursor=pointer]
+  - heading "投票" [level=1] [ref=e179]
+  - generic [ref=e180]:
+    - heading "投給誰？" [level=2] [ref=e181]
+    - button "測試員" [ref=e182] [cursor=pointer]
+    - button "電腦A 🤖" [ref=e183] [cursor=pointer]
+    - button "電腦B 🤖" [ref=e184] [cursor=pointer]
+  - generic [ref=e185]:
+    - heading "投票進度" [level=2] [ref=e186]
+    - generic [ref=e187]:
+      - generic [ref=e188]: 測試員
+      - generic [ref=e189]: 尚未投票
+    - generic [ref=e190]:
+      - generic [ref=e191]: 電腦A
+      - generic [ref=e192]: 尚未投票
+    - generic [ref=e193]:
+      - generic [ref=e194]: 電腦B
+      - generic [ref=e195]: 尚未投票
+  - button "提前結束投票" [ref=e196] [cursor=pointer]

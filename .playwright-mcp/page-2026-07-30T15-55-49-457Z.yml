@@ -1,0 +1,13 @@
+- generic [ref=f1e2]:
+  - button "🏠 回首頁" [ref=f1e179] [cursor=pointer]
+  - heading "投票" [level=1] [ref=f1e180]
+  - paragraph [ref=f1e182]: 已投票，等待其他人投票...
+  - generic [ref=f1e183]:
+    - heading "投票進度" [level=2] [ref=f1e184]
+    - generic [ref=f1e185]:
+      - generic [ref=f1e186]: Alice
+      - generic [ref=f1e187]: 已投票
+    - generic [ref=f1e188]:
+      - generic [ref=f1e189]: Bob
+      - generic [ref=f1e190]: 尚未投票
+  - button "提前結束投票" [ref=f1e191] [cursor=pointer]

@@ -1,0 +1,111 @@
+- generic [ref=e2]:
+  - generic [ref=e201]:
+    - button "🏠 回首頁" [ref=e202] [cursor=pointer]
+    - button "🚪 離開房間" [ref=e203] [cursor=pointer]
+    - button "📖 遊戲規則" [ref=e204] [cursor=pointer]
+    - button "💬 私訊" [ref=e205] [cursor=pointer]
+    - button "🛠️ 房間管理" [ref=e206] [cursor=pointer]
+    - button "❓ Q&A" [ref=e207] [cursor=pointer]
+  - heading "房間 DTPWW（病毒遊戲）" [level=1] [ref=e208]
+  - generic [ref=e209]:
+    - generic [ref=e210]: http://localhost:8787/?room=DTPWW
+    - button "複製邀請連結" [ref=e211] [cursor=pointer]
+  - generic [ref=e212]:
+    - heading "玩家（8）" [level=2] [ref=e213]
+    - generic [ref=e215]:
+      - text: 視覺測試
+      - generic [ref=e216]: 房主
+    - generic [ref=e218]:
+      - text: 電腦A
+      - generic [ref=e219]: 電腦
+    - generic [ref=e221]:
+      - text: 電腦B
+      - generic [ref=e222]: 電腦
+    - generic [ref=e224]:
+      - text: 電腦C
+      - generic [ref=e225]: 電腦
+    - generic [ref=e227]:
+      - text: 電腦D
+      - generic [ref=e228]: 電腦
+    - generic [ref=e230]:
+      - text: 電腦E
+      - generic [ref=e231]: 電腦
+    - generic [ref=e233]:
+      - text: 電腦F
+      - generic [ref=e234]: 電腦
+    - generic [ref=e236]:
+      - text: 電腦G
+      - generic [ref=e237]: 電腦
+  - generic [ref=e238]:
+    - heading "💎 寶石排行" [level=2] [ref=e239]
+    - paragraph [ref=e240]: 跨遊戲的總計分，只有房主能幫每個人按 ＋／－ 調整（例如每輪主賽結束後，照排行榜幫大家加寶石）。
+    - generic [ref=e241]:
+      - generic [ref=e242]: "#1 視覺測試 (你)"
+      - generic [ref=e243]:
+        - generic [ref=e244]: "0"
+        - button "－" [disabled] [ref=e245]
+        - button "＋" [ref=e246] [cursor=pointer]
+    - generic [ref=e247]:
+      - generic [ref=e248]: "#2 電腦A"
+      - generic [ref=e249]:
+        - generic [ref=e250]: "0"
+        - button "－" [disabled] [ref=e251]
+        - button "＋" [ref=e252] [cursor=pointer]
+    - generic [ref=e253]:
+      - generic [ref=e254]: "#3 電腦B"
+      - generic [ref=e255]:
+        - generic [ref=e256]: "0"
+        - button "－" [disabled] [ref=e257]
+        - button "＋" [ref=e258] [cursor=pointer]
+    - generic [ref=e259]:
+      - generic [ref=e260]: "#4 電腦C"
+      - generic [ref=e261]:
+        - generic [ref=e262]: "0"
+        - button "－" [disabled] [ref=e263]
+        - button "＋" [ref=e264] [cursor=pointer]
+    - generic [ref=e265]:
+      - generic [ref=e266]: "#5 電腦D"
+      - generic [ref=e267]:
+        - generic [ref=e268]: "0"
+        - button "－" [disabled] [ref=e269]
+        - button "＋" [ref=e270] [cursor=pointer]
+    - generic [ref=e271]:
+      - generic [ref=e272]: "#6 電腦E"
+      - generic [ref=e273]:
+        - generic [ref=e274]: "0"
+        - button "－" [disabled] [ref=e275]
+        - button "＋" [ref=e276] [cursor=pointer]
+    - generic [ref=e277]:
+      - generic [ref=e278]: "#7 電腦F"
+      - generic [ref=e279]:
+        - generic [ref=e280]: "0"
+        - button "－" [disabled] [ref=e281]
+        - button "＋" [ref=e282] [cursor=pointer]
+    - generic [ref=e283]:
+      - generic [ref=e284]: "#8 電腦G"
+      - generic [ref=e285]:
+        - generic [ref=e286]: "0"
+        - button "－" [disabled] [ref=e287]
+        - button "＋" [ref=e288] [cursor=pointer]
+  - generic [ref=e289]:
+    - heading "開始遊戲" [level=2] [ref=e290]
+    - paragraph [ref=e291]: 共 5 輪，開場隨機分配秘密身分與座位號碼，只有自己知道自己的身分（恐怖分子/研究員還會看到隊友是誰）。
+    - generic [ref=e292]:
+      - text: 每輪時間（分鐘）
+      - combobox "每輪時間（分鐘）" [ref=e293]:
+        - option "1"
+        - option "2"
+        - option "3" [selected]
+        - option "5"
+    - generic [ref=e294]:
+      - text: 恐怖分子人數
+      - spinbutton "恐怖分子人數" [ref=e295]: "1"
+    - generic [ref=e296]:
+      - text: 研究員人數
+      - spinbutton "研究員人數" [ref=e297]: "1"
+    - generic [ref=e298]:
+      - checkbox "要不要調查員（每輪1發子彈追殺恐怖分子，成功可額外拿寶石）" [checked] [ref=e299]
+      - text: 要不要調查員（每輪1發子彈追殺恐怖分子，成功可額外拿寶石）
+    - paragraph [ref=e300]: 目前 8 人，建議 恐怖分子1／研究員1／調查員1，其餘 5 人是一般公民（其中1人暗中帶抗體，連本人都不知道）。可以自己調整，總和最多到「總人數－1」，至少要留1位一般公民。
+    - button "開始遊戲" [ref=e301] [cursor=pointer]
+  - generic "點一下複製邀請連結" [ref=e302] [cursor=pointer]: 🔗 房號 DTPWW

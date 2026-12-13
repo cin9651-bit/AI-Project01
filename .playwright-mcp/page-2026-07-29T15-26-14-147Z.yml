@@ -1,0 +1,21 @@
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - heading "🤖 單機測試進行中" [level=3] [ref=e34]
+    - paragraph [ref=e35]: 你正在跟電腦對戰，畫面都還在。
+    - button "▶ 回到目前頁面" [ref=e36] [cursor=pointer]
+  - heading "1,2,3遊戲" [level=1] [ref=e37]
+  - paragraph [ref=e38]: 《The Genius：遊戲的法則》第一集 Main Match 改編連線版，找朋友一起玩
+  - generic [ref=e39]:
+    - generic [ref=e40]:
+      - text: 暱稱
+      - textbox "暱稱" [ref=e41]:
+        - /placeholder: 輸入你的名字
+        - text: 你
+    - button "建立新房間" [ref=e42] [cursor=pointer]
+    - generic [ref=e43]:
+      - textbox "輸入房號" [ref=e44]
+      - button "加入" [ref=e45] [cursor=pointer]
+  - generic [ref=e46]:
+    - heading "🤖 單機測試" [level=2] [ref=e47]
+    - paragraph [ref=e48]: 沒有其他玩家時，先自己跟電腦對戰，測試畫面怎麼操作。電腦會隨機出 1、2、3。
+    - button "開始單機測試" [ref=e49] [cursor=pointer]

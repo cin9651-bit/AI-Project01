@@ -1,0 +1,29 @@
+- generic [ref=f1e2]:
+  - button "🏠 回首頁" [ref=f1e27] [cursor=pointer]
+  - heading "房間 P6CGB（大選遊戲）" [level=1] [ref=f1e28]
+  - generic [ref=f1e29]:
+    - generic [ref=f1e30]: http://localhost:8791/?room=P6CGB
+    - button "複製邀請連結" [ref=f1e31] [cursor=pointer]
+  - generic [ref=f1e32]:
+    - heading "玩家（1）" [level=2] [ref=f1e33]
+    - generic [ref=f1e35]:
+      - text: Alice
+      - generic [ref=f1e36]: 房主
+  - generic [ref=f1e37]:
+    - heading "開始遊戲" [level=2] [ref=f1e38]
+    - generic [ref=f1e39]:
+      - text: 登記參選時間（分鐘）
+      - combobox "登記參選時間（分鐘）" [ref=f1e40]:
+        - option "1" [selected]
+        - option "2"
+        - option "3"
+        - option "5"
+    - generic [ref=f1e41]:
+      - text: 拉票時間（分鐘）
+      - combobox "拉票時間（分鐘）" [ref=f1e42]:
+        - option "3"
+        - option "5" [selected]
+        - option "10"
+        - option "15"
+    - button "開始遊戲" [disabled] [ref=f1e43]
+    - paragraph [ref=f1e44]: 至少需要2位玩家

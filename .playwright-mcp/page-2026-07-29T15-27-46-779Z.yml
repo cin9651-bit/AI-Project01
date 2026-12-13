@@ -1,0 +1,21 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e33]:
+    - heading "🔗 房間 Z8826 進行中" [level=3] [ref=f1e34]
+    - paragraph [ref=f1e35]: 連線還在背景保持著，不會因為回首頁而斷線。
+    - button "▶ 回到目前頁面" [ref=f1e36] [cursor=pointer]
+  - heading "1,2,3遊戲" [level=1] [ref=f1e37]
+  - paragraph [ref=f1e38]: 《The Genius：遊戲的法則》第一集 Main Match 改編連線版，找朋友一起玩
+  - generic [ref=f1e39]:
+    - generic [ref=f1e40]:
+      - text: 暱稱
+      - textbox "暱稱" [ref=f1e41]:
+        - /placeholder: 輸入你的名字
+        - text: Alice
+    - button "建立新房間" [ref=f1e42] [cursor=pointer]
+    - generic [ref=f1e43]:
+      - textbox "輸入房號" [ref=f1e44]
+      - button "加入" [ref=f1e45] [cursor=pointer]
+  - generic [ref=f1e46]:
+    - heading "🤖 單機測試" [level=2] [ref=f1e47]
+    - paragraph [ref=f1e48]: 沒有其他玩家時，先自己跟電腦對戰，測試畫面怎麼操作。電腦會隨機出 1、2、3。
+    - button "開始單機測試" [ref=f1e49] [cursor=pointer]

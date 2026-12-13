@@ -1,0 +1,30 @@
+name = "tv-game-arena"
+main = "src/worker.js"
+compatibility_date = "2026-07-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+# 影片檔案需要Worker自己處理Range請求（Cloudflare的靜態資源預設不支援206 partial content，
+# 且預設會直接在邊緣伺服器serve靜態檔案、完全跳過Worker的fetch()）。本來只想讓/videos/*繞過直接serve，
+# 但正式環境上array pattern語法沒有生效（本地wrangler dev可以，正式環境不行），改用布林值套用到全部路徑
+# ——worker.js本身對非/videos/路徑一律直接pass-through給env.ASSETS.fetch()，行為不變，安全。
+run_worker_first = true
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "GameRoom"
+
+[[durable_objects.bindings]]
+name = "LIBRARY"
+class_name = "PuzzleLibrary"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["GameRoom"]
+
+# 海龜湯題庫：跟ROOMS完全獨立的第二個Durable Object class，固定用name("global")取得同一個實例，
+# 全部裝置共用同一份題庫，不受任何房間生命週期影響。migrations是累加式的，不能改v1，只能新增v2。
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["PuzzleLibrary"]

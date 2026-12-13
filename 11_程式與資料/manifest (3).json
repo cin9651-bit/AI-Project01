@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube 重點摘要與跳轉",
+  "version": "2.0.0",
+  "description": "點擊擴充功能圖示，一鍵整理 YouTube 影片重點：可看進度、可取消，完成後點章節直接跳到影片對應時間點。摘要引擎跑在本機(Whisper+Ollama)，不上傳雲端，需搭配同資料夾的本機摘要伺服器(啟動摘要伺服器.app)一起使用。",
+  "host_permissions": ["http://127.0.0.1:8765/*"],
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YouTube 重點摘要與跳轉"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

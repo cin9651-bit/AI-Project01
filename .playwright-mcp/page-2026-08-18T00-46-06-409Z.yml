@@ -1,0 +1,159 @@
+- generic [ref=e2]:
+  - generic [ref=e21]:
+    - button "🏠 回首頁" [ref=e22] [cursor=pointer]
+    - button "❓ Q&A" [ref=e23] [cursor=pointer]
+  - generic [ref=e24]:
+    - generic [ref=e25]: Enter the Arena
+    - heading "選擇要玩的遊戲" [level=1] [ref=e26]
+    - paragraph [ref=e31]: 選好之後，下一步再決定要拉幾個機器人直接開玩，還是建立真的房間邀朋友加入。
+  - generic [ref=e33]:
+    - text: 暱稱
+    - textbox "暱稱" [ref=e34]:
+      - /placeholder: 輸入你的名字
+      - text: 視覺測試
+  - generic [ref=e35]:
+    - generic [ref=e36]: 雙人（僅限兩人）
+    - heading "⚔️ 雙人死鬥" [level=2] [ref=e37]
+    - paragraph [ref=e38]: 固定2人1對1對決，其他人只能旁觀，剛好兩個人的場合適用。
+    - generic [ref=e39]:
+      - generic [ref=e40]:
+        - heading "🃏 印第安撲克" [level=3] [ref=e41]
+        - paragraph [ref=e42]: 死亡競賽：2位候補淘汰者各發1張牌貼額頭(只看得到對方的)，跟注/加注/棄牌，比大小贏走底池
+        - button "選這個" [ref=e43] [cursor=pointer]
+      - generic [ref=e44]:
+        - heading "⚔️ 數字攻防" [level=3] [ref=e45]
+        - paragraph [ref=e46]: 死亡競賽：2位候補淘汰者輪流攻防，攻擊方公開下注、雙方暗出0~10數字牌比大小，只有攻擊方金幣會變動
+        - button "選這個" [ref=e47] [cursor=pointer]
+      - generic [ref=e48]:
+        - heading "👑 皇帝奴隷牌" [level=3] [ref=e49]
+        - paragraph [ref=e50]: 死亡競賽：改編自《賭博破戒録カイジ》Eカード，房主指定皇帝方/奴隷方，雙方暗出皇帝/市民/奴隷牌三角克制，只要不是市民對市民立刻分出勝負
+        - button "選這個" [ref=e51] [cursor=pointer]
+  - generic [ref=e52]:
+    - generic [ref=e53]: 兩人以上
+    - heading "🎭 主賽與死亡競賽" [level=2] [ref=e54]
+    - paragraph [ref=e55]: 改編自《The Genius：遊戲的法則》系列，人數彈性、越多人越熱鬧。
+    - generic [ref=e56]:
+      - generic [ref=e57]:
+        - heading "🃏 1,2,3遊戲" [level=3] [ref=e58]
+        - paragraph [ref=e59]: 找對手比大小，時限內出完手牌拚勝場
+        - button "選這個" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - heading "🗳️ 大選遊戲" [level=3] [ref=e62]
+        - paragraph [ref=e63]: 登記參選、發籌碼拉票，當選者的籌碼才能換寶石
+        - button "選這個" [ref=e64] [cursor=pointer]
+      - generic [ref=e65]:
+        - heading "🍞 豐饒與饑荒" [level=3] [ref=e66]
+        - paragraph [ref=e67]: 秘密選豐饒或饑荒之地，人數超過該地上限就全員槓龜
+        - button "選這個" [ref=e68] [cursor=pointer]
+      - generic [ref=e69]:
+        - heading "🧟 殭屍遊戲" [level=3] [ref=e70]
+        - paragraph [ref=e71]: 秘密身分，接觸別人可能感染、可能得分，猜不透誰是殭屍
+        - button "選這個" [ref=e72] [cursor=pointer]
+      - generic [ref=e73]:
+        - heading "🥊 連勝遊戲" [level=3] [ref=e74]
+        - paragraph [ref=e75]: 死亡競賽：候補淘汰者輪流跟每個人猜拳，連勝數較低的人淘汰
+        - button "選這個" [ref=e76] [cursor=pointer]
+      - generic [ref=e77]:
+        - heading "🗡️ 劍與盾" [level=3] [ref=e78]
+        - paragraph [ref=e79]: 分兩隊，秘密隊長、秘密武器，攻防都能說謊，質疑猜對讓對方死、猜錯自己死
+        - button "選這個" [ref=e80] [cursor=pointer]
+      - generic [ref=e81]:
+        - heading "🐎 詐欺賽馬" [level=3] [ref=e82]
+        - paragraph [ref=e83]: 8匹馬跑12輪，靠秘密線索推理下注，賽後依賠率換籌碼，沒下注的籌碼會被沒收
+        - button "選這個" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - heading "🔒 監禁詐欺賽馬" [level=3] [ref=e86]
+        - paragraph [ref=e87]: 詐欺賽馬變體：2人1隊共用1張線索，可花寶石買市場線索(全場共用遞增價)，籌碼仍各自獨立算
+        - button "選這個" [ref=e88] [cursor=pointer]
+      - generic [ref=e89]:
+        - heading "🕵️ 抓住小偷" [level=3] [ref=e90]
+        - paragraph [ref=e91]: 大村小村藏1位秘密小偷，每輪互相放逐、換村，小偷所在村是輸家村
+        - button "選這個" [ref=e92] [cursor=pointer]
+      - generic [ref=e93]:
+        - heading "🧮 公開，跳過" [level=3] [ref=e94]
+        - paragraph [ref=e95]: 花點數買牌組，翻牌時決定開牌或跳過，組出答案最大的算式
+        - button "選這個" [ref=e96] [cursor=pointer]
+      - generic [ref=e97]:
+        - heading "🫘 豆子的兩難" [level=3] [ref=e98]
+        - paragraph [ref=e99]: 分兩隊，每輪秘密投豆子搶回合，投越多幫隊伍越多、自己剩的越少
+        - button "選這個" [ref=e100] [cursor=pointer]
+      - generic [ref=e101]:
+        - heading "🔨 算式拍賣" [level=3] [ref=e102]
+        - paragraph [ref=e103]: 用數字骰子搶標數字牌／符號牌，限時10秒，第一個湊出答案等於10的人獲勝
+        - button "選這個" [ref=e104] [cursor=pointer]
+      - generic [ref=e105]:
+        - heading "🦁 食物鏈（第二季）" [level=3] [ref=e106]
+        - paragraph [ref=e107]: 13種動物秘密身分，4輪之間自由移動棲息地、同地區互相捕食，各自角色的勝利條件都不一樣
+        - button "選這個" [ref=e108] [cursor=pointer]
+      - generic [ref=e109]:
+        - heading "🎲 策略擲柶" [level=3] [ref=e110]
+        - paragraph [ref=e111]: 2位候補淘汰者各自選夥伴湊成2隊，正反面同時盲選決定柶的結果，走尤茨棋盤抄捷徑、互吃棋子
+        - button "選這個" [ref=e112] [cursor=pointer]
+      - generic [ref=e113]:
+        - heading "🖼️ 圖像遊戲" [level=3] [ref=e114]
+        - paragraph [ref=e115]: 玩法類似《說書人》——目前只有房間架構+規則影片，實際玩法還在開發中
+        - button "選這個" [ref=e116] [cursor=pointer]
+      - generic [ref=e117]:
+        - heading "🦠 病毒遊戲" [level=3] [ref=e118]
+        - paragraph [ref=e119]: 改編自《魔鬼的計謀》：秘密身分恐怖分子/研究員/調查員/一般公民，病毒依座位號碼擴散，研發解藥或殺光恐怖分子才能獲勝
+        - button "選這個" [ref=e120] [cursor=pointer]
+  - generic [ref=e121]:
+    - generic [ref=e122]: 喝酒遊戲
+    - heading "🍺 骰子篇／撲克牌篇" [level=2] [ref=e123]
+    - paragraph [ref=e124]: 跟主賽／死亡競賽系列分開的獨立分類，單純想喝酒同樂的場合適用。
+    - generic [ref=e125]: 🎲 骰子篇
+    - generic [ref=e126]:
+      - generic [ref=e127]:
+        - heading "🎲 三合一之一：吹牛" [level=3] [ref=e128]
+        - paragraph [ref=e129]: 輪流喊全場共有幾顆骰子是幾點，加碼或抓，猜輸記一杯酒(可選是否額外扣骰子)
+        - button "選這個" [ref=e130] [cursor=pointer]
+      - generic [ref=e131]:
+        - heading "🀄 三合一之二：紅黑單雙大小" [level=3] [ref=e132]
+        - paragraph [ref=e133]: 輪流喊「紅／黑／單／雙／大／小的拿掉」，全場一起拿掉符合的骰子，自己骰子先被拿光的人記一杯酒(開局第一喊就拿光罰兩杯)
+        - button "選這個" [ref=e134] [cursor=pointer]
+      - generic [ref=e135]:
+        - heading "🎯 三合一之三：比大小" [level=3] [ref=e136]
+        - paragraph [ref=e137]: 5顆骰子攤開互看，各自選要重骰哪些，重骰後比傳統骰子撲克牌型，最小的人記一杯酒
+        - button "選這個" [ref=e138] [cursor=pointer]
+      - generic [ref=e139]:
+        - heading "🍺 Cee-lo骰子" [level=3] [ref=e140]
+        - paragraph [ref=e141]: 大家先下一樣的注，輪流丟3顆骰子直到成局(三條/4-5-6/點數/1-2-3)，分數最高的人贏走全部注碼，平手重新對決
+        - button "選這個" [ref=e142] [cursor=pointer]
+      - generic [ref=e143]:
+        - heading "👻 倒楣三" [level=3] [ref=e144]
+        - paragraph [ref=e145]: 輪流擲1顆骰子找出誰先擲到3點當「倒楣三」，之後輪流擲2顆骰子：和7上家喝、和8下家喝、和9自己喝、對子指定他人喝、雙3倒楣三喝2杯再加碼指定一人
+        - button "選這個" [ref=e146] [cursor=pointer]
+      - generic [ref=e147]:
+        - heading "🥣 殘暴碗公" [level=3] [ref=e148]
+        - paragraph [ref=e149]: 喊一個1~6的號碼、自己擲骰子(從1顆逐輪加到7顆)，骰出幾顆等於喊的號碼，自己就喝幾杯，純考驗運氣的自虐遊戲
+        - button "選這個" [ref=e150] [cursor=pointer]
+      - generic [ref=e151]:
+        - heading "🎡 殘暴輪盤" [level=3] [ref=e152]
+        - paragraph [ref=e153]: 1顆骰子+6個編號杯子，輪流擲骰、擲到幾點那個杯子累加次數+1，哪個杯子先累加到房主自訂的門檻(預設2次)，剛好擲出那次的人就要喝掉那杯
+        - button "選這個" [ref=e154] [cursor=pointer]
+      - generic [ref=e155]:
+        - heading "🎲 殘暴789" [level=3] [ref=e156]
+        - paragraph [ref=e157]: 2顆骰子+公杯，輪流擲骰：和7加酒到公杯、和8自己喝半杯、和9自己喝整杯、雙1指定他人喝完公杯、對子反轉發骰順序
+        - button "選這個" [ref=e158] [cursor=pointer]
+      - generic [ref=e159]:
+        - heading "🎯 殘暴350" [level=3] [ref=e160]
+        - paragraph [ref=e161]: 一次擲5顆骰子，1顆算100分、5顆算50分，總分要滿350分才過關，沒1沒5直接喝、全1/5或500分以上加酒喝更多
+        - button "選這個" [ref=e162] [cursor=pointer]
+    - generic [ref=e163]: 🃏 撲克牌篇
+    - generic [ref=e164]:
+      - generic [ref=e165]:
+        - heading "🃏 合作德州撲克" [level=3] [ref=e166]
+        - paragraph [ref=e167]: 全員合作！標準德州撲克發牌，公牌逐步揭曉，5輪之間反覆猜大家牌力的順位，最後一輪排對了才通關，排錯全員罰一杯
+        - button "選這個" [ref=e168] [cursor=pointer]
+      - generic [ref=e169]:
+        - heading "🎴 過七關" [level=3] [ref=e170]
+        - paragraph [ref=e171]: 各自翻牌猜下一張比較大還比較小，平手也算輸，連續猜中7次過關成功，猜錯罰一杯、放棄額外罰20杯shot
+        - button "選這個" [ref=e172] [cursor=pointer]
+  - generic [ref=e173]:
+    - generic [ref=e174]: 派對解謎
+    - heading "🐢 海龜湯" [level=2] [ref=e175]
+    - paragraph [ref=e176]: 不計分、不進死亡競賽的獨立分類，想換個步調團體推理時適用。
+    - generic [ref=e178]:
+      - heading "🐢 海龜湯" [level=3] [ref=e179]
+      - paragraph [ref=e180]: 關主設好題目跟湯底，其他人自由提問，關主只用Y／N／D回答，全員共用一份可篩選的問答清單
+      - button "選這個" [ref=e181] [cursor=pointer]

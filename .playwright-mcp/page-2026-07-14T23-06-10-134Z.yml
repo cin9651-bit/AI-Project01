@@ -1,0 +1,344 @@
+- generic [ref=f75e1]:
+  - generic [ref=f75e3]:
+    - generic [ref=f75e5]:
+      - link [ref=f75e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f75e11]:
+        - link "首頁" [ref=f75e17] [cursor=pointer]:
+          - /url: /
+        - link "我的商品" [ref=f75e27] [cursor=pointer]:
+          - /url: /portal/product
+        - link "商品詳情" [ref=f75e37] [cursor=pointer]:
+          - /url: /portal/product/41379251800
+      - button [ref=f75e45] [cursor=pointer]
+      - generic [ref=f75e50]: leo91408
+    - generic [ref=f75e67]:
+      - generic [ref=f75e68]:
+        - generic [ref=f75e76]:
+          - generic [ref=f75e77] [cursor=pointer]: 基本資訊
+          - generic [ref=f75e78] [cursor=pointer]: 屬性
+          - generic [ref=f75e79] [cursor=pointer]: 商品描述
+          - generic [ref=f75e80] [cursor=pointer]: 銷售資訊
+          - generic [ref=f75e81] [cursor=pointer]: 運費
+          - generic [ref=f75e82] [cursor=pointer]: 其他
+        - generic [ref=f75e85]:
+          - generic [ref=f75e86]: 基本資訊
+          - generic [ref=f75e91]:
+            - generic [ref=f75e92]:
+              - generic [ref=f75e93]:
+                - generic [ref=f75e94]:
+                  - generic [ref=f75e95]: "*"
+                  - generic [ref=f75e96]: 商品圖片
+                - generic [ref=f75e97]:
+                  - generic [ref=f75e98]:
+                    - generic [ref=f75e102]:
+                      - generic [ref=f75e103] [cursor=pointer]: 1:1比例圖片
+                      - generic [ref=f75e106] [cursor=pointer]: 3:4比例圖片
+                    - button "查看範例" [ref=f75e109] [cursor=pointer]
+                  - generic [ref=f75e111]: 新增圖片 (3/9)
+              - generic [ref=f75e118]:
+                - generic [ref=f75e119]:
+                  - generic [ref=f75e120]: "*"
+                  - generic [ref=f75e121]: 行銷活動圖片
+                - list [ref=f75e133]:
+                  - listitem [ref=f75e134]: 新增 1:1 商品圖片
+                  - listitem [ref=f75e135]: 行銷活動圖片將會被使用於行銷活動頁面，包含搜尋結果頁、每日新發現頁
+            - generic [ref=f75e136]:
+              - generic [ref=f75e137]: 商品影片
+              - generic [ref=f75e140]:
+                - generic [ref=f75e141]: 新增影片
+                - list [ref=f75e156]:
+                  - listitem [ref=f75e157]: 檔案大小：不得超過 30MB, 解析度不得低於 1x1 px
+                  - listitem [ref=f75e158]: "影片長度 : 10秒-60秒"
+                  - listitem [ref=f75e159]: 格式：MP4（不支援 vp9 影像編碼格式）
+                  - listitem [ref=f75e160]: 請注意：商品影片狀態為處理中時仍可上架商品，商品影片將在處理完成後顯示於商品頁
+            - generic [ref=f75e161]:
+              - generic [ref=f75e162]:
+                - generic [ref=f75e163]: "*"
+                - generic [ref=f75e164]: 商品名稱
+              - generic [ref=f75e171]:
+                - textbox "品牌名稱 + 商品類型 + 重要功能 (材質 / 顏色 / 尺寸 / 規格)" [ref=f75e172]:
+                  - /placeholder: "品牌名稱 + 商品類型 + 重要功能\n(材質 / 顏色 / 尺寸 / 規格)"
+                  - text: Dyson戴森 HP01涼暖空氣清淨機 二手良品 含遙控器 十段風速可調
+                - generic [ref=f75e173]: 36/60
+            - generic [ref=f75e175]:
+              - generic [ref=f75e176]:
+                - generic [ref=f75e177]: "*"
+                - generic [ref=f75e178]: 類別
+              - generic [ref=f75e179]: 家用電器 > 生活家電 > 空氣清淨 > 空氣清淨機
+            - generic [ref=f75e184]:
+              - generic [ref=f75e185]: 國際條碼 (GTIN)
+              - generic [ref=f75e193]:
+                - textbox "Input" [ref=f75e200]
+                - generic [ref=f75e201]: 商品無有效的國際條碼 (GTIN)
+        - generic [ref=f75e207]:
+          - generic [ref=f75e208]:
+            - generic [ref=f75e209]: 屬性
+            - generic [ref=f75e365]: 完成度： 2 / 21填寫更多的屬性資料來加強您商品的曝光機會
+          - generic [ref=f75e373]:
+            - generic [ref=f75e374]:
+              - generic [ref=f75e375]:
+                - generic [ref=f75e377]:
+                  - generic [ref=f75e380]:
+                    - generic [ref=f75e381]: "*"
+                    - text: 品牌
+                  - generic [ref=f75e382]: dyson 戴森
+                - generic [ref=f75e396]:
+                  - generic [ref=f75e397]: NCC
+                  - textbox "請輸入" [ref=f75e408]
+                - generic [ref=f75e410]:
+                  - generic [ref=f75e411]: 尺寸（長 x 寬 x 高）
+                  - textbox "請輸入" [ref=f75e422]
+                - generic [ref=f75e424]:
+                  - generic [ref=f75e425]: 電源能量消耗
+                  - generic [ref=f75e434]:
+                    - textbox "請輸入" [ref=f75e438]
+                    - generic [ref=f75e439]: W
+                - generic [ref=f75e448]:
+                  - generic [ref=f75e449]: 保固期限
+                  - generic [ref=f75e453]: 請選擇
+              - generic [ref=f75e466]:
+                - generic [ref=f75e468]:
+                  - generic [ref=f75e471]:
+                    - generic [ref=f75e472]: "*"
+                    - generic [ref=f75e473]: 能效分級(請於商品圖片附上能效標示圖)
+                  - generic [ref=f75e474]: 無能源效率分級標示
+                - generic [ref=f75e488]:
+                  - generic [ref=f75e489]: 重量
+                  - generic [ref=f75e493]: 請選擇
+                - generic [ref=f75e507]:
+                  - generic [ref=f75e508]: 產地
+                  - generic [ref=f75e512]: 請選擇
+                - generic [ref=f75e526]:
+                  - generic [ref=f75e527]: 額定電壓
+                  - generic [ref=f75e536]:
+                    - textbox "請輸入" [ref=f75e540]
+                    - generic [ref=f75e541]: V
+                - generic [ref=f75e550]:
+                  - generic [ref=f75e551]: 保固種類
+                  - generic [ref=f75e555]: 請選擇
+            - button "展開全部" [ref=f75e572] [cursor=pointer]
+        - generic [ref=f75e216]:
+          - generic [ref=f75e217]: 商品描述
+          - generic [ref=f75e223]:
+            - generic [ref=f75e224]:
+              - generic [ref=f75e225]: "*"
+              - generic [ref=f75e226]: 商品描述
+            - generic [ref=f75e583]:
+              - generic [ref=f75e584]:
+                - generic [ref=f75e585]: 新增圖片 (0/12)
+                - generic [ref=f75e597]: 311/3000
+              - generic [active] [ref=f75e603]:
+                - paragraph [ref=f75e606]: 【Dyson戴森 HP01 涼暖空氣清淨機】二手良品
+                - paragraph [ref=f75e1242]: ✅ 三合一機能：空氣清淨 + 涼風 + 暖風，一年四季都好用
+                - paragraph [ref=f75e1243]: ✅ 十段風速可調，溫度範圍 0°C～37°C，冷暖隨心控制
+                - paragraph [ref=f75e1244]: ✅ 最高送風量達 200L/s，快速讓室內空氣循環
+                - paragraph [ref=f75e1245]: ✅ 附遙控器操作，坐著躺著都能輕鬆調整
+                - paragraph [ref=f75e1246]: ✅ 機身高度約 632mm、重量僅 3.8kg，輕巧好搬動、好收納
+                - paragraph [ref=f75e1247]
+                - paragraph [ref=f75e1248]: 【商品狀況說明】
+                - paragraph [ref=f75e1249]: 本商品為二手商品，功能經測試正常，外觀使用痕跡請以實拍照片為準。電源線長度約1.8米，建議確認擺放位置鄰近插座，或自備延長線使用。
+                - paragraph [ref=f75e1250]
+                - paragraph [ref=f75e1251]: 【購買前提醒】
+                - paragraph [ref=f75e1252]: 本商品為二手商品，依消費者保護法規定不適用網購7天猶豫期，介意者請先詳閱商品照片或私訊賣家詢問，謝謝您的理解與支持！
+        - generic [ref=f75e233]:
+          - generic [ref=f75e234]: 銷售資訊
+          - generic [ref=f75e608]:
+            - generic [ref=f75e609]:
+              - generic [ref=f75e611]:
+                - generic [ref=f75e612]:
+                  - superscript [ref=f75e617]
+                  - generic [ref=f75e618]: 規格
+                - button "開啟商品規格" [ref=f75e622] [cursor=pointer]
+              - generic [ref=f75e627]:
+                - generic [ref=f75e628]:
+                  - generic [ref=f75e629]: "*"
+                  - generic [ref=f75e630]: 價格
+                - generic [ref=f75e637]:
+                  - generic [ref=f75e638]: NT$
+                  - textbox "Input" [ref=f75e641]: "7400"
+              - generic [ref=f75e642]:
+                - generic [ref=f75e643]:
+                  - generic [ref=f75e644]: "*"
+                  - generic [ref=f75e645]: 商品數量
+                - textbox "Input" [ref=f75e659]: "1"
+            - generic [ref=f75e660]:
+              - generic [ref=f75e662]:
+                - generic [ref=f75e663]: "*"
+                - text: 最低購買數量
+              - generic [ref=f75e665]:
+                - textbox "Input" [ref=f75e673]: "1"
+                - generic [ref=f75e674]: 最低購買數量是指買家一次至少購買的商品數量。請注意，若庫存少於最低購買數量，買家將無法下單購買。
+            - generic [ref=f75e676]:
+              - generic [ref=f75e677]: 多件優惠
+              - generic [ref=f75e680]:
+                - button "新增優惠區間" [ref=f75e681] [cursor=pointer]
+                - generic [ref=f75e686]: 若商品設有加價購或促銷組合時 ，多件優惠將被隱藏
+        - generic [ref=f75e242]:
+          - generic [ref=f75e243]: 運費
+          - generic [ref=f75e688]:
+            - generic [ref=f75e689]:
+              - generic [ref=f75e690]:
+                - generic [ref=f75e691]: 重量
+                - generic [ref=f75e698]:
+                  - textbox "Input" [ref=f75e699]: "0"
+                  - generic [ref=f75e700]: kg
+              - generic [ref=f75e702]:
+                - generic [ref=f75e703]: 包裹尺寸大小
+                - generic [ref=f75e705]:
+                  - generic [ref=f75e710]:
+                    - textbox "寬" [ref=f75e711]
+                    - generic [ref=f75e712]: cm
+                  - generic [ref=f75e721]:
+                    - textbox "長" [ref=f75e722]
+                    - generic [ref=f75e723]: cm
+                  - generic [ref=f75e732]:
+                    - textbox "高" [ref=f75e733]
+                    - generic [ref=f75e734]: cm
+            - generic [ref=f75e737]:
+              - generic [ref=f75e738]:
+                - generic [ref=f75e739]: "*"
+                - generic [ref=f75e740]: 禁運品
+              - generic [ref=f75e749]:
+                - generic [ref=f75e750] [cursor=pointer]: 否
+                - generic [ref=f75e752] [cursor=pointer]: 是
+            - generic [ref=f75e755]:
+              - generic [ref=f75e756]: 買家支付運費
+              - generic [ref=f75e763]:
+                - generic [ref=f75e765]:
+                  - generic [ref=f75e768]:
+                    - generic [ref=f75e769]:
+                      - generic [ref=f75e770]: 全家
+                      - generic "蝦皮支援物流" [ref=f75e771]
+                    - generic [ref=f75e773]: NT$60
+                  - generic [ref=f75e786]:
+                    - generic [ref=f75e787]:
+                      - generic [ref=f75e788]: 嘉里快遞
+                      - generic "蝦皮支援物流" [ref=f75e789]
+                    - generic [ref=f75e791]: NT$105
+                  - generic [ref=f75e804]:
+                    - generic [ref=f75e805]:
+                      - generic [ref=f75e806]: 萊爾富
+                      - generic "蝦皮支援物流" [ref=f75e807]
+                    - generic [ref=f75e809]: NT$50
+                  - generic [ref=f75e822]:
+                    - generic [ref=f75e823]:
+                      - generic [ref=f75e824]: 黑貓宅急便
+                      - generic "蝦皮支援物流" [ref=f75e825]
+                    - generic [ref=f75e827]: NT$210
+                  - generic [ref=f75e840]:
+                    - generic [ref=f75e841]:
+                      - generic [ref=f75e842]: 店到家宅配
+                      - generic "蝦皮支援物流" [ref=f75e843]
+                    - generic [ref=f75e845]: NT$65
+                  - generic [ref=f75e858]:
+                    - generic [ref=f75e859]:
+                      - generic [ref=f75e860]: 新竹物流
+                      - generic "蝦皮支援物流" [ref=f75e861]
+                    - generic [ref=f75e863]: NT$65
+                  - generic [ref=f75e876]:
+                    - generic [ref=f75e877]:
+                      - generic [ref=f75e878]: 蝦皮店到店 - 隔日到貨
+                      - generic "蝦皮支援物流" [ref=f75e879]
+                    - generic [ref=f75e881]: NT$60
+                  - generic [ref=f75e894]:
+                    - generic [ref=f75e895]:
+                      - generic [ref=f75e896]: 蝦皮店到店
+                      - generic "蝦皮支援物流" [ref=f75e897]
+                    - generic [ref=f75e899]: NT$45
+                  - generic [ref=f75e912]:
+                    - generic [ref=f75e913]:
+                      - generic [ref=f75e914]: 7-ELEVEN
+                      - generic "蝦皮支援物流" [ref=f75e915]
+                    - generic [ref=f75e917]: NT$60
+                - generic [ref=f75e928]: 商品物流設定僅適用於此商品
+            - generic [ref=f75e929]:
+              - generic [ref=f75e930]: 較長備貨
+              - generic [ref=f75e934]:
+                - generic [ref=f75e936]:
+                  - generic [ref=f75e937]: 否
+                  - generic [ref=f75e942]: 是
+                - generic [ref=f75e947]: 我會在 1 個工作日之內出貨 (不包含週六、週日、行政院公告之國定假日與第三方物流休息日)
+        - generic [ref=f75e251]:
+          - generic [ref=f75e252]: 其他
+          - generic [ref=f75e950]:
+            - generic [ref=f75e951]:
+              - generic [ref=f75e952]: 商品保存狀況
+              - generic [ref=f75e954]: 二手
+            - generic [ref=f75e964]: 預約上架時間
+            - generic [ref=f75e984]:
+              - generic [ref=f75e985]: 主商品貨號
+              - textbox "-" [ref=f75e993]
+        - generic [ref=f75e261]:
+          - generic [ref=f75e1234]:
+            - generic [ref=f75e1238]: 1 個部份需要調整，請修改以上架商品
+            - button "立即編輯" [ref=f75e1239] [cursor=pointer]
+          - generic [ref=f75e265]:
+            - button "取消" [ref=f75e266] [cursor=pointer]
+            - button "下架" [ref=f75e269] [cursor=pointer]
+            - button "更新" [ref=f75e272] [cursor=pointer]
+      - generic [ref=f75e994]:
+        - generic [ref=f75e995]:
+          - generic [ref=f75e996]:
+            - paragraph [ref=f75e997]: 商品內容優化
+            - paragraph [ref=f75e998]: 符合標準
+            - generic [ref=f75e999]: 好極了
+          - generic [ref=f75e1013]:
+            - paragraph [ref=f75e1014]: 查看商品內容優化建議
+            - generic [ref=f75e1015]:
+              - paragraph [ref=f75e1020] [cursor=pointer]: 新增影片
+              - paragraph [ref=f75e1025] [cursor=pointer]: 商品名稱的字數需介於 25~100
+              - paragraph [ref=f75e1030] [cursor=pointer]: 商品描述需填入至少 100 個文字或是 1 張圖片
+              - paragraph [ref=f75e1035] [cursor=pointer]: 新增品牌資訊
+              - paragraph [ref=f75e1040] [cursor=pointer]: 填寫至少 3 個屬性欄位
+        - generic [ref=f75e1200]:
+          - paragraph [ref=f75e1207]: 小撇步
+          - paragraph [ref=f75e1208]: 商品描述
+          - generic [ref=f75e1211]:
+            - list [ref=f75e1212]:
+              - listitem [ref=f75e1213]: • 請詳細描述商品規格、使用方法、保存期限
+              - listitem [ref=f75e1214]:
+                - text: •
+                - strong [ref=f75e1215]: 若您的商品符合消保法例外情事，請務必於商品描述中說明。
+              - listitem [ref=f75e1216]: • 請注意：未記載上述說明之商品依法仍適用 7 天鑑賞期規定。另，是否適用消保法例外情事仍將依照實際商品進行判斷。請說明商品退貨須知，買家應如何適當檢查商品
+              - listitem [ref=f75e1217]: • 上架刊登販售之商品若為「特定用途化粧品」，應填具製造、輸入許可證號於商品頁面中以供查證，如有不合規或不實標示之情事，將會依法下架所販售之商品。
+              - listitem [ref=f75e1218]: • 提醒您，當您新增、上架或修改商品後，商品可能會進入審核流程，在審核通過前商品可能暫時無法被購買及搜尋，審核最長需兩個工作天
+            - paragraph [ref=f75e1219]
+            - paragraph [ref=f75e1220]: "了解更多 :"
+            - paragraph [ref=f75e1221]:
+              - link "消保法鑑賞期規範" [ref=f75e1222] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/542
+            - paragraph [ref=f75e1223]:
+              - link "商品上架規範" [ref=f75e1224] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/517
+            - paragraph [ref=f75e1225]:
+              - link "商城賣家上架規範" [ref=f75e1226] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/171
+            - paragraph [ref=f75e1227]:
+              - link "正確商品描述範例" [ref=f75e1228] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/7912
+      - generic [ref=f75e1072]:
+        - generic [ref=f75e1073]: 預覽
+        - generic [ref=f75e1075]: 商品詳情
+        - generic [ref=f75e1077]:
+          - generic [ref=f75e1083]:
+            - generic [ref=f75e1084]: 1/3
+            - generic [ref=f75e1106]: 0 個規格可用
+            - generic [ref=f75e1111]: "--.---"
+            - generic [ref=f75e1112]: Dyson戴森 HP01涼暖空氣清淨機 二手良品 含遙控器 十段風速可調
+            - generic [ref=f75e1114]:
+              - generic [ref=f75e1117]: leo91408
+              - button "前往" [disabled] [ref=f75e1120]
+            - generic [ref=f75e1122]:
+              - generic [ref=f75e1123]: 屬性
+              - generic [ref=f75e1124] [cursor=pointer]: 品牌, 能效分級(請於商品圖片附上能效標示圖)
+            - generic [ref=f75e1129]:
+              - generic [ref=f75e1130]: 商品描述
+              - generic [ref=f75e1253]: 【Dyson戴森 HP01 涼暖空氣清淨機】二手良品 ✅ 三合一機能：空氣清淨 + 涼風 + 暖風，一年四季都好用 ✅ 十段風速可調，溫度範圍 0°C～37°C，冷暖隨心控制 ✅ 最高送風量達 200L/s，快速讓室內空氣循環 ✅ 附遙控器操作，坐著躺著都能輕鬆調整 ✅ 機身高度約 632mm、重量僅 3.8kg，輕巧好搬動、好收納 【商品狀況說明】 本商品為二手商品，功能經測試正常，外觀使用痕跡請以實拍照片為準。電源線長度約1.8米，建議確認擺放位置鄰近插座，或自備延長線使用。 【購買前提醒】 本商品為二手商品，依消費者保護法規定不適用網購7天猶豫期，介意者請先詳閱商品照片或私訊賣家詢問，謝謝您的理解與支持！
+              - generic [ref=f75e1255] [cursor=pointer]: 查看更多
+          - generic [ref=f75e1138]: 立即購買
+        - generic [ref=f75e1156]: 預覽僅供參考使用，最終展示結果請前往商品詳情頁確認
+    - generic [ref=f75e275]:
+      - text:   
+      - superscript [ref=f75e1166] [cursor=pointer]: "28"
+  - generic [ref=f75e1167]: mmmmmmmmmmlli

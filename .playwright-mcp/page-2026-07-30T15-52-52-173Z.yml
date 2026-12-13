@@ -1,0 +1,36 @@
+- generic [ref=e2]:
+  - button "🏠 回首頁" [ref=e137] [cursor=pointer]
+  - generic [ref=e138]:
+    - heading "拉票中" [level=1] [ref=e139]
+    - generic [ref=e140]: 04:36
+  - generic [ref=e141]:
+    - heading "你的選舉資金：12 枚" [level=2] [ref=e142]
+    - generic [ref=e143]:
+      - generic [ref=e144]:
+        - text: 電腦A
+        - generic [ref=e145]: 電腦
+      - generic [ref=e146]:
+        - spinbutton "數量" [ref=e147]
+        - button "送出" [ref=e148] [cursor=pointer]
+    - generic [ref=e149]:
+      - generic [ref=e150]:
+        - text: 電腦B
+        - generic [ref=e151]: 電腦
+      - generic [ref=e152]:
+        - spinbutton "數量" [ref=e153]
+        - button "送出" [ref=e154] [cursor=pointer]
+  - generic [ref=e155]:
+    - heading "我收到的籌碼" [level=2] [ref=e156]
+    - paragraph [ref=e157]: 目前還沒收到任何籌碼
+  - generic [ref=e158]:
+    - heading "即時支持度" [level=2] [ref=e159]
+    - generic [ref=e161]:
+      - generic [ref=e162]: 測試員 (你)
+      - generic [ref=e163]: "8"
+    - generic [ref=e167]:
+      - generic [ref=e168]: 電腦A
+      - generic [ref=e169]: "0"
+    - generic [ref=e172]:
+      - generic [ref=e173]: 電腦B
+      - generic [ref=e174]: "0"
+  - button "提前結束拉票" [ref=e176] [cursor=pointer]

@@ -1,0 +1,24 @@
+- generic [ref=f1e2]:
+  - button "🏠 回首頁" [ref=f1e134] [cursor=pointer]
+  - generic [ref=f1e135]:
+    - heading "拉票中" [level=1] [ref=f1e136]
+    - generic [ref=f1e137]: 04:49
+  - generic [ref=f1e138]:
+    - heading "你的選舉資金：5 枚" [level=2] [ref=f1e139]
+    - generic [ref=f1e140]:
+      - generic [ref=f1e141]: Bob
+      - generic [ref=f1e142]:
+        - spinbutton "數量" [ref=f1e143]
+        - button "送出" [ref=f1e144] [cursor=pointer]
+  - generic [ref=f1e145]:
+    - heading "我收到的籌碼" [level=2] [ref=f1e146]
+    - paragraph [ref=f1e147]: 目前還沒收到任何籌碼
+  - generic [ref=f1e148]:
+    - heading "即時支持度" [level=2] [ref=f1e149]
+    - generic [ref=f1e151]:
+      - generic [ref=f1e152]: Alice (你)
+      - generic [ref=f1e153]: "15"
+    - generic [ref=f1e157]:
+      - generic [ref=f1e158]: Bob
+      - generic [ref=f1e159]: "0"
+  - button "提前結束拉票" [ref=f1e161] [cursor=pointer]

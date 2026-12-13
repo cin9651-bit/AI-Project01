@@ -1,0 +1,27 @@
+- generic [ref=e2]:
+  - button "🏠 回首頁" [ref=e221] [cursor=pointer]
+  - generic [ref=e222]:
+    - heading "1,2,3遊戲" [level=1] [ref=e223]
+    - generic [ref=e224]: 09:59
+  - generic [ref=e225]:
+    - heading "我的手牌（9張，0勝）" [level=2] [ref=e226]
+    - generic [ref=e227]:
+      - generic [ref=e228]:
+        - generic [ref=e229]: "1"
+        - generic [ref=e230]: x3
+      - generic [ref=e231]:
+        - generic [ref=e232]: "2"
+        - generic [ref=e233]: x3
+      - generic [ref=e234]:
+        - generic [ref=e235]: "3"
+        - generic [ref=e236]: x3
+  - generic [ref=e237]:
+    - heading "挑戰對手" [level=2] [ref=e238]
+    - generic [ref=e239]:
+      - generic [ref=e240]:
+        - text: 電腦
+        - generic [ref=e241]: 電腦
+        - generic [ref=e242]: 剩9張
+      - generic [ref=e243]:
+        - generic [ref=e244]: 勝0
+        - button "挑戰" [ref=e245] [cursor=pointer]

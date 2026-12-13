@@ -1,0 +1,43 @@
+- generic [ref=e2]:
+  - generic [ref=e303]:
+    - button "🏠 回首頁" [ref=e304] [cursor=pointer]
+    - button "🚪 離開房間" [ref=e305] [cursor=pointer]
+    - button "📖 遊戲規則" [ref=e306] [cursor=pointer]
+    - button "💬 私訊" [ref=e307] [cursor=pointer]
+    - button "🛠️ 房間管理" [ref=e308] [cursor=pointer]
+    - button "❓ Q&A" [ref=e309] [cursor=pointer]
+  - generic [ref=e310]:
+    - heading "病毒遊戲" [level=1] [ref=e311]
+    - generic [ref=e312]: 00:59
+  - generic [ref=e313]:
+    - heading "第 1 / 5 輪 · 你是🙂 一般公民（1號座位）" [level=2] [ref=e314]
+    - paragraph [ref=e315]: 病毒依座位號碼往左右鄰居擴散；死亡只公開名單，不公開死因或身分，遊戲結束才會完整揭曉。研發進度：0 / 2。
+  - generic [ref=e316]:
+    - heading "🙂 一般公民" [level=2] [ref=e317]
+    - paragraph [ref=e318]: 你沒有主動能力，只能靠場上死亡動態和真人討論來推理——說不定你自己就是暗中帶抗體的那一位。
+  - generic [ref=e319]:
+    - heading "玩家（8）" [level=2] [ref=e320]
+    - generic [ref=e321]: 視覺測試（1號）
+    - generic [ref=e324]:
+      - text: 電腦A（8號）
+      - generic [ref=e325]: 電腦
+    - generic [ref=e327]:
+      - text: 電腦B（3號）
+      - generic [ref=e328]: 電腦
+    - generic [ref=e330]:
+      - text: 電腦C（7號）
+      - generic [ref=e331]: 電腦
+    - generic [ref=e333]:
+      - text: 電腦D（4號）
+      - generic [ref=e334]: 電腦
+    - generic [ref=e336]:
+      - text: 電腦E（6號）
+      - generic [ref=e337]: 電腦
+    - generic [ref=e339]:
+      - text: 電腦F（5號）
+      - generic [ref=e340]: 電腦
+    - generic [ref=e342]:
+      - text: 電腦G（2號）
+      - generic [ref=e343]: 電腦
+  - button "提前公布本輪結果" [ref=e344] [cursor=pointer]
+  - generic "點一下複製邀請連結" [ref=e345] [cursor=pointer]: 🔗 房號 DTPWW

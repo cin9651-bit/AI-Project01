@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>劇情選擇遊戲框架</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:'Microsoft JhengHei', sans-serif;
+    background:linear-gradient(135deg,#1e3c72 0%,#2a5298 100%);
+    min-height:100vh;
+    color:#fff;
+    padding:20px;
+  }
+  .wrap { max-width:900px; margin:0 auto; }
+  .hidden { display:none !important; }
+
+  /* ---------- 共用卡片樣式 ---------- */
+  .panel {
+    background:rgba(0,0,0,0.8);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.5);
+    border:2px solid #4a90e2;
+    margin-bottom:20px;
+  }
+  .panel h2 { color:#4a90e2; margin-bottom:15px; font-size:1.2em; }
+  .center { text-align:center; }
+  .muted { opacity:0.7; font-size:0.85em; }
+
+  /* ---------- 表單元件 ---------- */
+  input[type="text"], input[type="number"], textarea, select {
+    background:rgba(255,255,255,0.1);
+    border:1px solid rgba(255,255,255,0.35);
+    color:#fff;
+    border-radius:8px;
+    padding:8px 10px;
+    font-family:inherit;
+    font-size:0.95em;
+  }
+  textarea { width:100%; resize:vertical; line-height:1.6; }
+  input::placeholder, textarea::placeholder { color:rgba(255,255,255,0.4); }
+  label.mini { font-size:0.75em; opacity:0.75; display:block; margin-bottom:3px; }
+  .field { margin-bottom:12px; }
+  .field-title { width:100%; font-size:1.1em; padding:10px 12px; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:flex-end; }
+  .row > div { flex:1; min-width:120px; }
+  .w-small { width:70px !important; flex:none !important; }
+
+  button {
+    font-family:inherit;
+    cursor:pointer;
+    border:none;
+    border-radius:8px;
+    color:#fff;
+    transition:all .2s;
+  }
+  .btn-primary { background:linear-gradient(135deg,#4a90e2,#357abd); padding:12px 22px; font-size:1em; }
+  .btn-primary:hover { transform:translateY(-2px); box-shadow:0 5px 20px rgba(74,144,226,.5); }
+  .btn-gold { background:linear-gradient(135deg,#e2b04a,#bd8b35); padding:14px 28px; font-size:1.1em; font-weight:bold; }
+  .btn-gold:hover { transform:translateY(-2px); box-shadow:0 5px 20px rgba(226,176,74,.5); }
+  .btn-danger { background:rgba(255,80,80,0.25); border:1px solid #ff5050; padding:6px 12px; font-size:0.8em; }
+  .btn-danger:hover { background:rgba(255,80,80,0.5); }
+  .btn-ghost { background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; font-size:0.8em; }
+  .btn-ghost:hover { background:rgba(255,255,255,0.2); }
+  .btn-add { background:rgba(74,144,226,0.25); border:1px dashed #4a90e2; padding:8px 14px; font-size:0.85em; width:100%; }
+  .btn-add:hover { background:rgba(74,144,226,0.4); }
+
+  /* ---------- 說明區塊 ---------- */
+  .howto summary { cursor:pointer; color:#e2b04a; font-weight:bold; }
+  .howto ol { margin:10px 0 0 20px; line-height:1.9; font-size:0.9em; }
+
+  /* ---------- 數值條設定 ---------- */
+  .stat-config-row {
+    display:flex; gap:8px; align-items:center;
+    background:rgba(255,255,255,0.05); padding:8px 10px; border-radius:8px; margin-bottom:8px;
+  }
+  .stat-config-row input[type="text"] { flex:1; }
+  .stat-swatch { width:22px; height:22px; border-radius:50%; flex:none; }
+
+  /* ---------- 章節卡片 ---------- */
+  .node-card {
+    border:2px solid rgba(74,144,226,0.5);
+    border-radius:14px;
+    padding:18px;
+    margin-bottom:18px;
+    background:rgba(255,255,255,0.04);
+  }
+  .node-card.is-start { border-color:gold; box-shadow:0 0 15px rgba(255,215,0,0.25); }
+  .node-card.is-ending { border-color:#4CAF50; }
+  .node-head { display:flex; gap:10px; align-items:center; margin-bottom:10px; flex-wrap:wrap; }
+  .node-head .field-title { flex:1; }
+  .start-toggle { display:flex; align-items:center; gap:5px; font-size:0.8em; white-space:nowrap; }
+  .ending-toggle { display:flex; align-items:center; gap:5px; font-size:0.85em; white-space:nowrap; background:rgba(76,175,80,0.15); padding:6px 10px; border-radius:8px; }
+  .ending-fields { background:rgba(76,175,80,0.08); border-radius:10px; padding:12px; margin-top:10px; }
+
+  .choice-card {
+    background:rgba(255,255,255,0.06);
+    border-radius:10px;
+    padding:12px;
+    margin-top:10px;
+  }
+  .choice-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+  .delta-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(90px,1fr)); gap:8px; margin:8px 0; }
+
+  /* ---------- 底部操作列 ---------- */
+  .action-bar {
+    position:sticky; bottom:10px;
+    background:rgba(0,0,0,0.9);
+    border:2px solid #4a90e2;
+    border-radius:16px;
+    padding:14px 20px;
+    display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between;
+  }
+  .action-bar .left { display:flex; gap:10px; flex-wrap:wrap; }
+
+  /* ---------- 遊戲畫面（原引擎） ---------- */
+  .game-title { font-size:2.2em; text-align:center; text-shadow:0 0 20px #4a90e2; margin-bottom:5px; }
+  .game-sub { text-align:center; opacity:0.8; margin-bottom:20px; }
+  .status-bars { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px; margin-bottom:25px; }
+  .status-item { background:rgba(255,255,255,0.1); padding:10px; border-radius:10px; }
+  .status-label { font-size:0.9em; margin-bottom:5px; display:flex; align-items:center; gap:5px; }
+  .status-bar { height:20px; background:rgba(255,255,255,0.2); border-radius:10px; overflow:hidden; }
+  .status-fill { height:100%; transition:width .5s ease; border-radius:10px; }
+  .story-text { line-height:1.9; margin-bottom:20px; white-space:normal; }
+  .choices { display:flex; flex-direction:column; gap:10px; }
+  .choice-btn {
+    background:linear-gradient(135deg,#4a90e2,#357abd);
+    padding:15px 20px; border-radius:10px; font-size:1em; text-align:left;
+  }
+  .choice-btn:hover { transform:translateX(10px); box-shadow:0 5px 20px rgba(74,144,226,.5); }
+  .special-event {
+    background:rgba(255,100,100,0.2); border:2px solid #ff6464; padding:10px;
+    border-radius:10px; margin-bottom:15px; text-align:center;
+  }
+  .notification {
+    position:fixed; top:20px; right:20px; background:rgba(0,0,0,0.95);
+    padding:15px 25px; border-radius:10px; border:2px solid #4a90e2; z-index:1000;
+    animation:slideIn .4s, fadeOut .4s 2.6s;
+  }
+  @keyframes slideIn { from{transform:translateX(110%);opacity:0;} to{transform:translateX(0);opacity:1;} }
+  @keyframes fadeOut { to{opacity:0;} }
+  .ending-badge { font-size:4em; text-align:center; margin:15px 0; }
+  .path-summary { background:rgba(255,255,255,0.05); padding:15px; border-radius:10px; margin:18px 0; font-size:0.9em; color:#bbb; }
+  .lesson-box { background:rgba(255,255,255,0.1); padding:18px; border-radius:10px; margin-top:18px; font-style:italic; }
+  .skill-unlock { background:rgba(255,215,0,0.15); border:2px solid gold; padding:15px; border-radius:10px; margin-top:18px; text-align:center; }
+  .top-bar { display:flex; justify-content:flex-end; margin-bottom:10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ============ 設定頁 ============ -->
+  <div id="setup-view">
+    <div class="panel center">
+      <h1 style="font-size:1.8em;">🛠️ 劇情遊戲設定頁</h1>
+      <p class="muted">在這裡設計你的主題、關卡與選項，完成後按下方「開始遊戲」試玩</p>
+    </div>
+
+    <div class="panel howto">
+      <details>
+        <summary>📖 怎麼填？（點開看說明）</summary>
+        <ol>
+          <li>先在「基本設定」填遊戲標題，設定 4 條數值（例如：好感度、體力、金錢...），可自訂圖示、名稱、初始值。</li>
+          <li>在「劇情章節」按「＋新增章節」，每個章節就是一段劇情：填標題、內文（直接按 Enter 換行即可）。</li>
+          <li>每個章節底下可以加「選項」：選項文字、按下後數值怎麼變化、彈出的提示訊息、以及要前往哪個章節。</li>
+          <li>選項的「前往章節」下拉選單裡選「➕ 新增章節並連結」，就會自動建立新章節並接上，很適合邊寫邊長出故事線。</li>
+          <li>某個章節如果是「結局」，把「這是結局」打勾，填上結局圖示、啟示文字、解鎖技能。結局不需要選項。</li>
+          <li>用⭐標記其中一個章節為「開始章節」，遊戲會從那裡開始。</li>
+          <li>資料會自動存在瀏覽器裡；也可以按「匯出 JSON」備份或分享給別人、「匯入 JSON」還原。</li>
+        </ol>
+      </details>
+    </div>
+
+    <div class="panel">
+      <h2>① 基本設定</h2>
+      <div class="field">
+        <label class="mini">遊戲標題</label>
+        <input type="text" id="meta-title" class="field-title" placeholder="例如：迷霧島的秘密">
+      </div>
+      <div class="field">
+        <label class="mini">副標題 / 一句話介紹</label>
+        <input type="text" id="meta-subtitle" style="width:100%;" placeholder="例如：一場關於選擇與後果的冒險">
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>② 數值條設定（固定 4 條，可自訂名稱與圖示）</h2>
+      <div id="stat-config-list"></div>
+    </div>
+
+    <div class="panel">
+      <h2>③ 劇情章節</h2>
+      <button class="btn-add" id="btn-add-node">＋ 新增章節</button>
+      <div id="node-list" style="margin-top:15px;"></div>
+    </div>
+
+    <div class="action-bar">
+      <div class="left">
+        <button class="btn-ghost" id="btn-export">📤 匯出 JSON</button>
+        <button class="btn-ghost" id="btn-import">📥 匯入 JSON</button>
+        <input type="file" id="file-import" accept="application/json" class="hidden">
+        <button class="btn-ghost" id="btn-load-sample">🔄 載入範例劇情</button>
+      </div>
+      <button class="btn-gold" id="btn-start-game">🎮 開始遊戲</button>
+    </div>
+  </div>
+
+  <!-- ============ 遊戲畫面 ============ -->
+  <div id="play-view" class="hidden">
+    <div class="top-bar">
+      <button class="btn-ghost" id="btn-back-setup">⚙️ 返回設定頁</button>
+    </div>
+    <div class="panel">
+      <h1 class="game-title" id="play-title"></h1>
+      <p class="game-sub" id="play-subtitle"></p>
+      <div class="status-bars" id="status-bars"></div>
+    </div>
+    <div class="panel" id="story-section"></div>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var STORAGE_KEY = 'rpg_framework_data';
+  var STAT_COLORS = [
+    'linear-gradient(90deg,#4CAF50,#8BC34A)',
+    'linear-gradient(90deg,#2196F3,#03A9F4)',
+    'linear-gradient(90deg,#FF9800,#FFC107)',
+    'linear-gradient(90deg,#9C27B0,#E91E63)'
+  ];
+
+  function uid(){ return 'n' + Date.now().toString(36) + Math.random().toString(36).slice(2,6); }
+
+  function defaultGameData(){
+    var startId = uid(), endId = uid();
+    var data = {
+      meta: {
+        title: '我的劇情冒險',
+        subtitle: '在設定頁編輯這裡的介紹文字',
+        stats: [
+          { icon:'📋', label:'數值一', initial:20 },
+          { icon:'😊', label:'數值二', initial:30 },
+          { icon:'🤝', label:'數值三', initial:70 },
+          { icon:'⭐', label:'數值四', initial:0 }
+        ],
+        startNodeId: startId
+      },
+      nodes: {}
+    };
+    data.nodes[startId] = {
+      id:startId, title:'開場', text:'在這裡輸入你的開場故事，讓玩家了解他們所處的情境...',
+      special:'', isEnding:false,
+      choices:[{ text:'選項一的文字', deltas:[10,0,0,10], notification:'', nextId:endId }]
+    };
+    data.nodes[endId] = {
+      id:endId, title:'結局：範例結局', text:'在這裡描述玩家走到這個結局時發生了什麼事...',
+      special:'', isEnding:true, badge:'🏆',
+      lesson:'在這裡寫下這個結局帶來的啟示或教訓...',
+      skills:['技能一','技能二']
+    };
+    return data;
+  }
+
+  var gameData = loadGameData();
+  var gameState = null;
+
+  function loadGameData(){
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) return JSON.parse(raw);
+    } catch(e){ console.error('讀取存檔失敗', e); }
+    return defaultGameData();
+  }
+
+  var saveTimer = null;
+  function scheduleSave(){ clearTimeout(saveTimer); saveTimer = setTimeout(saveNow, 400); }
+  function saveNow(){ localStorage.setItem(STORAGE_KEY, JSON.stringify(gameData)); }
+
+  /* ============================================================
+     設定頁 render
+     ============================================================ */
+
+  function renderSetup(){
+    document.getElementById('meta-title').value = gameData.meta.title;
+    document.getElementById('meta-subtitle').value = gameData.meta.subtitle;
+    renderStatConfig();
+    renderNodeList();
+  }
+
+  function renderStatConfig(){
+    var html = '';
+    gameData.meta.stats.forEach(function(stat, i){
+      html += '' +
+        '<div class="stat-config-row">' +
+          '<div class="stat-swatch" style="background:' + STAT_COLORS[i] + '"></div>' +
+          '<input type="text" class="w-small" data-stat="' + i + '" data-field="icon" value="' + escAttr(stat.icon) + '" maxlength="2" placeholder="圖示">' +
+          '<input type="text" data-stat="' + i + '" data-field="label" value="' + escAttr(stat.label) + '" placeholder="數值名稱，例如：好感度">' +
+          '<div class="w-small">' +
+            '<label class="mini">初始值</label>' +
+            '<input type="number" data-stat="' + i + '" data-field="initial" value="' + stat.initial + '">' +
+          '</div>' +
+        '</div>';
+    });
+    document.getElementById('stat-config-list').innerHTML = html;
+  }
+
+  function nodeOptionsHTML(selectedId){
+    var html = '';
+    if (!gameData.nodes[selectedId]) {
+      html += '<option value="" disabled selected hidden>請選擇章節...</option>';
+    }
+    Object.keys(gameData.nodes).forEach(function(id){
+      var n = gameData.nodes[id];
+      html += '<option value="' + id + '"' + (id === selectedId ? ' selected' : '') + '>' +
+        escHtml(n.title || '(未命名章節)') + '</option>';
+    });
+    html += '<option value="__new__">➕ 新增章節並連結</option>';
+    return html;
+  }
+
+  function renderNodeList(){
+    var html = '';
+    var ids = Object.keys(gameData.nodes);
+    if (ids.length === 0) {
+      html = '<p class="muted">目前還沒有章節，點上面「＋ 新增章節」開始寫故事吧。</p>';
+    }
+    ids.forEach(function(id){
+      html += nodeCardHTML(gameData.nodes[id]);
+    });
+    document.getElementById('node-list').innerHTML = html;
+  }
+
+  function nodeCardHTML(node){
+    var isStart = gameData.meta.startNodeId === node.id;
+    var cls = 'node-card' + (isStart ? ' is-start' : '') + (node.isEnding ? ' is-ending' : '');
+    var html = '<div class="' + cls + '" data-node="' + node.id + '">';
+
+    html += '<div class="node-head">';
+    html += '<input type="text" class="field-title" data-node="' + node.id + '" data-field="title" value="' + escAttr(node.title) + '" placeholder="章節標題">';
+    html += '<label class="start-toggle"><input type="radio" name="start-node" data-action="set-start" data-node="' + node.id + '"' + (isStart ? ' checked' : '') + '> ⭐ 開始章節</label>';
+    html += '<label class="ending-toggle"><input type="checkbox" data-action="toggle-ending" data-node="' + node.id + '"' + (node.isEnding ? ' checked' : '') + '> 這是結局</label>';
+    html += '<button class="btn-danger" data-action="delete-node" data-node="' + node.id + '">🗑 刪除章節</button>';
+    html += '</div>';
+
+    html += '<div class="field"><label class="mini">劇情內文（直接按 Enter 換行）</label>';
+    html += '<textarea rows="4" data-node="' + node.id + '" data-field="text" placeholder="描述這段劇情發生了什麼事...">' + escHtml(node.text || '') + '</textarea></div>';
+
+    html += '<div class="field"><label class="mini">特殊事件提示（選填，會用醒目樣式顯示在劇情上方）</label>';
+    html += '<input type="text" style="width:100%;" data-node="' + node.id + '" data-field="special" value="' + escAttr(node.special || '') + '" placeholder="例如：⚡ 觸發特殊事件...">';
+    html += '</div>';
+
+    if (node.isEnding) {
+      html += '<div class="ending-fields">';
+      html += '<div class="row">';
+      html += '<div class="w-small"><label class="mini">結局圖示</label><input type="text" data-node="' + node.id + '" data-field="badge" value="' + escAttr(node.badge || '') + '" maxlength="4"></div>';
+      html += '<div style="flex:3;"><label class="mini">解鎖技能（用逗號分隔）</label><input type="text" style="width:100%;" data-node="' + node.id + '" data-field="skills" value="' + escAttr((node.skills||[]).join(', ')) + '" placeholder="例如：領導力, 溝通技巧"></div>';
+      html += '</div>';
+      html += '<div class="field" style="margin-top:8px;"><label class="mini">結局啟示 / 總結文字</label>';
+      html += '<textarea rows="2" data-node="' + node.id + '" data-field="lesson" placeholder="這個結局想傳達的道理...">' + escHtml(node.lesson || '') + '</textarea></div>';
+      html += '</div>';
+    } else {
+      html += '<div class="field"><label class="mini">選項</label>';
+      (node.choices || []).forEach(function(choice, ci){
+        html += choiceCardHTML(node, choice, ci);
+      });
+      html += '<button class="btn-add" data-action="add-choice" data-node="' + node.id + '">＋ 新增選項</button>';
+      html += '</div>';
+    }
+
+    html += '</div>';
+    return html;
+  }
+
+  function choiceCardHTML(node, choice, ci){
+    var html = '<div class="choice-card">';
+    html += '<div class="choice-head"><span class="muted">選項 ' + (ci+1) + '</span>';
+    html += '<button class="btn-danger" data-action="delete-choice" data-node="' + node.id + '" data-choice="' + ci + '">🗑</button></div>';
+    html += '<input type="text" style="width:100%;" data-node="' + node.id + '" data-choice="' + ci + '" data-field="text" value="' + escAttr(choice.text) + '" placeholder="選項文字，例如：勇敢向前走">';
+    html += '<div class="delta-grid">';
+    gameData.meta.stats.forEach(function(stat, si){
+      html += '<div><label class="mini">' + escHtml(stat.icon) + ' ' + escHtml(stat.label) + '</label>' +
+        '<input type="number" style="width:100%;" data-node="' + node.id + '" data-choice="' + ci + '" data-delta="' + si + '" value="' + (choice.deltas[si] || 0) + '"></div>';
+    });
+    html += '</div>';
+    html += '<div class="row" style="margin-top:6px;">';
+    html += '<div><label class="mini">提示訊息（選填，選擇後會彈出）</label><input type="text" style="width:100%;" data-node="' + node.id + '" data-choice="' + ci + '" data-field="notification" value="' + escAttr(choice.notification || '') + '"></div>';
+    html += '<div><label class="mini">前往章節</label><select data-node="' + node.id + '" data-choice="' + ci + '" data-field="nextId">' + nodeOptionsHTML(choice.nextId) + '</select></div>';
+    html += '</div>';
+    html += '</div>';
+    return html;
+  }
+
+  function escHtml(s){
+    return String(s == null ? '' : s).replace(/[&<>]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]; });
+  }
+  function escAttr(s){
+    return escHtml(s).replace(/"/g, '&quot;');
+  }
+
+  /* ---------- 設定頁事件（事件委派） ---------- */
+
+  document.getElementById('meta-title').addEventListener('input', function(e){
+    gameData.meta.title = e.target.value; scheduleSave();
+  });
+  document.getElementById('meta-subtitle').addEventListener('input', function(e){
+    gameData.meta.subtitle = e.target.value; scheduleSave();
+  });
+
+  document.getElementById('stat-config-list').addEventListener('input', function(e){
+    var t = e.target;
+    if (!t.dataset.stat) return;
+    var stat = gameData.meta.stats[+t.dataset.stat];
+    if (t.dataset.field === 'initial') stat.initial = Number(t.value) || 0;
+    else stat.icon !== undefined && (stat[t.dataset.field] = t.value);
+    scheduleSave();
+  });
+  document.getElementById('stat-config-list').addEventListener('change', function(e){
+    if (e.target.dataset.field === 'icon' || e.target.dataset.field === 'label') {
+      renderNodeList(); // 讓選項的數值標籤同步更新
+    }
+  });
+
+  document.getElementById('btn-add-node').addEventListener('click', function(){
+    var id = uid();
+    gameData.nodes[id] = { id:id, title:'新章節', text:'', special:'', isEnding:false, choices:[] };
+    if (!gameData.meta.startNodeId) gameData.meta.startNodeId = id;
+    saveNow(); renderNodeList();
+  });
+
+  var nodeList = document.getElementById('node-list');
+
+  nodeList.addEventListener('input', function(e){
+    var t = e.target;
+    var nodeId = t.dataset.node;
+    if (!nodeId || !gameData.nodes[nodeId]) return;
+    var node = gameData.nodes[nodeId];
+
+    if (t.dataset.choice !== undefined) {
+      var choice = node.choices[+t.dataset.choice];
+      if (!choice) return;
+      if (t.dataset.delta !== undefined) {
+        choice.deltas[+t.dataset.delta] = Number(t.value) || 0;
+      } else if (t.dataset.field) {
+        choice[t.dataset.field] = t.value;
+      }
+    } else if (t.dataset.field === 'skills') {
+      node.skills = t.value.split(',').map(function(s){return s.trim();}).filter(Boolean);
+    } else if (t.dataset.field) {
+      node[t.dataset.field] = t.value;
+    }
+    scheduleSave();
+  });
+
+  nodeList.addEventListener('change', function(e){
+    var t = e.target;
+    var nodeId = t.dataset.node;
+    if (!nodeId || !gameData.nodes[nodeId]) return;
+    var node = gameData.nodes[nodeId];
+
+    if (t.dataset.action === 'set-start') {
+      gameData.meta.startNodeId = nodeId;
+      saveNow(); renderNodeList();
+    } else if (t.dataset.action === 'toggle-ending') {
+      node.isEnding = t.checked;
+      if (node.isEnding) {
+        node.badge = node.badge || '🏆';
+        node.lesson = node.lesson || '';
+        node.skills = node.skills || [];
+      } else {
+        node.choices = node.choices || [];
+      }
+      saveNow(); renderNodeList();
+    } else if (t.dataset.field === 'nextId') {
+      var choice = node.choices[+t.dataset.choice];
+      if (t.value === '__new__') {
+        var newId = uid();
+        gameData.nodes[newId] = { id:newId, title:'新章節', text:'', special:'', isEnding:false, choices:[] };
+        choice.nextId = newId;
+        saveNow(); renderNodeList();
+      } else {
+        choice.nextId = t.value;
+        scheduleSave();
+      }
+    }
+  });
+
+  nodeList.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if (!btn) return;
+    var nodeId = btn.dataset.node;
+    var node = gameData.nodes[nodeId];
+    if (!node) return;
+
+    if (btn.dataset.action === 'delete-node') {
+      if (!confirm('確定要刪除「' + (node.title || '未命名章節') + '」嗎？指向這個章節的選項會需要重新設定。')) return;
+      delete gameData.nodes[nodeId];
+      if (gameData.meta.startNodeId === nodeId) gameData.meta.startNodeId = Object.keys(gameData.nodes)[0] || '';
+      saveNow(); renderNodeList();
+    } else if (btn.dataset.action === 'add-choice') {
+      node.choices = node.choices || [];
+      node.choices.push({ text:'', deltas:[0,0,0,0], notification:'', nextId:'' });
+      saveNow(); renderNodeList();
+    } else if (btn.dataset.action === 'delete-choice') {
+      node.choices.splice(+btn.dataset.choice, 1);
+      saveNow(); renderNodeList();
+    }
+  });
+
+  /* ---------- 匯出 / 匯入 / 範例 ---------- */
+
+  document.getElementById('btn-export').addEventListener('click', function(){
+    var blob = new Blob([JSON.stringify(gameData, null, 2)], { type:'application/json' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = (gameData.meta.title || 'rpg-game') + '.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+
+  document.getElementById('btn-import').addEventListener('click', function(){
+    document.getElementById('file-import').click();
+  });
+  document.getElementById('file-import').addEventListener('change', function(e){
+    var file = e.target.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function(){
+      try {
+        var parsed = JSON.parse(reader.result);
+        if (!parsed.meta || !parsed.nodes) throw new Error('格式不正確');
+        gameData = parsed;
+        saveNow(); renderSetup();
+        alert('匯入成功！');
+      } catch(err) {
+        alert('匯入失敗，檔案格式看起來不對：' + err.message);
+      }
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  });
+
+  document.getElementById('btn-load-sample').addEventListener('click', function(){
+    if (!confirm('這會覆蓋目前的內容，改成載入範例劇情「合約勇者的試煉」，確定嗎？（可以先匯出備份）')) return;
+    gameData = sampleGameData();
+    saveNow(); renderSetup();
+  });
+
+  /* ============================================================
+     切換畫面
+     ============================================================ */
+
+  document.getElementById('btn-start-game').addEventListener('click', function(){
+    if (!gameData.meta.startNodeId || !gameData.nodes[gameData.meta.startNodeId]) {
+      alert('請先新增至少一個章節，並用⭐標記為「開始章節」。');
+      return;
+    }
+    startGame();
+  });
+
+  document.getElementById('btn-back-setup').addEventListener('click', function(){
+    if (gameState && !confirm('返回設定頁會重置目前的遊戲進度，確定嗎？')) return;
+    document.getElementById('play-view').classList.add('hidden');
+    document.getElementById('setup-view').classList.remove('hidden');
+  });
+
+  function startGame(){
+    gameState = {
+      currentId: gameData.meta.startNodeId,
+      values: gameData.meta.stats.map(function(s){ return s.initial; }),
+      path: []
+    };
+    document.getElementById('play-title').textContent = gameData.meta.title;
+    document.getElementById('play-subtitle').textContent = gameData.meta.subtitle;
+    renderStatusBarsShell();
+    updateStatusBars();
+    renderStory();
+    document.getElementById('setup-view').classList.add('hidden');
+    document.getElementById('play-view').classList.remove('hidden');
+  }
+
+  function renderStatusBarsShell(){
+    var html = '';
+    gameData.meta.stats.forEach(function(stat, i){
+      html += '' +
+        '<div class="status-item">' +
+          '<div class="status-label"><span>' + escHtml(stat.icon) + '</span> ' + escHtml(stat.label) + '</div>' +
+          '<div class="status-bar"><div class="status-fill" id="stat-bar-' + i + '" style="background:' + STAT_COLORS[i] + ';width:0%"></div></div>' +
+        '</div>';
+    });
+    document.getElementById('status-bars').innerHTML = html;
+  }
+
+  function updateStatusBars(){
+    gameState.values.forEach(function(v, i){
+      var el = document.getElementById('stat-bar-' + i);
+      if (el) el.style.width = Math.max(0, Math.min(100, v)) + '%';
+    });
+  }
+
+  function showNotification(msg){
+    var n = document.createElement('div');
+    n.className = 'notification';
+    n.textContent = msg;
+    document.body.appendChild(n);
+    setTimeout(function(){ n.remove(); }, 3000);
+  }
+
+  function applyChoice(choice){
+    gameState.path.push(choice.text);
+    choice.deltas.forEach(function(d, i){ gameState.values[i] += (d || 0); });
+    updateStatusBars();
+    if (choice.notification) showNotification(choice.notification);
+    setTimeout(function(){
+      gameState.currentId = choice.nextId;
+      renderStory();
+    }, choice.notification ? 900 : 0);
+  }
+
+  function renderStory(){
+    var node = gameData.nodes[gameState.currentId];
+    var section = document.getElementById('story-section');
+    if (!node) {
+      section.innerHTML = '<p>找不到章節資料（可能被刪除了），請返回設定頁檢查。</p>';
+      return;
+    }
+    if (node.isEnding) { renderEnding(node); return; }
+
+    var html = '<h2 style="color:#4a90e2;margin-bottom:12px;">' + escHtml(node.title) + '</h2>';
+    if (node.special) html += '<div class="special-event">' + escHtml(node.special) + '</div>';
+    html += '<div class="story-text">' + escHtml(node.text).replace(/\n/g,'<br>') + '</div>';
+    html += '<div class="choices">';
+    (node.choices || []).forEach(function(choice, i){
+      html += '<button class="choice-btn" data-choice="' + i + '">' + escHtml(choice.text) + '</button>';
+    });
+    html += '</div>';
+    section.innerHTML = html;
+
+    section.querySelectorAll('.choice-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        applyChoice(node.choices[+btn.dataset.choice]);
+      });
+    });
+  }
+
+  function renderEnding(node){
+    var lastIdx = gameState.values.length - 1;
+    gameState.values[lastIdx] += gameState.path.length * 5;
+    updateStatusBars();
+
+    var section = document.getElementById('story-section');
+    var html = '<div class="center">';
+    html += '<h2 style="color:gold;font-size:1.6em;">' + escHtml(node.title) + '</h2>';
+    html += '<div class="ending-badge">' + escHtml(node.badge || '🏁') + '</div>';
+    html += '<div class="story-text" style="text-align:left;">' + escHtml(node.text).replace(/\n/g,'<br>') + '</div>';
+    html += '<div class="path-summary"><strong>你的選擇路徑：</strong><br>' + node2path() + '</div>';
+    if (node.skills && node.skills.length) {
+      html += '<div class="skill-unlock"><h3>🎯 解鎖技能</h3>' +
+        node.skills.map(function(s){ return '<p>✨ ' + escHtml(s) + '</p>'; }).join('') + '</div>';
+    }
+    if (node.lesson) {
+      html += '<div class="lesson-box"><h3>啟示</h3><p>' + escHtml(node.lesson) + '</p></div>';
+    }
+    html += '<div class="path-summary">';
+    gameData.meta.stats.forEach(function(stat, i){
+      html += escHtml(stat.icon) + ' ' + escHtml(stat.label) + ': ' + gameState.values[i] + '　';
+    });
+    html += '</div>';
+    html += '<button class="btn-gold" id="btn-restart" style="margin-top:10px;">🔄 重新開始</button> ';
+    html += '<button class="btn-ghost" id="btn-ending-setup" style="margin-top:10px;">⚙️ 回到設定頁修改劇情</button>';
+    html += '</div>';
+    section.innerHTML = html;
+
+    document.getElementById('btn-restart').addEventListener('click', startGame);
+    document.getElementById('btn-ending-setup').addEventListener('click', function(){
+      document.getElementById('play-view').classList.add('hidden');
+      document.getElementById('setup-view').classList.remove('hidden');
+    });
+  }
+
+  function node2path(){
+    return gameState.path.map(escHtml).join(' → ') || '(尚未做出選擇)';
+  }
+
+  /* ============================================================
+     範例劇情：合約勇者的試煉（完整版，轉換自原始故事）
+     數值順序固定為 [quality, morale, relationship, experience]
+     ============================================================ */
+
+  function sampleGameData(){
+    return {
+      meta: {
+        title: '合約勇者的試煉',
+        subtitle: '一個關於專業、堅持與職場智慧的冒險',
+        stats: [
+          { icon:'📋', label:'合約品質', initial:20 },
+          { icon:'😊', label:'團隊士氣', initial:30 },
+          { icon:'🤝', label:'人際關係', initial:70 },
+          { icon:'⭐', label:'經驗值', initial:0 }
+        ],
+        startNodeId: 'start'
+      },
+      nodes: {
+        start: { id:'start', title:'序章：發現問題', special:'', isEnding:false,
+          text:'你剛進入電商王國的招商部不久，就發現了一個嚴重的問題。\n\n商戶合約就像被詛咒了一樣：文字雜亂無章、條文互相矛盾，就連公司LOGO都模糊得像是經過無數次影印的產物。\n\n開發團隊經常因為合約不清楚而被廠商質疑，整個部門的專業形象搖搖欲墜...',
+          choices:[
+            { text:'🛡️ 主動請纓，承擔修訂合約的重任', deltas:[10,5,0,20], notification:'勇氣值 +100！你決定挑戰這個SSS級任務！', nextId:'chapter1_active' },
+            { text:'🤔 先觀察情況，等待更好的時機', deltas:[0,0,5,5], notification:'謹慎選擇...但問題仍在惡化中', nextId:'chapter1_passive' }
+          ]},
+        chapter1_active: { id:'chapter1_active', title:'第一章：爆肝修訂模式', special:'', isEnding:false,
+          text:'你決定接下這個艱難的任務。主管對你的主動性表示讚賞，但也提醒你：「別太過火，注意分寸。」\n\n【日常模式】\n白天：處理招商業務，維持部門運作\n晚上：開啟爆肝模式，逐條審視合約條款\n\n你要如何安排工作強度？',
+          choices:[
+            { text:'⚔️ 全力以赴，追求極致完美', deltas:[30,10,-10,30], notification:'極限模式啟動！但同事開始覺得你太拼了...', nextId:'chapter2_perfectionist' },
+            { text:'⚖️ 平衡工作與生活，穩健推進', deltas:[15,0,5,15], notification:'穩健提升！保持身心健康', nextId:'chapter2_balanced' },
+            { text:'🎯 聰明工作，尋求他人協助', deltas:[20,5,10,20], notification:'團隊合作！效率與關係雙贏', nextId:'chapter2_smart' }
+          ]},
+        chapter1_passive: { id:'chapter1_passive', title:'第一章：觀察與等待', special:'', isEnding:false,
+          text:'你決定先觀察情況。幾天後，部門會議上，主管終於忍不住了：\n\n「這個合約問題不能再拖了！誰願意接手？」\n\n會議室陷入沉默，所有人都低頭看著桌面...',
+          choices:[
+            { text:'💪 這時候站出來，主動承擔', deltas:[5,0,15,15], notification:'時機成熟！獲得主管認可', nextId:'chapter2_late_hero' },
+            { text:'😶 繼續保持沉默', deltas:[0,-10,-5,5], notification:'錯過機會...士氣持續低落', nextId:'chapter2_bystander' }
+          ]},
+        chapter2_perfectionist: { id:'chapter2_perfectionist', title:'第二章：完美主義的代價', special:'⚡ 觸發特殊事件：遇見深夜的清潔阿姨', isEnding:false,
+          text:'連續幾週的高強度工作，合約品質突飛猛進。但你發現同事們開始疏遠你，午餐時間也沒人找你了。\n\n某天深夜，你發現清潔阿姨還在打掃：「年輕人，太晚了，要注意身體啊。」\n\n終於，合約接近完成，但你發現LOGO依然模糊...',
+          choices:[
+            { text:'🔥 堅持到底，親自處理LOGO問題', deltas:[15,0,-5,20], notification:'完美主義進行到底！', nextId:'chapter3_solo_logo' },
+            { text:'💭 反思自己，是否太過極端', deltas:[0,0,10,30], notification:'獲得自省！智慧+1', nextId:'chapter3_reflection' }
+          ]},
+        chapter2_balanced: { id:'chapter2_balanced', title:'第二章：穩健的進展', special:'', isEnding:false,
+          text:'你保持著健康的工作節奏，合約品質穩步提升。同事們看到你的努力，偶爾也會主動提供幫助。\n\n某天午餐時，資深同事悄悄告訴你：「做得不錯，但要小心，上面有人在看著呢。」\n\n合約即將完成，但LOGO問題依然存在...',
+          choices:[
+            { text:'📧 發郵件正式申請更換LOGO', deltas:[10,0,5,15], notification:'走正規流程，留下紀錄', nextId:'chapter3_formal' },
+            { text:'☕ 私下找秘書喝咖啡聊聊', deltas:[10,0,10,20], notification:'人情世故，潤滑劑啟動', nextId:'chapter3_social' }
+          ]},
+        chapter2_smart: { id:'chapter2_smart', title:'第二章：團隊的力量', special:'🎯 解鎖隱藏路線：團隊協作之道', isEnding:false,
+          text:'你成功組織了一個小團隊來協助修訂合約。大家分工合作，效率驚人。\n\n設計部的同事主動提出：「LOGO的問題我早就想處理了，我來幫你搞定！」\n\n一切似乎都很順利，但這時主管突然把你叫進辦公室...',
+          choices:[
+            { text:'😊 分享功勞給整個團隊', deltas:[15,10,20,25], notification:'領導力展現！團隊士氣大增', nextId:'chapter3_leader' },
+            { text:'🤐 低調行事，不搶風頭', deltas:[10,0,15,20], notification:'謙虛使人進步', nextId:'chapter3_humble' }
+          ]},
+        chapter2_late_hero: { id:'chapter2_late_hero', title:'第二章：遲來的英雄', special:'', isEnding:false,
+          text:'你終於接手了合約修訂任務。雖然起步較晚，但避免了一些前人的錯誤。\n\n你發現之前已經有人嘗試過修改，留下了一些有用的筆記。站在巨人的肩膀上，進度意外地快。\n\n但當你準備處理LOGO時，發現背後有更複雜的原因...',
+          choices:[
+            { text:'🔍 深入調查LOGO模糊的真相', deltas:[0,0,-5,30], notification:'發現隱藏的秘密...', nextId:'chapter3_investigate' },
+            { text:'🤷 不追究原因，直接解決', deltas:[10,0,10,10], notification:'專注解決問題', nextId:'chapter3_practical' }
+          ]},
+        chapter2_bystander: { id:'chapter2_bystander', title:'第二章：旁觀者的困境', special:'', isEnding:false,
+          text:'最終，主管指派了另一位同事處理合約。你繼續做著日常工作，但心裡總覺得錯過了什麼。\n\n有一天，那位同事找到你：「能幫我看看這份合約嗎？我真的搞不定...」\n\n這是個機會，但也可能是個陷阱...',
+          choices:[
+            { text:'🤝 真心幫助，分享你的想法', deltas:[15,5,15,20], notification:'助人為樂，karma+1', nextId:'ending_wise' },
+            { text:'😏 表面幫忙，保留關鍵資訊', deltas:[0,0,-10,10], notification:'心機模式...這真的好嗎？', nextId:'ending_politician' }
+          ]},
+        chapter3_solo_logo: { id:'chapter3_solo_logo', title:'第三章：孤軍奮戰', special:'', isEnding:false,
+          text:'你決定自己搞定LOGO問題。熬夜找到了高清版本，甚至重新設計了合約的視覺呈現。\n\n當你把完美的合約放到桌上時，主管驚訝地說：「這...做得太過了吧？」\n\n辦公室的氣氛突然變得很微妙...',
+          choices:[
+            { text:'😤「我只是想把事情做到最好」', deltas:[5,0,-20,20], notification:'堅持原則，但代價沉重', nextId:'ending_lone_wolf' },
+            { text:'😅「可能是我太認真了，下次會注意」', deltas:[0,0,5,25], notification:'適時軟化，保留顏面', nextId:'ending_growth' }
+          ]},
+        chapter3_reflection: { id:'chapter3_reflection', title:'第三章：智慧的覺醒', special:'✨ 覺醒時刻：從完美主義到團隊智慧', isEnding:false,
+          text:'深夜的反思讓你意識到，也許完美並不是唯一的追求。\n\n第二天，你找到設計部的同事：「能幫我個忙嗎？關於LOGO...」\n\n「早就等你開口了！」對方笑著說。原來，你的努力大家都看在眼裡。',
+          choices:[
+            { text:'🌟 組織跨部門合作，共同完成', deltas:[20,15,25,35], notification:'蛻變完成！從獨行俠到領導者', nextId:'ending_transformation' }
+          ]},
+        chapter3_formal: { id:'chapter3_formal', title:'第三章：程序正義', special:'', isEnding:false,
+          text:'你的正式申請郵件寫得條理清晰，理由充分。\n\n意外的是，收到了高層的直接回覆：「很高興看到有人注意這些細節。批准。」\n\n但第二天，你的直屬主管臉色不太好看...',
+          choices:[
+            { text:'📊 向主管詳細匯報，表示尊重', deltas:[10,0,10,20], notification:'情商在線，化解危機', nextId:'ending_diplomat' },
+            { text:'💼 保持專業，公事公辦', deltas:[15,0,-5,15], notification:'堅持原則，但關係微妙', nextId:'ending_professional' }
+          ]},
+        chapter3_social: { id:'chapter3_social', title:'第三章：人情世故', special:'', isEnding:false,
+          text:'咖啡香氣中，你和秘書聊得很愉快。原來LOGO模糊是因為之前某位高管堅持用他朋友設計的版本。\n\n「其實我手上有新版LOGO，」秘書小聲說，「但你懂的...」\n\n這下事情變得複雜了。',
+          choices:[
+            { text:'🤝「我們一起想個兩全其美的辦法」', deltas:[15,10,20,30], notification:'政治智慧GET！找到平衡點', nextId:'ending_politician' },
+            { text:'🚫「算了，不碰這個燙手山芋」', deltas:[0,0,15,20], notification:'明哲保身，知進退', nextId:'ending_wise' }
+          ]},
+        chapter3_leader: { id:'chapter3_leader', title:'第三章：領導者的誕生', special:'🎊 隱藏成就解鎖：天生領導者', isEnding:false,
+          text:'主管對你說：「聽說你組織大家一起改合約？」\n\n你謙虛但堅定地分享了團隊的功勞。主管露出欣賞的笑容：「公司需要你這樣的人。」\n\n合約專案大獲成功，你也意外獲得了晉升的機會。',
+          choices:[
+            { text:'👑 接受挑戰，帶領團隊更上一層樓', deltas:[25,20,30,40], notification:'王者之路開啟！', nextId:'ending_leader' }
+          ]},
+        chapter3_humble: { id:'chapter3_humble', title:'第三章：低調的智慧', special:'', isEnding:false,
+          text:'主管讚賞地說：「聽說大家一起把合約改好了，做得不錯。」\n\n你謙虛地回應：「都是大家的功勞，我只是做了一點協調工作。」\n\n主管意味深長地看了你一眼：「懂得藏鋒的人，往往走得更遠。」',
+          choices:[
+            { text:'😌 保持低調，穩步前進', deltas:[0,0,20,25], notification:'知足常樂，穩中求勝', nextId:'ending_wise' }
+          ]},
+        chapter3_investigate: { id:'chapter3_investigate', title:'第三章：真相大白', special:'🔓 解鎖隱藏劇情：辦公室秘辛', isEnding:false,
+          text:'你的調查發現，模糊的LOGO背後是一段辦公室政治。原來這個LOGO是某位高管的親戚設計的，質量雖差但沒人敢說。\n\n你現在掌握了這個秘密，要如何處理？',
+          choices:[
+            { text:'🔐 把秘密爛在肚子裡，悄悄解決', deltas:[10,0,10,35], notification:'成熟處理，避免風波', nextId:'ending_diplomat' },
+            { text:'💣 利用這個資訊，推動變革', deltas:[20,5,-15,30], notification:'高風險高回報！', nextId:'ending_revolutionary' }
+          ]},
+        chapter3_practical: { id:'chapter3_practical', title:'第三章：務實解決', special:'', isEnding:false,
+          text:'你沒有深究LOGO背後的原因，而是找到了一個聰明的解決方案：保留原設計的「精神」，但提升了視覺品質。\n\n意外的是，這個方案讓所有人都很滿意。有時候，不問為什麼，只問怎麼做，反而是最好的選擇。',
+          choices:[
+            { text:'✅ 完成任務，功成身退', deltas:[15,0,15,25], notification:'務實主義的勝利！', nextId:'ending_diplomat' }
+          ]},
+
+        ending_leader: { id:'ending_leader', title:'結局：卓越領導者', isEnding:true, badge:'👑',
+          text:'你不僅完成了合約修訂，更重要的是凝聚了團隊，展現了領導才能。\n\n幾個月後，你被提升為專案經理，帶領團隊創造了一個又一個佳績。\n\n最重要的是，你學會了：真正的成功不是一個人走得多快，而是一群人走得多遠。',
+          lesson:'職場智慧：優秀的個人貢獻者可以改變一個專案，但優秀的領導者可以改變整個團隊。當你學會分享榮耀，你就獲得了更大的舞台。',
+          skills:['團隊協作大師','人心凝聚術','願景領導力','共贏思維'] },
+        ending_lone_wolf: { id:'ending_lone_wolf', title:'結局：孤獨的完美主義者', isEnding:true, badge:'🐺',
+          text:'你堅持了自己的原則，合約達到了前所未有的完美。但這份完美的代價是失去了同事的理解和支持。\n\n不久後，你離開了這家公司，帶著一身本領卻也帶著一個疑問：在職場上，到底是對的重要，還是對的方式重要？',
+          lesson:'職場智慧：光芒太盛會灼傷他人，也會孤立自己。有時候，完美是優秀的敵人。學會在堅持和妥協之間找到平衡，是職場生存的藝術。',
+          skills:['極致工匠精神','鋼鐵意志','品質守護者','孤獨的代價'] },
+        ending_diplomat: { id:'ending_diplomat', title:'結局：職場外交家', isEnding:true, badge:'🕊️',
+          text:'你巧妙地平衡了各方利益，既完成了高品質的合約，又維護了所有人的面子。\n\n你成為了部門中的潤滑劑，大家有問題都願意找你商量。雖然沒有戲劇性的晉升，但你獲得了更珍貴的東西：信任與尊重。',
+          lesson:'職場智慧：在對與錯之間，還有一個更大的空間叫做「智慧」。懂得進退，知道分寸，能在複雜的人際關係中游刃有餘，這是一種被低估的超能力。',
+          skills:['人際關係大師','衝突調解術','情商爆表','圓融處世'] },
+        ending_transformation: { id:'ending_transformation', title:'結局：涅槃重生', isEnding:true, badge:'🦋',
+          text:'從完美主義者到團隊玩家，這次經歷徹底改變了你。\n\n你不僅完成了優秀的合約，更重要的是完成了自我的蛻變。同事們見證了你的成長，從敬而遠之到真心敬佩。\n\n這個轉變的過程，比任何專案的成功都更有價值。',
+          lesson:'職場智慧：最大的成就不是征服別人，而是超越昨天的自己。當你學會反思和調整，每一次挫折都會成為成長的養分。真正的強大，是既能堅持原則，又能靈活應變。',
+          skills:['自我覺察','成長型思維','適應力MAX','浴火重生'] },
+        ending_revolutionary: { id:'ending_revolutionary', title:'結局：變革先驅', isEnding:true, badge:'⚡',
+          text:'你選擇了最危險的道路，但也收穫了最大的改變。\n\n利用掌握的資訊，你推動了公司制度的改革。雖然過程驚心動魄，樹敵不少，但最終邪不勝正。\n\n你成為了公司歷史上的一個傳奇，那個敢於挑戰潛規則的人。有人欽佩你的勇氣，也有人質疑你的方式。',
+          lesson:'職場智慧：改變需要勇氣，但更需要智慧。在對的時間，用對的方式，做對的事情。革命者往往是孤獨的，但歷史會記住那些推動進步的人。只是要記住：劍有雙刃，變革的道路從不平坦。',
+          skills:['變革推動者','無畏勇氣','策略思維','歷史書寫者','🌟 特殊成就：勇於改變現狀'] },
+        ending_wise: { id:'ending_wise', title:'結局：智者無爭', isEnding:true, badge:'🧘',
+          text:'你選擇了不爭不搶的道路，在適當的時候前進，在必要的時候後退。\n\n雖然沒有驚天動地的成就，但你在公司裡過得很自在。同事信任你，主管欣賞你的穩重，你用自己的方式詮釋了什麼叫「大智若愚」。',
+          lesson:'職場智慧：不是所有的仗都值得打，不是所有的山都需要攀登。知道什麼時候該進，什麼時候該退，什麼時候該繞道而行，這是一種被低估的智慧。',
+          skills:['進退有度','心態平和','長期思維','無為而治'] },
+        ending_growth: { id:'ending_growth', title:'結局：成長的代價', isEnding:true, badge:'🌱',
+          text:'你學會了在堅持和妥協之間找到平衡。雖然這次的經歷有些波折，但你明白了一個道理：職場不只是展現能力的地方，更是學習如何與人相處的課堂。\n\n你繼續在公司工作，慢慢地，同事們開始理解你的用心。',
+          lesson:'職場智慧：成長往往伴隨著痛苦，但正是這些經歷塑造了更好的我們。學會從錯誤中汲取教訓，在堅持原則的同時也保持彈性，這是職場成熟的標誌。',
+          skills:['情商提升','溝通藝術','自我調適','經驗累積'] },
+        ending_professional: { id:'ending_professional', title:'結局：專業至上', isEnding:true, badge:'💼',
+          text:'你始終保持專業態度，公事公辦，不卑不亢。雖然沒有特別親密的同事關係，但所有人都尊重你的專業能力。\n\n你成為了部門的技術骨幹，雖然不是最受歡迎的人，但絕對是最可靠的人。',
+          lesson:'職場智慧：專業能力是職場最硬的通貨。雖然人際關係很重要，但真正的尊重來自於你的專業價值。保持專業，讓實力說話，這也是一種職場生存之道。',
+          skills:['專業精神','可靠度MAX','技術權威','原則堅守'] },
+        ending_politician: { id:'ending_politician', title:'結局：職場政治家', isEnding:true, badge:'🎭',
+          text:'你巧妙地在各種利益關係中穿梭，既解決了問題，又沒有得罪任何人。\n\n你成為了辦公室的「問題解決專家」，無論多複雜的人際糾紛，你總能找到讓各方都能接受的方案。',
+          lesson:'職場智慧：在理想和現實之間，存在著一個叫做「可行」的空間。懂得妥協的藝術，知道如何讓每個人都感覺自己贏了，這是高階的職場技能。',
+          skills:['利益平衡','談判高手','人脈經營','政治智慧'] }
+      }
+    };
+  }
+
+  /* ---------- 初始化 ---------- */
+  renderSetup();
+
+})();
+</script>
+</body>
+</html>

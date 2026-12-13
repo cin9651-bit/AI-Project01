@@ -1,0 +1,8 @@
+{
+  "caption_style": "social_proof",
+  "min_discount_pct": 40,
+  "products_per_day": 5,
+  "style_rotation_order": ["social_proof", "pain_point", "curiosity"],
+  "style_rotation_index": 0,
+  "weeks_below_target": 0
+}

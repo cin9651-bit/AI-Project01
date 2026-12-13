@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<title>YouTube 重點摘要與跳轉</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    width: 340px;
+    margin: 0;
+    padding: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    background: #202124;
+    color: #e8eaed;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  h1 {
+    font-size: 14px;
+    margin: 0 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  #video-title {
+    font-weight: 700;
+    margin-bottom: 12px;
+    word-break: break-word;
+  }
+  #not-youtube {
+    opacity: 0.7;
+    padding: 12px 0;
+  }
+  button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+  }
+  button:disabled { cursor: default; opacity: 0.6; }
+  #start-btn {
+    width: 100%;
+    padding: 10px;
+    background: #1a73e8;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  #cancel-btn {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+    background: #5c2b2b;
+    color: #f28b82;
+    font-weight: 600;
+    display: none;
+  }
+  #progress-area { display: none; margin-top: 12px; }
+  #progress-stage {
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  #progress-bar-track {
+    width: 100%;
+    height: 8px;
+    background: #3c4043;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  #progress-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: #1a73e8;
+    transition: width 0.3s ease;
+  }
+  #progress-text {
+    margin-top: 6px;
+    opacity: 0.75;
+    font-size: 12px;
+  }
+  #error-area {
+    display: none;
+    margin-top: 12px;
+    background: #3c1414;
+    color: #f28b82;
+    padding: 12px;
+    border-radius: 8px;
+  }
+  #result-area {
+    display: none;
+    margin-top: 14px;
+    max-height: 380px;
+    overflow-y: auto;
+  }
+  .section-label {
+    opacity: 0.7;
+    margin: 12px 0 4px;
+  }
+  .section-label:first-child { margin-top: 0; }
+  .chapter-row {
+    cursor: pointer;
+    padding: 6px 4px;
+    border-radius: 6px;
+  }
+  .chapter-row:hover { background: #3c4043; }
+  .chapter-time {
+    color: #8ab4f8;
+    font-weight: 600;
+    margin-right: 4px;
+  }
+  #summary-text { white-space: pre-wrap; }
+  #save-btn {
+    width: 100%;
+    padding: 8px;
+    margin-top: 14px;
+    background: #34a853;
+    color: #fff;
+    font-weight: 600;
+  }
+  #hint {
+    margin-top: 14px;
+    opacity: 0.55;
+    font-size: 11px;
+  }
+</style>
+</head>
+<body>
+  <h1>🧩 YouTube 重點摘要與跳轉</h1>
+  <div id="video-title"></div>
+  <div id="not-youtube">請先在分頁開啟一支 YouTube 影片，再點這個圖示。</div>
+
+  <button id="start-btn" style="display: none;">整理重點</button>
+  <button id="cancel-btn">🛑 取消整理</button>
+
+  <div id="progress-area">
+    <div id="progress-stage"></div>
+    <div id="progress-bar-track"><div id="progress-bar-fill"></div></div>
+    <div id="progress-text"></div>
+  </div>
+
+  <div id="error-area"></div>
+
+  <div id="result-area">
+    <div class="section-label">重點時間點(點擊跳轉到影片)</div>
+    <div id="chapters-list"></div>
+    <div class="section-label">完整重點摘要</div>
+    <div id="summary-text"></div>
+    <button id="save-btn">💾 存成知識庫草稿</button>
+  </div>
+
+  <div id="hint" style="display: none;">關閉這個視窗不會中斷整理，稍後再點圖示回來看結果就好。</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

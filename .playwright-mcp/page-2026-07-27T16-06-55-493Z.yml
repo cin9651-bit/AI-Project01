@@ -1,0 +1,533 @@
+- generic [active] [ref=f121e1]:
+  - generic [ref=f121e2]:
+    - link "Skip to content" [ref=f121e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=f121e4]:
+      - generic [ref=f121e5]:
+        - generic [ref=f121e6]:
+          - generic [ref=f121e8]:
+            - generic [ref=f121e9]: 文本内容当前以英语显示
+            - generic [ref=f121e14]:
+              - button "更改为中文" [ref=f121e15]
+              - button "其他语言" [ref=f121e18]
+          - button "Close" [ref=f121e21]
+        - banner [ref=f121e25]:
+          - generic [ref=f121e26]:
+            - generic [ref=f121e27]:
+              - link [ref=f121e28] [cursor=pointer]:
+                - /url: /
+              - navigation "Main" [ref=f121e37]:
+                - list [ref=f121e39]:
+                  - listitem [ref=f121e40]:
+                    - button "Product" [ref=f121e41]
+                  - listitem [ref=f121e44]:
+                    - button "Solutions" [ref=f121e45]
+                  - listitem [ref=f121e48]:
+                    - button "Resources" [ref=f121e49]
+                  - listitem [ref=f121e52]:
+                    - button "Enterprise" [ref=f121e53]
+                  - link "Pricing" [ref=f121e56] [cursor=pointer]:
+                    - /url: /pricing
+            - link "Start creating" [ref=f121e59] [cursor=pointer]:
+              - /url: https://app.photoroom.com
+      - navigation [ref=f121e62]:
+        - link "Home" [ref=f121e63] [cursor=pointer]:
+          - /url: /
+        - link "Tools" [ref=f121e66] [cursor=pointer]:
+          - /url: /tools
+        - generic [ref=f121e69]: Product Beautifier
+      - main [ref=f121e70]:
+        - generic [ref=f121e74]:
+          - heading "AI Product Beautifier" [level=1] [ref=f121e76]
+          - generic [ref=f121e77]: Turn basic product shots into polished, studio-quality visuals with AI. Show your products in real-world environments that captivate customers and boost sales.
+          - link "Beautify your product" [ref=f121e79] [cursor=pointer]:
+            - /url: https://app.photoroom.com/create?modal=ai-mini-apps&aiMiniApp=pro-shot
+        - generic [ref=f121e86]:
+          - generic [ref=f121e88]:
+            - generic [ref=f121e89]: Better workflow
+            - heading "Refine your product shots instantly with AI" [level=2] [ref=f121e91]
+          - generic [ref=f121e96]:
+            - heading "Turn ordinary product photos into visual masterpieces" [level=2] [ref=f121e98]
+            - paragraph [ref=f121e102]: Give your images a studio-quality finish without ever booking one. Product Beautifier automatically enhances lighting, sharpens details, and boosts color in seconds. Ideal for social posts, marketing campaigns, or any moment you want your visuals to shine.
+          - generic [ref=f121e107]:
+            - heading "Achieve consistent, high-quality images quickly" [level=2] [ref=f121e109]
+            - paragraph [ref=f121e113]: No experience? No problem. Create high-resolution product photos in one click. Powered by GPT-Image-1, Product Beautifier automatically fine-tunes lighting, angles, and sharpness, delivering results that rival a professional studio. Let the AI do the heavy lifting.
+          - generic [ref=f121e118]:
+            - heading "Increase customer trust through high-quality visuals" [level=2] [ref=f121e120]
+            - generic [ref=f121e123]:
+              - paragraph [ref=f121e124]: Studio-quality photos aren’t just a nice-to-have, they drive clicks, conversions, and sales. Product Beautifier uses AI to turn simple shots into stunning visuals that look professionally done. Just upload your photo, and get clean, high-impact images that build trust and boost sales.
+              - paragraph
+        - generic [ref=f121e125]:
+          - generic [ref=f121e127]:
+            - generic [ref=f121e128]: Try it yourself
+            - heading "How to use Product Beautifier" [level=2] [ref=f121e130]
+          - generic [ref=f121e132]:
+            - generic [ref=f121e133]:
+              - generic [ref=f121e134]: "1"
+              - generic [ref=f121e135]:
+                - heading "Create an account" [level=3] [ref=f121e136]
+                - paragraph [ref=f121e140]: Sign up to start generating professional product images. You’ll get instant access to Product Beautifier and all other AI-powered design tools with a free trial.
+            - generic [ref=f121e141]:
+              - generic [ref=f121e142]: "2"
+              - generic [ref=f121e143]:
+                - heading "Test different ideas" [level=3] [ref=f121e144]
+                - paragraph [ref=f121e148]: Navigate to the AI Tools tab and select Product Beautifier. Upload your product image. Choose your preferred image dimensions then click Generate to create two AI-enhanced versions of your photo. Select your favorite version.
+            - generic [ref=f121e149]:
+              - generic [ref=f121e150]: "3"
+              - generic [ref=f121e151]:
+                - heading "Download your image" [level=3] [ref=f121e152]
+                - paragraph [ref=f121e156]: Download your polished, studio-quality image as a PNG or JPEG, ready for use across all platforms. You can also refine your image using other Photoroom's tools.
+        - generic [ref=f121e157]:
+          - generic [ref=f121e158]:
+            - generic [ref=f121e159]:
+              - generic [ref=f121e160]: A complete solution
+              - heading "All the AI product photography tools you need" [level=2] [ref=f121e162]
+            - generic [ref=f121e163]: Keep your brand looking sharp and consistent with Photoroom’s AI product photography tools.
+          - generic [ref=f121e165]:
+            - generic [ref=f121e166]:
+              - heading "Erase photo backgrounds" [level=4] [ref=f121e169]
+              - generic [ref=f121e172]:
+                - paragraph [ref=f121e173]:
+                  - text: Instantly
+                  - link [ref=f121e174] [cursor=pointer]:
+                    - /url: /tools/background-remover
+                    - text: remove
+                    - strong [ref=f121e175]
+                    - text: any background
+                  - text: and replace it with a studio-quality backdrop that professionally showcases your products.
+                - paragraph
+            - generic [ref=f121e176]:
+              - heading "Generate AI backgrounds" [level=4] [ref=f121e179]
+              - generic [ref=f121e182]:
+                - paragraph [ref=f121e183]:
+                  - text: Generate
+                  - link "custom product photo backgrounds with AI" [ref=f121e184] [cursor=pointer]:
+                    - /url: /tools/instant-backgrounds
+                  - text: or
+                  - link "change background colors" [ref=f121e185] [cursor=pointer]:
+                    - /url: /tools/change-background-color
+                  - text: while maintaining visual brand identity.
+                - paragraph
+            - generic [ref=f121e186]:
+              - heading "Create lifestyle images" [level=4] [ref=f121e189]
+              - generic [ref=f121e192]:
+                - paragraph [ref=f121e193]:
+                  - text: Help customers imagine your products in use by placing them in real-life scenes with Photoroom’s
+                  - link "Product Staging" [ref=f121e194] [cursor=pointer]:
+                    - /url: /tools/product-staging
+                  - text: AI tool
+                - paragraph
+            - generic [ref=f121e195]:
+              - heading "Enhance and resize images" [level=4] [ref=f121e198]
+              - generic [ref=f121e201]:
+                - paragraph [ref=f121e202]:
+                  - text: Adjust
+                  - link "brightness" [ref=f121e203] [cursor=pointer]:
+                    - /url: /tools/image-brightener
+                  - text: ","
+                  - link "remove unwanted objects" [ref=f121e204] [cursor=pointer]:
+                    - /url: /tools/remove-object-from-photo
+                  - text: ", and"
+                  - link "resize your e‑commerce images" [ref=f121e205] [cursor=pointer]:
+                    - /url: /tools/image-resizer
+                  - text: for various sales channels.
+                - paragraph
+            - generic [ref=f121e206]:
+              - heading "Visualize products on AI models" [level=4] [ref=f121e209]
+              - generic [ref=f121e212]:
+                - paragraph [ref=f121e213]:
+                  - text: Show customers how your products fit on diverse, AI-generated models with Photoroom’s
+                  - link "Virtual Model" [ref=f121e214] [cursor=pointer]:
+                    - /url: /tools/virtual-model
+                  - text: tool.
+                - paragraph
+            - generic [ref=f121e215]:
+              - heading "Export and share" [level=4] [ref=f121e218]
+              - paragraph [ref=f121e222]:
+                - text: Export ready-to-use
+                - link "AI product photography" [ref=f121e223] [cursor=pointer]:
+                  - /url: /ai-product-photography
+                - text: for your website, marketplace listings, and other sales outlets.
+            - generic [ref=f121e224]:
+              - heading "Refine product shots with AI" [level=4] [ref=f121e227]
+              - generic [ref=f121e230]:
+                - paragraph [ref=f121e231]:
+                  - text: Upload a product photo to automatically enhance lighting, details, and color in seconds with
+                  - link "Photoroom’s Product Beautifier" [ref=f121e232] [cursor=pointer]:
+                    - /url: /tools/product-beautifier
+                  - text: tool.
+                - paragraph
+            - generic [ref=f121e233]:
+              - heading "Adapt image orientation" [level=4] [ref=f121e236]
+              - paragraph [ref=f121e240]:
+                - text: Resize and
+                - link "expand product photo backgrounds" [ref=f121e241] [cursor=pointer]:
+                  - /url: /tools/ai-expand
+                - text: from portrait to landscape and vice versa without losing image quality.
+            - generic [ref=f121e242]:
+              - heading "Automate workflows (API)" [level=4] [ref=f121e245]
+              - generic [ref=f121e248]:
+                - paragraph [ref=f121e249]:
+                  - text: Save time
+                  - strong [ref=f121e250]
+                  - text: and simplify visual asset editing and management by connecting
+                  - link "Photoroom’s API" [ref=f121e251] [cursor=pointer]:
+                    - /url: /api
+                  - text: directly with your website or marketplace.
+                - paragraph
+            - generic [ref=f121e252]:
+              - heading "Add text to a photo" [level=4] [ref=f121e255]
+              - paragraph [ref=f121e259]:
+                - text: Customize your images with
+                - link "text overlays" [ref=f121e260] [cursor=pointer]:
+                  - /url: /tools/curved-text
+                - text: . Choose from a variety of styles to create engaging messages.
+            - generic [ref=f121e261]:
+              - heading "Edit images in batches" [level=4] [ref=f121e264]
+              - paragraph [ref=f121e268]:
+                - text: Save time by
+                - link "batch editing" [ref=f121e269] [cursor=pointer]:
+                  - /url: /tools/batch-mode
+                - text: hundreds of images. Apply the same backgrounds, effects, or resizing options in just a few clicks.
+            - generic [ref=f121e270]:
+              - heading "Collaborate with your team" [level=4] [ref=f121e273]
+              - paragraph [ref=f121e277]:
+                - text: Keep projects moving by sharing designs and feedback with
+                - link "your team" [ref=f121e278] [cursor=pointer]:
+                  - /url: /teams
+                - text: in real-time.
+            - generic [ref=f121e279]:
+              - heading "Create a brand kit" [level=4] [ref=f121e282]
+              - generic [ref=f121e285]:
+                - paragraph [ref=f121e286]:
+                  - text: Store your logos, fonts, and colors in one place to keep your branding consistent and unified with
+                  - link "Brand kit" [ref=f121e287] [cursor=pointer]:
+                    - /url: /brand-kit
+                  - text: .
+                - paragraph
+            - generic [ref=f121e288]:
+              - heading "Create logos with AI" [level=4] [ref=f121e291]
+              - paragraph [ref=f121e295]:
+                - text: Design a unique logo in seconds using
+                - link "Photoroom's AI logo maker" [ref=f121e296] [cursor=pointer]:
+                  - /url: /tools/create-a-logo
+                - text: .
+            - generic [ref=f121e297]:
+              - heading "Access anywhere" [level=4] [ref=f121e300]
+              - paragraph [ref=f121e304]: Edit and manage your brand’s visuals from any desktop or mobile device.
+        - generic [ref=f121e306]:
+          - generic [ref=f121e309]:
+            - generic [ref=f121e310]: Product Beautifier
+            - heading "Frequently asked questions" [level=2] [ref=f121e312]
+          - generic [ref=f121e313]:
+            - article [ref=f121e314]:
+              - button [ref=f121e315] [cursor=pointer]:
+                - heading "What is Photoroom's Product Beautifier?" [level=4] [ref=f121e316]
+                - button [ref=f121e317]
+              - paragraph [ref=f121e324]: Photoroom's Product Beautifier is an AI-powered tool that transforms your basic product photos into polished, studio-quality images. Product Beautifier combines OpenAI's GPT-Image-1 model with Photoroom's product photography expertise to instantly transform your images. In seconds, it automatically improves lighting, optimizes angles, and sharpens details to create studio-quality product photos that drive sales.
+            - article [ref=f121e325]:
+              - button [ref=f121e326] [cursor=pointer]:
+                - heading "How do I use the Product Beautifier tool?" [level=4] [ref=f121e327]
+                - button [ref=f121e328]
+              - generic [ref=f121e334]:
+                - paragraph [ref=f121e335]: "To use the Product Beautifier:"
+                - list [ref=f121e336]:
+                  - listitem [ref=f121e337]:
+                    - paragraph [ref=f121e338]: Navigate to the AI Tools tab and select Product Beautifier.
+                  - listitem [ref=f121e339]:
+                    - paragraph [ref=f121e340]: Upload your product image.
+                  - listitem [ref=f121e341]:
+                    - paragraph [ref=f121e342]: "Choose your preferred image dimensions: Square, Portrait (2:3), or Landscape (3:2)."
+                  - listitem [ref=f121e343]:
+                    - paragraph [ref=f121e344]: Click Generate to create AI-enhanced versions of your photo.
+                  - listitem [ref=f121e345]:
+                    - paragraph [ref=f121e346]: Select your favorite version.
+                  - listitem [ref=f121e347]:
+                    - paragraph [ref=f121e348]: Optionally, refine your image using tools like Resize, AI Backgrounds, Retouch, or Add Text/Logo.
+                  - listitem [ref=f121e349]:
+                    - paragraph [ref=f121e350]: Download your polished, studio-quality image, ready for use across all platform
+            - article [ref=f121e351]:
+              - button [ref=f121e352] [cursor=pointer]:
+                - heading "Can I customize my product images further?" [level=4] [ref=f121e353]
+                - button [ref=f121e354]
+              - generic [ref=f121e360]:
+                - paragraph [ref=f121e361]:
+                  - text: Yes, after generating the enhanced images, you can use Photoroom's editing tools to make adjustments. This includes resizing, adding text or
+                  - link "logos" [ref=f121e362] [cursor=pointer]:
+                    - /url: /tools/create-a-logo
+                  - text: ", and modifying the background to better fit your"
+                  - link "brand's aesthetic" [ref=f121e363] [cursor=pointer]:
+                    - /url: /blog/visual-brand-identity
+                  - text: .
+                - paragraph
+            - article [ref=f121e364]:
+              - button [ref=f121e365] [cursor=pointer]:
+                - heading "What are the primary use cases for using Photoroom’s AI Product Beautifier?" [level=4] [ref=f121e366]
+                - button [ref=f121e367]
+              - generic [ref=f121e373]:
+                - paragraph [ref=f121e374]: "Photoroom’s Product Beautifier is designed to refine and polish existing product images, making them suitable for various applications such as:"
+                - list [ref=f121e375]:
+                  - listitem [ref=f121e376]:
+                    - paragraph [ref=f121e377]: "E‑commerce platforms: Enhancing product photos for listings on Shopify, WooCommerce, and BigCommerce."
+                  - listitem [ref=f121e378]:
+                    - paragraph [ref=f121e379]: "Online marketplaces: Improving image quality for Amazon, Etsy, and eBay listings."
+                  - listitem [ref=f121e380]:
+                    - paragraph [ref=f121e381]: "Social media marketing: Creating visually appealing images for Instagram, Facebook, and Pinterest campaigns."
+                  - listitem [ref=f121e382]:
+                    - paragraph [ref=f121e383]: "Digital advertising: Producing high-quality visuals for Google Ads and display networks."
+                  - listitem [ref=f121e384]:
+                    - paragraph [ref=f121e385]: "Email marketing: Crafting professional images for newsletters and promotional emails."
+                - paragraph
+            - article [ref=f121e386]:
+              - button [ref=f121e387] [cursor=pointer]:
+                - heading "How does professional products photos benefit online sellers and marketers?" [level=4] [ref=f121e388]
+                - button [ref=f121e389]
+              - generic [ref=f121e395]:
+                - paragraph [ref=f121e396]: "By automating the enhancement of product images with AI, Product Beautifier helps sellers and marketers:"
+                - list [ref=f121e397]:
+                  - listitem [ref=f121e398]:
+                    - paragraph [ref=f121e399]: "Increase conversion rates: High-quality images can boost customer trust and purchasing decisions."
+                  - listitem [ref=f121e400]:
+                    - paragraph [ref=f121e401]: "Save time and resources: Eliminates the need for professional photo shoots and extensive manual editing."
+                  - listitem [ref=f121e402]:
+                    - paragraph [ref=f121e403]: "Maintain brand consistency: Ensures a uniform look across all product images."
+                  - listitem [ref=f121e404]:
+                    - paragraph [ref=f121e405]: "Accelerate time-to-market: Quickly prepare product visuals for new launches or promotions."
+        - generic [ref=f121e407]:
+          - generic [ref=f121e409]:
+            - generic [ref=f121e410]: Explore
+            - heading "More AI tools for fashion product photos" [level=2] [ref=f121e412]
+          - generic [ref=f121e414]:
+            - link "AI Backgrounds" [ref=f121e415] [cursor=pointer]:
+              - /url: /tools/instant-backgrounds
+            - link "Remove wrinkles from clothes automatically" [ref=f121e420] [cursor=pointer]:
+              - /url: /tools/remove-wrinkles-clothes
+            - link "AI shadows" [ref=f121e425] [cursor=pointer]:
+              - /url: /tools/instant-shadows
+            - link "Ghost Mannequin" [ref=f121e430] [cursor=pointer]:
+              - /url: /tools/ghost-mannequin
+            - link "AI photo enhancement tools" [ref=f121e435] [cursor=pointer]:
+              - /url: /tools/category/ai-photo-enhancement
+            - link "AI Product Fixer" [ref=f121e440] [cursor=pointer]:
+              - /url: /tools/product-fixer
+            - link "Create flat lay clothing photos" [ref=f121e445] [cursor=pointer]:
+              - /url: /tools/flat-lay
+            - link "Image Enhancer" [ref=f121e450] [cursor=pointer]:
+              - /url: /tools/photo-enhancer
+            - link "AI Video Templates" [ref=f121e455] [cursor=pointer]:
+              - /url: /tools/video-generator/templates
+      - generic [ref=f121e460]:
+        - generic [ref=f121e463]:
+          - heading "Start selling at first sight" [level=3] [ref=f121e464]
+          - paragraph [ref=f121e468]: Get listing-ready product visuals in seconds.
+          - generic [ref=f121e469]:
+            - link "Start free trial" [ref=f121e470] [cursor=pointer]:
+              - /url: https://app.photoroom.com
+            - link "Contact sales" [ref=f121e474] [cursor=pointer]:
+              - /url: /contact-sales
+        - contentinfo [ref=f121e477]:
+          - generic [ref=f121e478]:
+            - generic [ref=f121e479]:
+              - generic [ref=f121e480]:
+                - region [ref=f121e481]:
+                  - checkbox "Tools" [ref=f121e482]
+                  - button "Tools" [ref=f121e483]
+                  - generic [ref=f121e486]:
+                    - link "Product Staging" [ref=f121e487] [cursor=pointer]:
+                      - /url: /tools/product-staging
+                    - link "AI Fashion Models New" [ref=f121e488] [cursor=pointer]:
+                      - /url: /tools/virtual-model
+                      - text: AI Fashion Models
+                      - generic [ref=f121e489]: New
+                    - link "Ghost Mannequin New" [ref=f121e490] [cursor=pointer]:
+                      - /url: /tools/ghost-mannequin
+                      - text: Ghost Mannequin
+                      - generic [ref=f121e491]: New
+                    - link "Flat Lay New" [ref=f121e492] [cursor=pointer]:
+                      - /url: /tools/flat-lay
+                      - text: Flat Lay
+                      - generic [ref=f121e493]: New
+                    - link "Product Beautifier" [ref=f121e494] [cursor=pointer]:
+                      - /url: /tools/product-beautifier
+                    - link "Unwrinkle clothes New" [ref=f121e495] [cursor=pointer]:
+                      - /url: /tools/remove-wrinkles-clothes
+                      - text: Unwrinkle clothes
+                      - generic [ref=f121e496]: New
+                    - link "AI Shadows" [ref=f121e497] [cursor=pointer]:
+                      - /url: /tools/instant-shadows
+                    - link "Edit with AI New" [ref=f121e498] [cursor=pointer]:
+                      - /url: /tools/edit-with-ai
+                      - text: Edit with AI
+                      - generic [ref=f121e499]: New
+                    - link "White Background" [ref=f121e500] [cursor=pointer]:
+                      - /url: /tools/white-background
+                    - link "Blur Background" [ref=f121e501] [cursor=pointer]:
+                      - /url: /tools/blur-background
+                    - link "Background Generator" [ref=f121e502] [cursor=pointer]:
+                      - /url: /tools/instant-backgrounds
+                    - link "Background Remover" [ref=f121e503] [cursor=pointer]:
+                      - /url: /tools/background-remover
+                    - link "Product Video Generator New" [ref=f121e504] [cursor=pointer]:
+                      - /url: /tools/video-generator
+                      - text: Product Video Generator
+                      - generic [ref=f121e505]: New
+                    - link "Remove objects" [ref=f121e506] [cursor=pointer]:
+                      - /url: /tools/remove-object-from-photo
+                    - link "Recolor clothing" [ref=f121e507] [cursor=pointer]:
+                      - /url: /tools/recolor
+                    - link "Resize image" [ref=f121e508] [cursor=pointer]:
+                      - /url: /tools/image-resizer
+                    - link "Transparent background" [ref=f121e509] [cursor=pointer]:
+                      - /url: /tools/transparent-background
+                - region [ref=f121e510]:
+                  - checkbox "Use cases" [ref=f121e511]
+                  - button "Use cases" [ref=f121e512]
+                  - generic [ref=f121e515]:
+                    - link "Faster product listings" [ref=f121e516] [cursor=pointer]:
+                      - /url: /use-cases/product-listing
+                    - link "Catalogue at scale" [ref=f121e517] [cursor=pointer]:
+                      - /url: /use-cases/catalog-images
+                    - link "Visuals that sell" [ref=f121e518] [cursor=pointer]:
+                      - /url: /use-cases/sell-online
+                    - link "Scale ads" [ref=f121e519] [cursor=pointer]:
+                      - /url: /use-cases/ads-at-scale
+                    - link "Increase brand visibility" [ref=f121e520] [cursor=pointer]:
+                      - /url: /use-cases/promote-your-business
+                    - link "Multichannel image optimisation" [ref=f121e521] [cursor=pointer]:
+                      - /url: /use-cases/multichannel-product-image-optimization
+                - region [ref=f121e522]:
+                  - checkbox "Product photography" [ref=f121e523]
+                  - button "Product photography" [ref=f121e524]
+                  - generic [ref=f121e527]:
+                    - link "E‑commerce" [ref=f121e528] [cursor=pointer]:
+                      - /url: /ai-product-photography/e-commerce
+                    - link "Food" [ref=f121e529] [cursor=pointer]:
+                      - /url: /ai-product-photography/food
+                    - link "Skincare" [ref=f121e530] [cursor=pointer]:
+                      - /url: /ai-product-photography/skincare
+                    - link "Jewelry" [ref=f121e531] [cursor=pointer]:
+                      - /url: /ai-product-photography/jewelry
+                    - link "Beauty" [ref=f121e532] [cursor=pointer]:
+                      - /url: /ai-product-photography/beauty
+                    - link "Clothing" [ref=f121e533] [cursor=pointer]:
+                      - /url: /ai-product-photography/clothing
+                    - link "For Amazon" [ref=f121e534] [cursor=pointer]:
+                      - /url: /ai-product-photography/amazon
+                    - link "Furniture" [ref=f121e535] [cursor=pointer]:
+                      - /url: /ai-product-photography/furniture
+                - region [ref=f121e536]:
+                  - checkbox "Industries" [ref=f121e537]
+                  - button "Industries" [ref=f121e538]
+                  - generic [ref=f121e541]:
+                    - link "Food & delivery" [ref=f121e542] [cursor=pointer]:
+                      - /url: /industry/delivery/food
+                    - link "Fashion & apparel" [ref=f121e543] [cursor=pointer]:
+                      - /url: /industry/clothing-and-apparel
+                    - link "Marketplaces" [ref=f121e544] [cursor=pointer]:
+                      - /url: /industry/marketplaces
+                    - link "Home & furniture" [ref=f121e545] [cursor=pointer]:
+                      - /url: /industry/furniture
+                    - link "Beauty" [ref=f121e546] [cursor=pointer]:
+                      - /url: /industry/beauty
+                    - link "Automotive" [ref=f121e547] [cursor=pointer]:
+                      - /url: /industry/automotive
+                - region [ref=f121e548]:
+                  - checkbox "Automation" [ref=f121e549]
+                  - button "Automation" [ref=f121e550]
+                  - generic [ref=f121e553]:
+                    - link "Batch editing" [ref=f121e554] [cursor=pointer]:
+                      - /url: /batch
+                    - link "Bulk resizing" [ref=f121e555] [cursor=pointer]:
+                      - /url: /tools/bulk-resize-images
+                    - link "Bulk background removal" [ref=f121e556] [cursor=pointer]:
+                      - /url: /batch/background-remover
+                    - link "Bulk positioning" [ref=f121e557] [cursor=pointer]:
+                      - /url: /batch/align-product-photos
+                    - link "Bulk converting" [ref=f121e558] [cursor=pointer]:
+                      - /url: /batch/convert-to-webp
+                    - link "API documentation" [ref=f121e559] [cursor=pointer]:
+                      - /url: https://docs.photoroom.com/
+                    - link "Photoroom MCP New" [ref=f121e560] [cursor=pointer]:
+                      - /url: /api/claude
+                      - text: Photoroom MCP
+                      - generic [ref=f121e561]: New
+                - region [ref=f121e562]:
+                  - checkbox "Company" [ref=f121e563]
+                  - button "Company" [ref=f121e564]
+                  - generic [ref=f121e567]:
+                    - link "About us" [ref=f121e568] [cursor=pointer]:
+                      - /url: /about
+                    - link "Job openings" [ref=f121e569] [cursor=pointer]:
+                      - /url: https://jobs.ashbyhq.com/photoroom
+                    - link "Media" [ref=f121e570] [cursor=pointer]:
+                      - /url: /media
+                    - link "Press Kit" [ref=f121e571] [cursor=pointer]:
+                      - /url: https://photoroom.notion.site/PhotoRoom-Press-Kit-45a669f7b47a4089bd3019fa0797a476
+                    - link "Blog" [ref=f121e572] [cursor=pointer]:
+                      - /url: /blog
+                    - link "Company blog" [ref=f121e573] [cursor=pointer]:
+                      - /url: /inside-photoroom
+                    - link "Customer stories" [ref=f121e574] [cursor=pointer]:
+                      - /url: /customer-stories
+                    - link "Impact & Sustainability" [ref=f121e575] [cursor=pointer]:
+                      - /url: /impact-and-sustainability
+                    - link "Industry reports" [ref=f121e576] [cursor=pointer]:
+                      - /url: /industry-trends
+                    - link "Glossary" [ref=f121e577] [cursor=pointer]:
+                      - /url: /glossary
+                    - link "Contact support" [ref=f121e578] [cursor=pointer]:
+                      - /url: https://help.photoroom.com/en/articles/8210523-contact-photoroom
+                - region [ref=f121e579]:
+                  - checkbox "Plans" [ref=f121e580]
+                  - button "Plans" [ref=f121e581]
+                  - generic [ref=f121e584]:
+                    - link "Pricing" [ref=f121e585] [cursor=pointer]:
+                      - /url: /pricing
+                    - link "Enterprise" [ref=f121e586] [cursor=pointer]:
+                      - /url: /enterprise
+                    - link "API pricing" [ref=f121e587] [cursor=pointer]:
+                      - /url: /api/pricing
+              - generic [ref=f121e588]:
+                - heading "Explore our apps" [level=3] [ref=f121e589]
+                - generic [ref=f121e590]:
+                  - link "iPhone app" [ref=f121e591] [cursor=pointer]:
+                    - /url: https://apps.apple.com/app/apple-store/id1455009060?pt=120355336&ct=prbr&mt=8
+                  - link "iPad app" [ref=f121e595] [cursor=pointer]:
+                    - /url: https://apps.apple.com/app/apple-store/id1455009060?pt=120355336&ct=prbr&mt=8
+                  - link "Android app" [ref=f121e599] [cursor=pointer]:
+                    - /url: https://play.google.com/store/apps/details?id=com.photoroom.app
+                  - link "Web app" [ref=f121e602] [cursor=pointer]:
+                    - /url: https://app.photoroom.com/create
+            - generic [ref=f121e605]:
+              - generic [ref=f121e606]:
+                - button "English" [ref=f121e607]
+                - generic [ref=f121e612]:
+                  - link [ref=f121e613] [cursor=pointer]:
+                    - /url: https://www.facebook.com/groups/photoroomcommunity
+                    - img "Facebook" [ref=f121e614]
+                  - link [ref=f121e615] [cursor=pointer]:
+                    - /url: https://www.instagram.com/photoroom/
+                    - img "Instagram" [ref=f121e616]
+                  - link [ref=f121e617] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@photoroom?lang=en
+                    - img "TikTok" [ref=f121e618]
+                  - link [ref=f121e619] [cursor=pointer]:
+                    - /url: https://x.com/photoroom_ML
+                    - img "X" [ref=f121e620]
+                  - link [ref=f121e621] [cursor=pointer]:
+                    - /url: https://www.youtube.com/c/PhotoRoom
+                    - img "YouTube" [ref=f121e622]
+              - generic [ref=f121e623]:
+                - generic [ref=f121e624]:
+                  - link "Terms & conditions" [ref=f121e625] [cursor=pointer]:
+                    - /url: /legal/terms-and-conditions
+                  - link "Privacy policy" [ref=f121e626] [cursor=pointer]:
+                    - /url: /legal/privacy
+                  - link "Cookie policy" [ref=f121e627] [cursor=pointer]:
+                    - /url: /legal/cookie-policy
+                  - link "Legal" [ref=f121e628] [cursor=pointer]:
+                    - /url: /legal
+                - generic [ref=f121e629]: Copyright © 2026 Photoroom, Inc.
+  - iframe
+  - iframe
+  - alert [ref=f121e630]

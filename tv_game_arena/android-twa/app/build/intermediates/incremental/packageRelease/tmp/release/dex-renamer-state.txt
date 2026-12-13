@@ -1,0 +1,4 @@
+#Sun Aug 02 10:21:21 CST 2026
+base.0=/Users/victor/Downloads/AI Project01/tv_game_arena/android-twa/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+renamed.0=classes.dex
+path.0=classes.dex

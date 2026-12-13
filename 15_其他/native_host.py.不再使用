@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+# Chrome native messaging host。由 background.js 在 chrome.runtime.onStartup
+# (Chrome 剛冷啟動一個新 session 時)透過 chrome.runtime.connectNative() 呼叫。
+#
+# 職責很單純:檢查目前跑著的 Chrome 主行程有沒有帶
+# --silent-debugger-extension-api 這個旗標。沒有的話,代表這次是使用者用
+# Dock/Spotlight/點連結等一般方式直接開到真正的 Chrome.app,沒有經過旗標
+# 啟動 -- 這裡就自己觸發 relaunch_with_flag.sh 補一次「完整關閉→帶旗標重開」,
+# 讓「已開始為這個瀏覽器偵錯」那條提示列從使用者真正開始用之前就處理掉,
+# 全程不用使用者自己點任何東西。
+#
+# 用 start_new_session=True 讓 relaunch_with_flag.sh 徹底脫離 Chrome 的行程樹
+# 再執行 -- 不這樣做的話,等一下腳本自己呼叫 osascript 把 Chrome 關掉時,
+# 會連帶把還沒跑完的自己也收掉。
+
+import json
+import os
+import struct
+import subprocess
+import sys
+
+DIR = os.path.dirname(os.path.realpath(__file__))
+FLAG = "--silent-debugger-extension-api"
+
+
+def read_message():
+    raw_length = sys.stdin.buffer.read(4)
+    if len(raw_length) < 4:
+        return None
+    length = struct.unpack("=I", raw_length)[0]
+    return json.loads(sys.stdin.buffer.read(length).decode("utf-8"))
+
+
+def send_message(message):
+    data = json.dumps(message).encode("utf-8")
+    sys.stdout.buffer.write(struct.pack("=I", len(data)))
+    sys.stdout.buffer.write(data)
+    sys.stdout.buffer.flush()
+
+
+def flag_already_active():
+    try:
+        pid = subprocess.check_output(["pgrep", "-x", "Google Chrome"]).decode().split()[0]
+        cmd = subprocess.check_output(["ps", "-ww", "-p", pid, "-o", "command="]).decode()
+        return FLAG in cmd
+    except Exception:
+        return False
+
+
+def main():
+    message = read_message()
+    if message is None:
+        return
+
+    already_active = flag_already_active()
+    send_message({"flagActive": already_active})
+
+    if not already_active:
+        subprocess.Popen(
+            [os.path.join(DIR, "relaunch_with_flag.sh")],
+            start_new_session=True,
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+
+
+if __name__ == "__main__":
+    main()

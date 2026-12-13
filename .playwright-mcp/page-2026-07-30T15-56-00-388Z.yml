@@ -1,0 +1,34 @@
+- generic [ref=e2]:
+  - button "🏠 回首頁" [ref=e102] [cursor=pointer]
+  - heading "選舉結果" [level=1] [ref=e103]
+  - generic [ref=e104]:
+    - heading "🏆 當選：Alice" [level=2] [ref=e105]
+    - table [ref=e106]:
+      - rowgroup [ref=e107]:
+        - row [ref=e108]:
+          - columnheader "候選人" [ref=e109]
+          - columnheader "得票" [ref=e110]
+        - row [ref=e111]:
+          - cell "Alice" [ref=e112]
+          - cell "2" [ref=e113]
+        - row [ref=e114]:
+          - cell "Bob" [ref=e115]
+          - cell "0" [ref=e116]
+  - generic [ref=e117]:
+    - heading "💎 寶石兌換結果" [level=2] [ref=e118]
+    - table [ref=e119]:
+      - rowgroup [ref=e120]:
+        - row [ref=e121]:
+          - columnheader "排名" [ref=e122]
+          - columnheader "玩家" [ref=e123]
+          - columnheader "兌換寶石" [ref=e124]
+        - row [ref=e125]:
+          - cell "1" [ref=e126]
+          - cell "Bob" [ref=e127]
+          - cell "15" [ref=e128]
+        - row [ref=e129]:
+          - cell "2" [ref=e130]
+          - cell "Alice" [ref=e131]
+          - cell "0" [ref=e132]
+    - paragraph [ref=e133]: 規則：手上持有當選者發出的籌碼，1 枚換 1 顆寶石——不管你投給誰。
+  - paragraph [ref=e134]: 等待房主開新的一局...

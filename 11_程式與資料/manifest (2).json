@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube 自動略過廣告",
+  "version": "2.2.0",
+  "description": "在 YouTube 播放時自動偵測廣告，只要出現「略過廣告」按鈕就自動幫你點掉。用 chrome.debugger 送出真正算數的滑鼠點擊，因為 YouTube 只認可信任的使用者操作。",
+  "permissions": ["debugger"],
+  "host_permissions": ["*://www.youtube.com/*", "*://m.youtube.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*", "*://m.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

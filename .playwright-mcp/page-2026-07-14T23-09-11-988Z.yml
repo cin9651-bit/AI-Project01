@@ -1,0 +1,375 @@
+- generic [ref=f133e3]:
+  - generic [ref=f133e5]:
+    - link [ref=f133e7] [cursor=pointer]:
+      - /url: /
+    - generic [ref=f133e11]:
+      - link "首頁" [ref=f133e17] [cursor=pointer]:
+        - /url: /
+      - link "我的商品" [ref=f133e27] [cursor=pointer]:
+        - /url: /portal/product
+      - link "商品詳情" [ref=f133e37] [cursor=pointer]:
+        - /url: /portal/product/909040352
+    - button [ref=f133e60] [cursor=pointer]
+    - generic [ref=f133e65]: leo91408
+  - generic [ref=f133e82]:
+    - generic [ref=f133e83]:
+      - generic [ref=f133e91]:
+        - generic [ref=f133e92] [cursor=pointer]: 基本資訊
+        - generic [ref=f133e93] [cursor=pointer]: 屬性
+        - generic [ref=f133e94] [cursor=pointer]: 商品描述
+        - generic [ref=f133e95] [cursor=pointer]: 銷售資訊
+        - generic [ref=f133e96] [cursor=pointer]: 運費
+        - generic [ref=f133e97] [cursor=pointer]: 其他
+      - generic [ref=f133e100]:
+        - generic [ref=f133e101]: 基本資訊
+        - generic [ref=f133e106]:
+          - generic [ref=f133e107]:
+            - generic [ref=f133e108]:
+              - generic [ref=f133e109]:
+                - generic [ref=f133e110]: "*"
+                - generic [ref=f133e111]: 商品圖片
+              - generic [ref=f133e112]:
+                - generic [ref=f133e113]:
+                  - generic [ref=f133e117]:
+                    - generic [ref=f133e118] [cursor=pointer]: 1:1比例圖片
+                    - generic [ref=f133e121] [cursor=pointer]: 3:4比例圖片
+                  - button "查看範例" [ref=f133e124] [cursor=pointer]
+                - generic [ref=f133e126]: 新增圖片 (5/9)
+            - generic [ref=f133e164]:
+              - generic [ref=f133e165]:
+                - generic [ref=f133e166]: "*"
+                - generic [ref=f133e167]: 行銷活動圖片
+              - list [ref=f133e179]:
+                - listitem [ref=f133e180]: 新增 1:1 商品圖片
+                - listitem [ref=f133e181]: 行銷活動圖片將會被使用於行銷活動頁面，包含搜尋結果頁、每日新發現頁
+          - generic [ref=f133e182]:
+            - generic [ref=f133e183]: 商品影片
+            - generic [ref=f133e186]:
+              - generic [ref=f133e187]: 新增影片
+              - list [ref=f133e202]:
+                - listitem [ref=f133e203]: 檔案大小：不得超過 30MB, 解析度不得低於 1x1 px
+                - listitem [ref=f133e204]: "影片長度 : 10秒-60秒"
+                - listitem [ref=f133e205]: 格式：MP4（不支援 vp9 影像編碼格式）
+                - listitem [ref=f133e206]: 請注意：商品影片狀態為處理中時仍可上架商品，商品影片將在處理完成後顯示於商品頁
+          - generic [ref=f133e207]:
+            - generic [ref=f133e208]:
+              - generic [ref=f133e209]: "*"
+              - generic [ref=f133e210]: 商品名稱
+            - generic [ref=f133e217]:
+              - textbox "品牌名稱 + 商品類型 + 重要功能 (材質 / 顏色 / 尺寸 / 規格)" [active] [ref=f133e218]:
+                - /placeholder: "品牌名稱 + 商品類型 + 重要功能\n(材質 / 顏色 / 尺寸 / 規格)"
+                - text: "[小郭魔術]教學一套超值套裝 一片原價{1500}現在[1000]618限時下殺"
+              - generic [ref=f133e219]: 42/60
+          - generic [ref=f133e221]:
+            - generic [ref=f133e222]:
+              - generic [ref=f133e223]: "*"
+              - generic [ref=f133e224]: 類別
+            - generic [ref=f133e225]: 書籍及雜誌期刊 > 書籍 > 教科參考書
+      - generic [ref=f133e238]:
+        - generic [ref=f133e239]:
+          - generic [ref=f133e240]: 屬性
+          - generic [ref=f133e241]: 完成度： 1 / 13填寫更多的屬性資料來加強您商品的曝光機會
+        - generic [ref=f133e250]:
+          - generic [ref=f133e251]:
+            - generic [ref=f133e252]:
+              - generic [ref=f133e254]:
+                - generic [ref=f133e257]:
+                  - generic [ref=f133e258]: "*"
+                  - text: 品牌
+                - generic [ref=f133e259]: 自有/其他品牌
+              - generic [ref=f133e273]:
+                - generic [ref=f133e274]: 語言
+                - generic [ref=f133e278]: 請選擇
+              - generic [ref=f133e292]:
+                - generic [ref=f133e293]: 國際標準書號
+                - textbox "請輸入" [ref=f133e304]
+              - generic [ref=f133e306]:
+                - generic [ref=f133e307]: 遮蓋類型
+                - generic [ref=f133e311]: 請選擇
+              - generic [ref=f133e325]:
+                - generic [ref=f133e326]: 每組數量
+                - textbox "請輸入" [ref=f133e337]
+            - generic [ref=f133e338]:
+              - generic [ref=f133e340]:
+                - generic [ref=f133e341]: 出版社
+                - textbox "請輸入" [ref=f133e352]
+              - generic [ref=f133e354]:
+                - generic [ref=f133e355]: 進口/非進口
+                - generic [ref=f133e359]: 請選擇
+              - generic [ref=f133e373]:
+                - generic [ref=f133e374]: 版本類型
+                - generic [ref=f133e378]: 請選擇
+              - generic [ref=f133e392]:
+                - generic [ref=f133e393]: BSMI
+                - textbox "請輸入" [ref=f133e404]
+              - generic [ref=f133e406]:
+                - generic [ref=f133e407]: 出版年份
+                - textbox "請輸入" [ref=f133e418]
+          - button "展開全部" [ref=f133e423] [cursor=pointer]
+      - generic [ref=f133e429]:
+        - generic [ref=f133e430]: 商品描述
+        - generic [ref=f133e436]:
+          - generic [ref=f133e437]:
+            - generic [ref=f133e438]: "*"
+            - generic [ref=f133e439]: 商品描述
+          - generic [ref=f133e448]:
+            - generic [ref=f133e449]:
+              - generic [ref=f133e450]: 新增圖片 (0/12)
+              - generic [ref=f133e462]: 127/3000
+            - generic [ref=f133e468]:
+              - paragraph [ref=f133e469]: "#魔術教學"
+              - paragraph [ref=f133e470]: 每片附含10個教學 共有12片 內含保證卡 有疑惑的魔術能直接找老師當面教學
+              - paragraph [ref=f133e471]: 小郭魔術原價一片1500，一片10個以上教學，古今中外所以魔術大解揭祕
+              - paragraph [ref=f133e472]: 學成不管是交朋友，教女友都一次成功
+              - paragraph [ref=f133e473]: 讓你成為下一個劉謙
+              - paragraph [ref=f133e474]: 比劉謙跟劉謙
+              - paragraph [ref=f133e475]: 跳樓大拍賣10000
+      - generic [ref=f133e477]:
+        - generic [ref=f133e478]: 銷售資訊
+        - generic [ref=f133e482]:
+          - generic [ref=f133e483]:
+            - generic [ref=f133e485]:
+              - generic [ref=f133e486]:
+                - superscript [ref=f133e491]
+                - generic [ref=f133e492]: 規格
+              - generic [ref=f133e493]:
+                - generic [ref=f133e495]:
+                  - generic [ref=f133e501]:
+                    - generic [ref=f133e502]: 商品規格1
+                    - generic [ref=f133e514]:
+                      - 'textbox "輸入選項，例如: 顏色" [ref=f133e515]': 黑
+                      - generic [ref=f133e516]: 1/14
+                  - generic [ref=f133e519]:
+                    - generic [ref=f133e520]:
+                      - text: 選項
+                      - superscript [ref=f133e525]
+                    - generic [ref=f133e528]:
+                      - generic [ref=f133e555]:
+                        - textbox "輸入" [ref=f133e556]: 魔術教學影片*12
+                        - generic [ref=f133e557]: 9/20
+                      - generic [ref=f133e596]:
+                        - textbox "輸入" [ref=f133e597]
+                        - generic [ref=f133e598]: 0/20
+                - button "新增規格 2" [ref=f133e603] [cursor=pointer]
+            - generic [ref=f133e608]:
+              - generic [ref=f133e609]: 規格表
+              - generic [ref=f133e611]:
+                - generic [ref=f133e612]:
+                  - generic [ref=f133e617]:
+                    - generic [ref=f133e618]: NT$
+                    - textbox "價格" [ref=f133e621]
+                  - textbox "商品數量" [ref=f133e627]
+                  - textbox "商品選項貨號" [ref=f133e633]
+                - button "全部套用" [disabled] [ref=f133e634]
+            - generic [ref=f133e637]:
+              - generic [ref=f133e638]: 設定選項的備貨天數 您可以為每個規格中的選項設定備貨天數
+              - generic [ref=f133e644]:
+                - generic [ref=f133e645]:
+                  - generic [ref=f133e649]:
+                    - superscript [ref=f133e654]
+                    - text: 黑
+                  - generic [ref=f133e655]: 魔術教學影片*12
+                - generic [ref=f133e680]:
+                  - generic [ref=f133e682]:
+                    - generic [ref=f133e684]:
+                      - generic [ref=f133e685]: "*"
+                      - text: 價格
+                    - generic [ref=f133e687]:
+                      - generic [ref=f133e688]: "*"
+                      - text: 商品數量
+                    - generic [ref=f133e694]: 商品選項貨號
+                    - generic [ref=f133e696]: 國際條碼 (GTIN)
+                    - generic [ref=f133e703]: 商品無有效的國際條碼 (GTIN)
+                  - generic [ref=f133e708]:
+                    - generic [ref=f133e715]:
+                      - generic [ref=f133e716]: NT$
+                      - textbox "Input" [ref=f133e719]: "7999"
+                    - textbox "Input" [ref=f133e728]: "1"
+                    - textbox "請輸入" [ref=f133e737]
+                    - textbox "Input" [ref=f133e745]
+                    - generic [ref=f133e746]: 商品無有效的國際條碼 (GTIN)
+          - generic [ref=f133e752]:
+            - generic [ref=f133e754]:
+              - generic [ref=f133e755]: "*"
+              - text: 最低購買數量
+            - generic [ref=f133e757]:
+              - textbox "Input" [ref=f133e765]: "1"
+              - generic [ref=f133e766]: 最低購買數量是指買家一次至少購買的商品數量。請注意，若庫存少於最低購買數量，買家將無法下單購買。
+          - generic [ref=f133e768]:
+            - generic [ref=f133e769]: 多件優惠
+            - generic [ref=f133e772]:
+              - button "新增優惠區間" [ref=f133e773] [cursor=pointer]
+              - generic [ref=f133e778]: 若商品設有加價購或促銷組合時 ，多件優惠將被隱藏
+      - generic [ref=f133e780]:
+        - generic [ref=f133e781]: 運費
+        - generic [ref=f133e785]:
+          - generic [ref=f133e786]:
+            - generic [ref=f133e787]: 設定選項的重量 & 包裹尺寸大小
+            - generic [ref=f133e794]:
+              - generic [ref=f133e795]: 重量
+              - generic [ref=f133e802]:
+                - textbox "Input" [ref=f133e803]: "3"
+                - generic [ref=f133e804]: kg
+            - generic [ref=f133e806]:
+              - generic [ref=f133e807]: 包裹尺寸大小
+              - generic [ref=f133e808]:
+                - generic [ref=f133e809]:
+                  - generic [ref=f133e814]:
+                    - textbox "寬" [ref=f133e815]: "16"
+                    - generic [ref=f133e816]: cm
+                  - generic [ref=f133e825]:
+                    - textbox "長" [ref=f133e826]: "40"
+                    - generic [ref=f133e827]: cm
+                  - generic [ref=f133e836]:
+                    - textbox "高" [ref=f133e837]: "25"
+                    - generic [ref=f133e838]: cm
+                - generic [ref=f133e840]:
+                  - text: 請考量商品包裝尺寸大小，系統將會進行驗證，錯誤或過大的尺寸可能會造成消費者無法結帳
+                  - button "了解更多." [ref=f133e841] [cursor=pointer]
+          - generic [ref=f133e844]:
+            - generic [ref=f133e845]:
+              - generic [ref=f133e846]: "*"
+              - generic [ref=f133e847]: 禁運品
+            - generic [ref=f133e856]:
+              - generic [ref=f133e857] [cursor=pointer]: 否
+              - generic [ref=f133e859] [cursor=pointer]: 是
+          - generic [ref=f133e862]:
+            - generic [ref=f133e863]: 買家支付運費
+            - generic [ref=f133e870]:
+              - generic [ref=f133e872]:
+                - generic [ref=f133e875]:
+                  - generic [ref=f133e876]:
+                    - generic [ref=f133e877]: 嘉里快遞
+                    - generic "蝦皮支援物流" [ref=f133e878]
+                  - generic [ref=f133e880]: NT$65
+                - generic [ref=f133e893]:
+                  - generic [ref=f133e894]:
+                    - generic [ref=f133e895]: 蝦皮店到店
+                    - generic "蝦皮支援物流" [ref=f133e896]
+                  - generic [ref=f133e898]: NT$45
+                - generic [ref=f133e911]:
+                  - generic [ref=f133e912]:
+                    - generic [ref=f133e913]: 蝦皮店到店 - 隔日到貨
+                    - generic "蝦皮支援物流" [ref=f133e914]
+                  - generic [ref=f133e916]: 此物流選項不支援較長備貨商品
+                - generic [ref=f133e926]:
+                  - generic [ref=f133e927]:
+                    - generic [ref=f133e928]: 7-ELEVEN
+                    - generic "蝦皮支援物流" [ref=f133e929]
+                  - generic [ref=f133e931]: NT$60
+                - generic [ref=f133e944]:
+                  - generic [ref=f133e945]:
+                    - generic [ref=f133e946]: 全家
+                    - generic "蝦皮支援物流" [ref=f133e947]
+                  - generic [ref=f133e949]: NT$60
+                - generic [ref=f133e962]:
+                  - generic [ref=f133e963]:
+                    - generic [ref=f133e964]: 萊爾富
+                    - generic "蝦皮支援物流" [ref=f133e965]
+                  - generic [ref=f133e967]: NT$50
+                - generic [ref=f133e980]:
+                  - generic [ref=f133e981]:
+                    - generic [ref=f133e982]: 黑貓宅急便
+                    - generic "蝦皮支援物流" [ref=f133e983]
+                  - generic [ref=f133e985]: NT$90
+                - generic [ref=f133e998]:
+                  - generic [ref=f133e999]:
+                    - generic [ref=f133e1000]: 店到家宅配
+                    - generic "蝦皮支援物流" [ref=f133e1001]
+                  - generic [ref=f133e1003]: NT$65
+                - generic [ref=f133e1016]:
+                  - generic [ref=f133e1017]:
+                    - generic [ref=f133e1018]: 新竹物流
+                    - generic "蝦皮支援物流" [ref=f133e1019]
+                  - generic [ref=f133e1021]: NT$65
+              - generic [ref=f133e1032]: 商品物流設定僅適用於此商品
+          - generic [ref=f133e1033]:
+            - generic [ref=f133e1034]: 較長備貨
+            - generic [ref=f133e1038]:
+              - generic [ref=f133e1040]:
+                - generic [ref=f133e1041]: 否
+                - generic [ref=f133e1046]: 是
+              - generic [ref=f133e1051]:
+                - text: 我需要
+                - textbox "0" [ref=f133e1056]: "7"
+                - text: 個出貨天數(您可以設定 2 至 15天)
+      - generic [ref=f133e1068]:
+        - generic [ref=f133e1069]: 其他
+        - generic [ref=f133e1073]:
+          - generic [ref=f133e1074]:
+            - generic [ref=f133e1075]: 商品保存狀況
+            - generic [ref=f133e1077]: 全新
+          - generic [ref=f133e1087]: 預約上架時間
+          - generic [ref=f133e1107]:
+            - generic [ref=f133e1108]: 主商品貨號
+            - textbox "-" [ref=f133e1116]
+      - generic [ref=f133e1123]:
+        - button "取消" [ref=f133e1124] [cursor=pointer]
+        - button "下架" [ref=f133e1127] [cursor=pointer]
+        - button "更新" [ref=f133e1130] [cursor=pointer]
+    - generic [ref=f133e1133]:
+      - generic [ref=f133e1134]:
+        - generic [ref=f133e1135]:
+          - paragraph [ref=f133e1136]: 商品內容優化
+          - paragraph [ref=f133e1137]: 有待優化
+          - generic [ref=f133e1138]: 符合標準
+        - generic [ref=f133e1152]:
+          - paragraph [ref=f133e1153]: 查看商品內容優化建議
+          - generic [ref=f133e1154]:
+            - paragraph [ref=f133e1159] [cursor=pointer]: 新增至少 3 張圖片
+            - paragraph [ref=f133e1164] [cursor=pointer]: 使用推薦的分類
+            - paragraph [ref=f133e1169] [cursor=pointer]: 填寫至少 1 個屬性欄位
+      - generic [ref=f133e1292]:
+        - paragraph [ref=f133e1299]: 小撇步
+        - paragraph [ref=f133e1300]: 商品名稱
+        - generic [ref=f133e1303]:
+          - list [ref=f133e1304]:
+            - listitem [ref=f133e1305]: • 請填寫實際販售的商品名稱，若是商城賣家請遵守名稱上架規範。
+            - listitem [ref=f133e1306]: • 名稱請勿填寫重覆或不相關的文字，包含不同的品牌、其它商品、已售完商品、誤導搜尋結果的店名資訊等。
+            - listitem [ref=f133e1307]: • 提及現貨、快速到貨等相關字詞，備貨天數不可超過 1 個工作日，避免違反現貨規範。
+            - listitem [ref=f133e1308]: • 若您欲編輯的資訊與已售出的原始商品不同，此行為將違反累積不實評價規範，請另開新賣場販售。
+            - listitem [ref=f133e1309]: • 提醒您，當您新增、上架或修改商品後，商品可能會進入審核流程，在審核通過前商品可能暫時無法被購買及搜尋，審核最長需兩個工作天。
+          - paragraph [ref=f133e1310]
+          - paragraph [ref=f133e1311]: "了解更多 :"
+          - list [ref=f133e1312]:
+            - listitem [ref=f133e1313]:
+              - text: •
+              - link "商城賣家上架規範" [ref=f133e1314] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/171
+            - listitem [ref=f133e1315]:
+              - text: •
+              - link "濫用文字誤導搜尋" [ref=f133e1316] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/685
+            - listitem [ref=f133e1317]:
+              - text: •
+              - link "現貨規範" [ref=f133e1318] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/5468
+            - listitem [ref=f133e1319]:
+              - text: •
+              - link "累積不實評價規範" [ref=f133e1320] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/687
+    - generic [ref=f133e1171]:
+      - generic [ref=f133e1172]: 預覽
+      - generic [ref=f133e1174]: 商品詳情
+      - generic [ref=f133e1176]:
+        - generic [ref=f133e1182]:
+          - generic [ref=f133e1183]: 1/5
+          - generic [ref=f133e1209]: "--.---"
+          - generic [ref=f133e1210]: "[小郭魔術]教學一套超值套裝 一片原價{1500}現在[1000]618限時下殺"
+          - generic [ref=f133e1213]:
+            - generic [ref=f133e1214]: 選擇規格 (黑)
+            - generic [ref=f133e1219]: 魔術教學影片*12
+          - generic [ref=f133e1221]:
+            - generic [ref=f133e1224]: leo91408
+            - button "前往" [disabled] [ref=f133e1227]
+          - generic [ref=f133e1229]:
+            - generic [ref=f133e1230]: 屬性
+            - generic [ref=f133e1231] [cursor=pointer]: 品牌
+          - generic [ref=f133e1236]:
+            - generic [ref=f133e1237]: 商品描述
+            - generic [ref=f133e1238]: "#魔術教學 每片附含10個教學 共有12片 內含保證卡 有疑惑的魔術能直接找老師當面教學 小郭魔術原價一片1500，一片10個以上教學，古今中外所以魔術大解揭祕 學成不管是交朋友，教女友都一次成功 讓你成為下一個劉謙 比劉謙跟劉謙 跳樓大拍賣10000"
+        - generic [ref=f133e1240]: 立即購買
+      - generic [ref=f133e1258]: 預覽僅供參考使用，最終展示結果請前往商品詳情頁確認
+  - generic [ref=f133e1259]:
+    - text:   
+    - superscript [ref=f133e1278] [cursor=pointer]: "28"

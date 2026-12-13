@@ -1,0 +1,13 @@
+- generic [ref=e2]:
+  - button "🏠 回首頁" [ref=e17] [cursor=pointer]
+  - heading "房間 P6CGB（大選遊戲）" [level=1] [ref=e18]
+  - generic [ref=e19]:
+    - generic [ref=e20]: http://localhost:8791/?room=P6CGB
+    - button "複製邀請連結" [ref=e21] [cursor=pointer]
+  - generic [ref=e22]:
+    - heading "玩家（2）" [level=2] [ref=e23]
+    - generic [ref=e25]:
+      - text: Alice
+      - generic [ref=e26]: 房主
+    - generic [ref=e27]: Bob
+  - paragraph [ref=e29]: 等待房主開始遊戲...

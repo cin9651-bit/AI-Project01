@@ -1,0 +1,7 @@
+{
+  "calibrated_at": "2026-07-14T08:45:12.950077",
+  "session_jsonl": "/Users/victor/.claude/projects/-Users-victor-Downloads-AI-Project01/415bd71d-b3be-490a-baaa-b23b2d1bf7ca.jsonl",
+  "cumulative_effective_tokens_at_calibration": 3143934.1,
+  "pct_remaining_at_calibration": 82.0,
+  "implied_total_quota_effective_tokens": 17466300.555555552
+}

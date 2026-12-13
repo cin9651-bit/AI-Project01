@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.tvgamearena.app",
+    "sha256_cert_fingerprints": [
+      "FC:BF:29:74:EA:CD:88:22:73:31:07:B7:AE:7B:6D:01:D2:38:30:F5:C3:1A:B3:0A:1F:B8:00:A5:D9:B2:29:C2"
+    ]
+  }
+}]

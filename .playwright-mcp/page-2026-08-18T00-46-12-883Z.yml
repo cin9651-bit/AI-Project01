@@ -1,0 +1,20 @@
+- generic [ref=e2]:
+  - generic [ref=e182]:
+    - button "🏠 回首頁" [ref=e183] [cursor=pointer]
+    - button "❓ Q&A" [ref=e184] [cursor=pointer]
+  - generic [ref=e185]:
+    - generic [ref=e186]: Enter the Arena
+    - heading "🦠 病毒遊戲" [level=1] [ref=e187]
+    - paragraph [ref=e192]: 改編自《魔鬼的計謀》：秘密身分恐怖分子/研究員/調查員/一般公民，病毒依座位號碼擴散，研發解藥或殺光恐怖分子才能獲勝
+  - generic [ref=e193]:
+    - generic [ref=e194]:
+      - text: 暱稱
+      - textbox "暱稱" [ref=e195]:
+        - /placeholder: 輸入你的名字
+        - text: 視覺測試
+    - generic [ref=e196]:
+      - text: 機器人數量
+      - spinbutton "機器人數量" [ref=e197]: "0"
+    - paragraph [ref=e198]: 這款遊戲的機器人是真的加入房間——不管填多少，都會建立一個真房間，機器人會跟之後用「複製邀請連結」邀進來的真人朋友待在同一個房間裡（填 0 就是單純的真房間，之後全部靠邀請真人）。
+    - button "🚀 開始" [ref=e199] [cursor=pointer]
+    - button "← 換一款遊戲" [ref=e200] [cursor=pointer]

@@ -1,0 +1,22 @@
+- generic [ref=f1e2]:
+  - button "🏠 回首頁" [ref=f1e68] [cursor=pointer]
+  - heading "房間 Z8826" [level=1] [ref=f1e69]
+  - generic [ref=f1e70]:
+    - generic [ref=f1e71]: http://localhost:8788/?room=Z8826
+    - button "複製邀請連結" [ref=f1e72] [cursor=pointer]
+  - generic [ref=f1e73]:
+    - heading "玩家（2）" [level=2] [ref=f1e74]
+    - generic [ref=f1e76]:
+      - text: Alice
+      - generic [ref=f1e77]: 房主
+    - generic [ref=f1e78]: Bob
+  - generic [ref=f1e80]:
+    - heading "開始遊戲" [level=2] [ref=f1e81]
+    - generic [ref=f1e82]:
+      - text: 時間限制（分鐘）
+      - combobox "時間限制（分鐘）" [ref=f1e83]:
+        - option "5"
+        - option "10" [selected]
+        - option "15"
+        - option "20"
+    - button "開始遊戲" [ref=f1e84] [cursor=pointer]

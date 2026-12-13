@@ -1,0 +1,13 @@
+- generic [ref=e2]:
+  - button "🏠 回首頁" [ref=e15] [cursor=pointer]
+  - heading "房間 Z8826" [level=1] [ref=e16]
+  - generic [ref=e17]:
+    - generic [ref=e18]: http://localhost:8788/?room=Z8826
+    - button "複製邀請連結" [ref=e19] [cursor=pointer]
+  - generic [ref=e20]:
+    - heading "玩家（2）" [level=2] [ref=e21]
+    - generic [ref=e23]:
+      - text: Alice
+      - generic [ref=e24]: 房主
+    - generic [ref=e25]: Bob
+  - paragraph [ref=e27]: 等待房主開始遊戲...

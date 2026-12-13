@@ -1,0 +1,381 @@
+- generic [active] [ref=f181e1]:
+  - generic [ref=f181e3]:
+    - generic [ref=f181e5]:
+      - link [ref=f181e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f181e11]:
+        - link "首頁" [ref=f181e17] [cursor=pointer]:
+          - /url: /
+        - link "我的商品" [ref=f181e27] [cursor=pointer]:
+          - /url: /portal/product
+        - link "商品詳情" [ref=f181e37] [cursor=pointer]:
+          - /url: /portal/product/909040352
+      - button [ref=f181e60] [cursor=pointer]
+      - generic [ref=f181e65]: leo91408
+    - generic [ref=f181e82]:
+      - generic [ref=f181e83]:
+        - generic [ref=f181e91]:
+          - generic [ref=f181e92] [cursor=pointer]: 基本資訊
+          - generic [ref=f181e93] [cursor=pointer]: 屬性
+          - generic [ref=f181e94] [cursor=pointer]: 商品描述
+          - generic [ref=f181e95] [cursor=pointer]: 銷售資訊
+          - generic [ref=f181e96] [cursor=pointer]: 運費
+          - generic [ref=f181e97] [cursor=pointer]: 其他
+        - generic [ref=f181e100]:
+          - generic [ref=f181e101]: 基本資訊
+          - generic [ref=f181e106]:
+            - generic [ref=f181e107]:
+              - generic [ref=f181e108]:
+                - generic [ref=f181e109]:
+                  - generic [ref=f181e110]: "*"
+                  - generic [ref=f181e111]: 商品圖片
+                - generic [ref=f181e112]:
+                  - generic [ref=f181e113]:
+                    - generic [ref=f181e117]:
+                      - generic [ref=f181e118] [cursor=pointer]: 1:1比例圖片
+                      - generic [ref=f181e121] [cursor=pointer]: 3:4比例圖片
+                    - button "查看範例" [ref=f181e124] [cursor=pointer]
+                  - generic [ref=f181e126]: 新增圖片 (5/9)
+              - generic [ref=f181e164]:
+                - generic [ref=f181e165]:
+                  - generic [ref=f181e166]: "*"
+                  - generic [ref=f181e167]: 行銷活動圖片
+                - list [ref=f181e179]:
+                  - listitem [ref=f181e180]: 新增 1:1 商品圖片
+                  - listitem [ref=f181e181]: 行銷活動圖片將會被使用於行銷活動頁面，包含搜尋結果頁、每日新發現頁
+            - generic [ref=f181e182]:
+              - generic [ref=f181e183]: 商品影片
+              - generic [ref=f181e186]:
+                - generic [ref=f181e187]: 新增影片
+                - list [ref=f181e202]:
+                  - listitem [ref=f181e203]: 檔案大小：不得超過 30MB, 解析度不得低於 1x1 px
+                  - listitem [ref=f181e204]: "影片長度 : 10秒-60秒"
+                  - listitem [ref=f181e205]: 格式：MP4（不支援 vp9 影像編碼格式）
+                  - listitem [ref=f181e206]: 請注意：商品影片狀態為處理中時仍可上架商品，商品影片將在處理完成後顯示於商品頁
+            - generic [ref=f181e207]:
+              - generic [ref=f181e208]:
+                - generic [ref=f181e209]: "*"
+                - generic [ref=f181e210]: 商品名稱
+              - generic [ref=f181e217]:
+                - textbox "品牌名稱 + 商品類型 + 重要功能 (材質 / 顏色 / 尺寸 / 規格)" [ref=f181e218]:
+                  - /placeholder: "品牌名稱 + 商品類型 + 重要功能\n(材質 / 顏色 / 尺寸 / 規格)"
+                  - text: 小郭魔術教學影片12片 每片10招大解密 附保證卡 老師親自指導
+                - generic [ref=f181e219]: 32/60
+            - generic [ref=f181e221]:
+              - generic [ref=f181e222]:
+                - generic [ref=f181e223]: "*"
+                - generic [ref=f181e224]: 類別
+              - generic [ref=f181e225]: 書籍及雜誌期刊 > 書籍 > 教科參考書
+        - generic [ref=f181e238]:
+          - generic [ref=f181e239]:
+            - generic [ref=f181e240]: 屬性
+            - generic [ref=f181e241]: 完成度： 1 / 13填寫更多的屬性資料來加強您商品的曝光機會
+          - generic [ref=f181e250]:
+            - generic [ref=f181e251]:
+              - generic [ref=f181e252]:
+                - generic [ref=f181e254]:
+                  - generic [ref=f181e257]:
+                    - generic [ref=f181e258]: "*"
+                    - text: 品牌
+                  - generic [ref=f181e259]: 自有/其他品牌
+                - generic [ref=f181e273]:
+                  - generic [ref=f181e274]: 語言
+                  - generic [ref=f181e278]: 請選擇
+                - generic [ref=f181e292]:
+                  - generic [ref=f181e293]: 國際標準書號
+                  - textbox "請輸入" [ref=f181e304]
+                - generic [ref=f181e306]:
+                  - generic [ref=f181e307]: 遮蓋類型
+                  - generic [ref=f181e311]: 請選擇
+                - generic [ref=f181e325]:
+                  - generic [ref=f181e326]: 每組數量
+                  - textbox "請輸入" [ref=f181e337]
+              - generic [ref=f181e338]:
+                - generic [ref=f181e340]:
+                  - generic [ref=f181e341]: 出版社
+                  - textbox "請輸入" [ref=f181e352]
+                - generic [ref=f181e354]:
+                  - generic [ref=f181e355]: 進口/非進口
+                  - generic [ref=f181e359]: 請選擇
+                - generic [ref=f181e373]:
+                  - generic [ref=f181e374]: 版本類型
+                  - generic [ref=f181e378]: 請選擇
+                - generic [ref=f181e392]:
+                  - generic [ref=f181e393]: BSMI
+                  - textbox "請輸入" [ref=f181e404]
+                - generic [ref=f181e406]:
+                  - generic [ref=f181e407]: 出版年份
+                  - textbox "請輸入" [ref=f181e418]
+            - button "展開全部" [ref=f181e423] [cursor=pointer]
+        - generic [ref=f181e429]:
+          - generic [ref=f181e430]: 商品描述
+          - generic [ref=f181e436]:
+            - generic [ref=f181e437]:
+              - generic [ref=f181e438]: "*"
+              - generic [ref=f181e439]: 商品描述
+            - generic [ref=f181e448]:
+              - generic [ref=f181e449]:
+                - generic [ref=f181e450]: 新增圖片 (0/12)
+                - generic [ref=f181e462]: 182/3000
+              - generic [ref=f181e468]:
+                - paragraph [ref=f181e476]: 【小郭魔術 教學影片一套】共12支魔術教學影片
+                - paragraph [ref=f181e1333]: "- 每支影片內含10種以上魔術技巧，內容扎實不藏私"
+                - paragraph [ref=f181e1334]: "- 附贈保證卡，購買更有保障"
+                - paragraph [ref=f181e1335]: "- 學習過程中若有疑問，可直接聯繫老師當面教學指導"
+                - paragraph [ref=f181e1336]: "- 從入門到進階都適合，學會後不論交朋友、朋友聚會、約會場合都能派上用場"
+                - paragraph [ref=f181e1337]
+                - paragraph [ref=f181e1338]: 【購買須知】
+                - paragraph [ref=f181e1339]: 本商品為數位教學影片內容，下單後將提供觀看方式，請耐心練習，實際學習效果依個人練習程度而異。
+        - generic [ref=f181e478]:
+          - generic [ref=f181e479]: 銷售資訊
+          - generic [ref=f181e483]:
+            - generic [ref=f181e484]:
+              - generic [ref=f181e486]:
+                - generic [ref=f181e487]:
+                  - superscript [ref=f181e492]
+                  - generic [ref=f181e493]: 規格
+                - generic [ref=f181e494]:
+                  - generic [ref=f181e496]:
+                    - generic [ref=f181e502]:
+                      - generic [ref=f181e503]: 商品規格1
+                      - generic [ref=f181e515]:
+                        - 'textbox "輸入選項，例如: 顏色" [ref=f181e516]': 黑
+                        - generic [ref=f181e517]: 1/14
+                    - generic [ref=f181e520]:
+                      - generic [ref=f181e521]:
+                        - text: 選項
+                        - superscript [ref=f181e526]
+                      - generic [ref=f181e529]:
+                        - generic [ref=f181e556]:
+                          - textbox "輸入" [ref=f181e557]: 魔術教學影片*12
+                          - generic [ref=f181e558]: 9/20
+                        - generic [ref=f181e597]:
+                          - textbox "輸入" [ref=f181e598]
+                          - generic [ref=f181e599]: 0/20
+                  - button "新增規格 2" [ref=f181e604] [cursor=pointer]
+              - generic [ref=f181e609]:
+                - generic [ref=f181e610]: 規格表
+                - generic [ref=f181e612]:
+                  - generic [ref=f181e613]:
+                    - generic [ref=f181e618]:
+                      - generic [ref=f181e619]: NT$
+                      - textbox "價格" [ref=f181e622]
+                    - textbox "商品數量" [ref=f181e628]
+                    - textbox "商品選項貨號" [ref=f181e634]
+                  - button "全部套用" [disabled] [ref=f181e635]
+              - generic [ref=f181e638]:
+                - generic [ref=f181e639]: 設定選項的備貨天數 您可以為每個規格中的選項設定備貨天數
+                - generic [ref=f181e645]:
+                  - generic [ref=f181e646]:
+                    - generic [ref=f181e650]:
+                      - superscript [ref=f181e655]
+                      - text: 黑
+                    - generic [ref=f181e656]: 魔術教學影片*12
+                  - generic [ref=f181e681]:
+                    - generic [ref=f181e683]:
+                      - generic [ref=f181e685]:
+                        - generic [ref=f181e686]: "*"
+                        - text: 價格
+                      - generic [ref=f181e688]:
+                        - generic [ref=f181e689]: "*"
+                        - text: 商品數量
+                      - generic [ref=f181e695]: 商品選項貨號
+                      - generic [ref=f181e697]: 國際條碼 (GTIN)
+                      - generic [ref=f181e704]: 商品無有效的國際條碼 (GTIN)
+                    - generic [ref=f181e709]:
+                      - generic [ref=f181e716]:
+                        - generic [ref=f181e717]: NT$
+                        - textbox "Input" [ref=f181e720]: "7999"
+                      - textbox "Input" [ref=f181e729]: "1"
+                      - textbox "請輸入" [ref=f181e738]
+                      - textbox "Input" [ref=f181e746]
+                      - generic [ref=f181e747]: 商品無有效的國際條碼 (GTIN)
+            - generic [ref=f181e753]:
+              - generic [ref=f181e755]:
+                - generic [ref=f181e756]: "*"
+                - text: 最低購買數量
+              - generic [ref=f181e758]:
+                - textbox "Input" [ref=f181e766]: "1"
+                - generic [ref=f181e767]: 最低購買數量是指買家一次至少購買的商品數量。請注意，若庫存少於最低購買數量，買家將無法下單購買。
+            - generic [ref=f181e769]:
+              - generic [ref=f181e770]: 多件優惠
+              - generic [ref=f181e773]:
+                - button "新增優惠區間" [ref=f181e774] [cursor=pointer]
+                - generic [ref=f181e779]: 若商品設有加價購或促銷組合時 ，多件優惠將被隱藏
+        - generic [ref=f181e781]:
+          - generic [ref=f181e782]: 運費
+          - generic [ref=f181e786]:
+            - generic [ref=f181e787]:
+              - generic [ref=f181e788]: 設定選項的重量 & 包裹尺寸大小
+              - generic [ref=f181e795]:
+                - generic [ref=f181e796]: 重量
+                - generic [ref=f181e803]:
+                  - textbox "Input" [ref=f181e804]: "3"
+                  - generic [ref=f181e805]: kg
+              - generic [ref=f181e807]:
+                - generic [ref=f181e808]: 包裹尺寸大小
+                - generic [ref=f181e809]:
+                  - generic [ref=f181e810]:
+                    - generic [ref=f181e815]:
+                      - textbox "寬" [ref=f181e816]: "16"
+                      - generic [ref=f181e817]: cm
+                    - generic [ref=f181e826]:
+                      - textbox "長" [ref=f181e827]: "40"
+                      - generic [ref=f181e828]: cm
+                    - generic [ref=f181e837]:
+                      - textbox "高" [ref=f181e838]: "25"
+                      - generic [ref=f181e839]: cm
+                  - generic [ref=f181e841]:
+                    - text: 請考量商品包裝尺寸大小，系統將會進行驗證，錯誤或過大的尺寸可能會造成消費者無法結帳
+                    - button "了解更多." [ref=f181e842] [cursor=pointer]
+            - generic [ref=f181e845]:
+              - generic [ref=f181e846]:
+                - generic [ref=f181e847]: "*"
+                - generic [ref=f181e848]: 禁運品
+              - generic [ref=f181e857]:
+                - generic [ref=f181e858] [cursor=pointer]: 否
+                - generic [ref=f181e860] [cursor=pointer]: 是
+            - generic [ref=f181e863]:
+              - generic [ref=f181e864]: 買家支付運費
+              - generic [ref=f181e871]:
+                - generic [ref=f181e873]:
+                  - generic [ref=f181e876]:
+                    - generic [ref=f181e877]:
+                      - generic [ref=f181e878]: 萊爾富
+                      - generic "蝦皮支援物流" [ref=f181e879]
+                    - generic [ref=f181e881]: NT$50
+                  - generic [ref=f181e894]:
+                    - generic [ref=f181e895]:
+                      - generic [ref=f181e896]: 全家
+                      - generic "蝦皮支援物流" [ref=f181e897]
+                    - generic [ref=f181e899]: NT$60
+                  - generic [ref=f181e912]:
+                    - generic [ref=f181e913]:
+                      - generic [ref=f181e914]: 新竹物流
+                      - generic "蝦皮支援物流" [ref=f181e915]
+                    - generic [ref=f181e917]: NT$65
+                  - generic [ref=f181e930]:
+                    - generic [ref=f181e931]:
+                      - generic [ref=f181e932]: 蝦皮店到店
+                      - generic "蝦皮支援物流" [ref=f181e933]
+                    - generic [ref=f181e935]: NT$45
+                  - generic [ref=f181e948]:
+                    - generic [ref=f181e949]:
+                      - generic [ref=f181e950]: 7-ELEVEN
+                      - generic "蝦皮支援物流" [ref=f181e951]
+                    - generic [ref=f181e953]: NT$60
+                  - generic [ref=f181e966]:
+                    - generic [ref=f181e967]:
+                      - generic [ref=f181e968]: 黑貓宅急便
+                      - generic "蝦皮支援物流" [ref=f181e969]
+                    - generic [ref=f181e971]: NT$90
+                  - generic [ref=f181e984]:
+                    - generic [ref=f181e985]:
+                      - generic [ref=f181e986]: 蝦皮店到店 - 隔日到貨
+                      - generic "蝦皮支援物流" [ref=f181e987]
+                    - generic [ref=f181e989]: 此物流選項不支援較長備貨商品
+                  - generic [ref=f181e999]:
+                    - generic [ref=f181e1000]:
+                      - generic [ref=f181e1001]: 店到家宅配
+                      - generic "蝦皮支援物流" [ref=f181e1002]
+                    - generic [ref=f181e1004]: NT$65
+                  - generic [ref=f181e1017]:
+                    - generic [ref=f181e1018]:
+                      - generic [ref=f181e1019]: 嘉里快遞
+                      - generic "蝦皮支援物流" [ref=f181e1020]
+                    - generic [ref=f181e1022]: NT$65
+                - generic [ref=f181e1033]: 商品物流設定僅適用於此商品
+            - generic [ref=f181e1034]:
+              - generic [ref=f181e1035]: 較長備貨
+              - generic [ref=f181e1039]:
+                - generic [ref=f181e1041]:
+                  - generic [ref=f181e1042]: 否
+                  - generic [ref=f181e1047]: 是
+                - generic [ref=f181e1052]:
+                  - text: 我需要
+                  - textbox "0" [ref=f181e1057]: "7"
+                  - text: 個出貨天數(您可以設定 2 至 15天)
+        - generic [ref=f181e1069]:
+          - generic [ref=f181e1070]: 其他
+          - generic [ref=f181e1074]:
+            - generic [ref=f181e1075]:
+              - generic [ref=f181e1076]: 商品保存狀況
+              - generic [ref=f181e1078]: 全新
+            - generic [ref=f181e1088]: 預約上架時間
+            - generic [ref=f181e1108]:
+              - generic [ref=f181e1109]: 主商品貨號
+              - textbox "-" [ref=f181e1117]
+        - generic [ref=f181e1124]:
+          - button "取消" [disabled] [ref=f181e1125]
+          - button "下架" [disabled] [ref=f181e1128]
+          - button "更新" [disabled] [ref=f181e1131]
+      - generic [ref=f181e1134]:
+        - generic [ref=f181e1135]:
+          - generic [ref=f181e1136]:
+            - paragraph [ref=f181e1137]: 商品內容優化
+            - paragraph [ref=f181e1138]: 有待優化
+            - generic [ref=f181e1139]: 符合標準
+          - generic [ref=f181e1153]:
+            - paragraph [ref=f181e1154]: 查看商品內容優化建議
+            - generic [ref=f181e1155]:
+              - paragraph [ref=f181e1160] [cursor=pointer]: 新增至少 3 張圖片
+              - paragraph [ref=f181e1165] [cursor=pointer]: 使用推薦的分類
+              - paragraph [ref=f181e1170] [cursor=pointer]: 填寫至少 1 個屬性欄位
+        - generic [ref=f181e1295]:
+          - paragraph [ref=f181e1302]: 小撇步
+          - paragraph [ref=f181e1303]: 商品描述
+          - generic [ref=f181e1306]:
+            - list [ref=f181e1307]:
+              - listitem [ref=f181e1308]: • 請詳細描述商品規格、使用方法、保存期限
+              - listitem [ref=f181e1309]:
+                - text: •
+                - strong [ref=f181e1310]: 若您的商品符合消保法例外情事，請務必於商品描述中說明。
+              - listitem [ref=f181e1311]: • 請注意：未記載上述說明之商品依法仍適用 7 天鑑賞期規定。另，是否適用消保法例外情事仍將依照實際商品進行判斷。請說明商品退貨須知，買家應如何適當檢查商品
+              - listitem [ref=f181e1312]: • 上架刊登販售之商品若為「特定用途化粧品」，應填具製造、輸入許可證號於商品頁面中以供查證，如有不合規或不實標示之情事，將會依法下架所販售之商品。
+              - listitem [ref=f181e1313]: • 提醒您，當您新增、上架或修改商品後，商品可能會進入審核流程，在審核通過前商品可能暫時無法被購買及搜尋，審核最長需兩個工作天
+            - paragraph [ref=f181e1314]
+            - paragraph [ref=f181e1315]: "了解更多 :"
+            - paragraph [ref=f181e1316]:
+              - link "消保法鑑賞期規範" [ref=f181e1317] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/542
+            - paragraph [ref=f181e1318]:
+              - link "商品上架規範" [ref=f181e1319] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/517
+            - paragraph [ref=f181e1320]:
+              - link "商城賣家上架規範" [ref=f181e1321] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/171
+            - paragraph [ref=f181e1322]:
+              - link "正確商品描述範例" [ref=f181e1323] [cursor=pointer]:
+                - /url: https://seller.shopee.tw/edu/article/7912
+      - generic [ref=f181e1172]:
+        - generic [ref=f181e1173]: 預覽
+        - generic [ref=f181e1175]: 商品詳情
+        - generic [ref=f181e1177]:
+          - generic [ref=f181e1183]:
+            - generic [ref=f181e1184]: 1/5
+            - generic [ref=f181e1210]: "--.---"
+            - generic [ref=f181e1211]: 小郭魔術教學影片12片 每片10招大解密 附保證卡 老師親自指導
+            - generic [ref=f181e1214]:
+              - generic [ref=f181e1215]: 選擇規格 (黑)
+              - generic [ref=f181e1220]: 魔術教學影片*12
+            - generic [ref=f181e1222]:
+              - generic [ref=f181e1225]: leo91408
+              - button "前往" [disabled] [ref=f181e1228]
+            - generic [ref=f181e1230]:
+              - generic [ref=f181e1231]: 屬性
+              - generic [ref=f181e1232] [cursor=pointer]: 品牌
+            - generic [ref=f181e1237]:
+              - generic [ref=f181e1238]: 商品描述
+              - generic [ref=f181e1347]: 【小郭魔術 教學影片一套】共12支魔術教學影片 - 每支影片內含10種以上魔術技巧，內容扎實不藏私 - 附贈保證卡，購買更有保障 - 學習過程中若有疑問，可直接聯繫老師當面教學指導 - 從入門到進階都適合，學會後不論交朋友、朋友聚會、約會場合都能派上用場 【購買須知】 本商品為數位教學影片內容，下單後將提供觀看方式，請耐心練習，實際學習效果依個人練習程度而異。
+              - generic [ref=f181e1349] [cursor=pointer]: 查看更多
+          - generic [ref=f181e1246]: 立即購買
+        - generic [ref=f181e1264]: 預覽僅供參考使用，最終展示結果請前往商品詳情頁確認
+    - generic [ref=f181e1265]:
+      - text:   
+      - superscript [ref=f181e1284] [cursor=pointer]: "28"
+  - generic [ref=f181e1360]:
+    - generic [ref=f181e1361]: 確定您要更新商品嗎?
+    - generic [ref=f181e1364]: 建議您按照系統建議調整商品以優化內容，請確認您欲優化或是直接更新商品
+    - generic [ref=f181e1366]:
+      - button "立即優化" [ref=f181e1367] [cursor=pointer]
+      - button "更新" [ref=f181e1369] [cursor=pointer]

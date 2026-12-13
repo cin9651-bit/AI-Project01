@@ -1,0 +1,16 @@
+- generic [active] [ref=f33e1]:
+  - generic [ref=f33e2]:
+    - generic [ref=f33e3]: 結論
+    - heading "我的建議" [level=1] [ref=f33e4]
+    - list [ref=f33e5]:
+      - listitem [ref=f33e6]:
+        - generic [ref=f33e7]: "1"
+        - text: 先存好3～6個月生活費的緊急預備金
+      - listitem [ref=f33e8]:
+        - generic [ref=f33e9]: "2"
+        - text: 貸款金額別超過月薪的6～8倍
+      - listitem [ref=f33e10]:
+        - generic [ref=f33e11]: "3"
+        - text: 分批投入，不要一次全押
+    - paragraph [ref=f33e12]: 完整試算、風險評估與延伸閱讀，連結都在下方說明欄。
+  - generic [ref=f33e13]: 建議：先存3~6個月緊急預備金、貸款別超過月薪6~8倍、分批投入不要一次全押。完整試算與延伸閱讀，連結都在說明欄。

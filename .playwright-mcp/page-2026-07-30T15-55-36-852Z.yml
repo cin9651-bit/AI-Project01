@@ -1,0 +1,16 @@
+- generic [ref=f1e2]:
+  - button "🏠 回首頁" [ref=f1e163] [cursor=pointer]
+  - heading "投票" [level=1] [ref=f1e164]
+  - generic [ref=f1e165]:
+    - heading "投給誰？" [level=2] [ref=f1e166]
+    - button "Alice" [ref=f1e167] [cursor=pointer]
+    - button "Bob" [ref=f1e168] [cursor=pointer]
+  - generic [ref=f1e169]:
+    - heading "投票進度" [level=2] [ref=f1e170]
+    - generic [ref=f1e171]:
+      - generic [ref=f1e172]: Alice
+      - generic [ref=f1e173]: 尚未投票
+    - generic [ref=f1e174]:
+      - generic [ref=f1e175]: Bob
+      - generic [ref=f1e176]: 尚未投票
+  - button "提前結束投票" [ref=f1e177] [cursor=pointer]

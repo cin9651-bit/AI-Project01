@@ -1,0 +1,39 @@
+{
+ "root": "/Users/victor/Downloads/AI Project01/資料夾自動整理",
+ "mode": "all",
+ "time": "20261009-141654-042168",
+ "moves": [
+  [
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/__pycache__/build_windows.cpython-314.pyc",
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/15_其他/build_windows.cpython-314.pyc"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/__pycache__/資料夾自動整理.cpython-314.pyc",
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/15_其他/資料夾自動整理.cpython-314.pyc"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/build_windows.py",
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/11_程式與資料/build_windows.py"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/rules.json",
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/11_程式與資料/rules.json"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/未整理/資料夾自動整理_Windows打包套件.zip",
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/12_壓縮檔/資料夾自動整理_Windows打包套件.zip"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/資料夾自動整理.py",
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/11_程式與資料/資料夾自動整理.py"
+  ],
+  [
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/雙擊打包Windows版.bat",
+   "/Users/victor/Downloads/AI Project01/資料夾自動整理/15_其他/雙擊打包Windows版.bat"
+  ]
+ ],
+ "removed_dirs": [
+  "/Users/victor/Downloads/AI Project01/資料夾自動整理/未整理",
+  "/Users/victor/Downloads/AI Project01/資料夾自動整理/__pycache__"
+ ]
+}
